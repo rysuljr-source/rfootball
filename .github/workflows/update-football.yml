@@ -20,7 +20,7 @@ jobs:
         with:
           node-version: '20'
 
-      - name: Fetch football data and write data.json
+      - name: Fetch football data and send smart Telegram alerts
         env:
           FOOTBALL_API_KEY: ${{ secrets.FOOTBALL_API_KEY }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
@@ -52,11 +52,22 @@ jobs:
             });
           }
 
+          function loadSentState() {
+            try {
+              if (fs.existsSync("last_alerts.json")) {
+                return JSON.parse(fs.readFileSync("last_alerts.json", "utf8"));
+              }
+            } catch (_) {}
+            return { sent: {} };
+          }
+
           async function main() {
             const output = { updatedAt: new Date().toISOString(), leagues: {} };
+            const state = loadSentState();
             const alerts = [];
             const now = Date.now();
             const next24h = now + 24 * 60 * 60 * 1000;
+            const activeKeys = new Set();
 
             for (const code of LEAGUES) {
               try {
@@ -85,16 +96,27 @@ jobs:
                   const home = m.homeTeam.shortName || m.homeTeam.name;
                   const away = m.awayTeam.shortName || m.awayTeam.name;
                   const tMs = new Date(m.utcDate).getTime();
+                  const matchId = String(m.id || `${code}-${home}-${away}-${m.utcDate}`);
 
                   if (isLive) {
-                    alerts.push(`🔴 <b>LIVE (${code})</b>: ${home} <b>${score}</b> ${away}`);
+                    const signature = `LIVE:${score}:${m.status}`;
+                    activeKeys.add(matchId);
+                    if (state.sent[matchId] !== signature) {
+                      state.sent[matchId] = signature;
+                      alerts.push(`🔴 <b>LIVE (${code})</b>: ${home} <b>${score}</b> ${away}`);
+                    }
                   } else if (tMs >= now && tMs <= next24h) {
-                    const bdTime = new Date(m.utcDate).toLocaleString("en-GB", {
-                      timeZone: "Asia/Dhaka",
-                      dateStyle: "medium",
-                      timeStyle: "short"
-                    });
-                    alerts.push(`⏰ <b>${code}</b>: ${home} vs ${away} (${bdTime})`);
+                    const signature = `UPCOMING:${m.utcDate}`;
+                    activeKeys.add(matchId);
+                    if (state.sent[matchId] !== signature) {
+                      state.sent[matchId] = signature;
+                      const bdTime = new Date(m.utcDate).toLocaleString("en-GB", {
+                        timeZone: "Asia/Dhaka",
+                        dateStyle: "medium",
+                        timeStyle: "short"
+                      });
+                      alerts.push(`⏰ <b>${code}</b>: ${home} vs ${away} (${bdTime})`);
+                    }
                   }
 
                   return {
@@ -119,7 +141,15 @@ jobs:
               }
             }
 
+            // পুরোনো/শেষ হয়ে যাওয়া ম্যাচের এন্ট্রি পরিষ্কার রাখা
+            for (const key of Object.keys(state.sent)) {
+              if (!activeKeys.has(key)) {
+                delete state.sent[key];
+              }
+            }
+
             fs.writeFileSync("data.json", JSON.stringify(output, null, 2));
+            fs.writeFileSync("last_alerts.json", JSON.stringify(state, null, 2));
 
             if (alerts.length > 0) {
               await sendTelegram("⚽ <b>Top 5 Football Update</b>\n\n" + alerts.slice(0, 15).join("\n"));
@@ -129,10 +159,10 @@ jobs:
           main();
           '
 
-      - name: Commit updated data.json
+      - name: Commit updated data.json and last_alerts.json
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data.json
-          git diff --staged --quiet || git commit -m "Update football data.json"
+          git add data.json last_alerts.json
+          git diff --staged --quiet || git commit -m "Update football data and alert state"
           git push

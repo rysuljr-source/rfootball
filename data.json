@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T18:18:20.563Z",
+  "updatedAt": "2026-12-11T19:55:47.118Z",
   "leagues": {
     "PL": {
       "standings": [
@@ -737,11 +737,11 @@
         {
           "pos": 6,
           "team": "Frosinone",
-          "played": 14,
+          "played": 15,
           "won": 7,
-          "draw": 3,
+          "draw": 4,
           "lost": 4,
-          "pts": 24
+          "pts": 25
         },
         {
           "pos": 7,
@@ -835,6 +835,15 @@
         },
         {
           "pos": 17,
+          "team": "Udinese",
+          "played": 15,
+          "won": 2,
+          "draw": 4,
+          "lost": 9,
+          "pts": 10
+        },
+        {
+          "pos": 18,
           "team": "Venezia FC",
           "played": 14,
           "won": 3,
@@ -843,17 +852,8 @@
           "pts": 10
         },
         {
-          "pos": 18,
-          "team": "Sassuolo",
-          "played": 14,
-          "won": 2,
-          "draw": 3,
-          "lost": 9,
-          "pts": 9
-        },
-        {
           "pos": 19,
-          "team": "Udinese",
+          "team": "Sassuolo",
           "played": 14,
           "won": 2,
           "draw": 3,

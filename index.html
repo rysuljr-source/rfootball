@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Top 5 Football Live Hub</title>
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#22c55e">
+  <link rel="apple-touch-icon" href="https://cdn-icons-png.flaticon.com/512/53/53283.png">
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --accent: #22c55e;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --border: #334155;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
+    body { background: var(--bg); color: var(--text); padding: 16px; max-width: 900px; margin: auto; }
+    header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; border-bottom: 1px solid var(--border); padding-bottom: 12px; }
+    h1 { font-size: 1.4rem; color: var(--accent); }
+    .controls { display: flex; gap: 8px; flex-wrap: wrap; }
+    button { background: var(--card); color: var(--text); border: 1px solid var(--border); padding: 8px 12px; border-radius: 8px; cursor: pointer; font-size: 0.85rem; transition: 0.2s; }
+    button:hover { border-color: var(--accent); }
+    button.active, button.primary { background: var(--accent); color: #052e16; font-weight: 700; border-color: var(--accent); }
+
+    .api-bar { display: flex; gap: 8px; margin-bottom: 16px; background: var(--card); padding: 10px; border-radius: 10px; flex-wrap: wrap; }
+    .api-bar input { flex: 1; min-width: 200px; background: var(--bg); border: 1px solid var(--border); color: var(--text); padding: 8px 10px; border-radius: 6px; }
+
+    .leagues { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 8px; margin-bottom: 14px; }
+    .tabs { display: flex; gap: 8px; margin-bottom: 16px; }
+    .tabs button { flex: 1; }
+
+    .card { background: var(--card); border-radius: 12px; padding: 14px; border: 1px solid var(--border); overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+    th, td { padding: 10px 8px; text-align: left; border-bottom: 1px solid var(--border); }
+    th { color: var(--muted); font-size: 0.8rem; text-transform: uppercase; }
+    tr:last-child td { border-bottom: none; }
+
+    .match-item { display: flex; justify-content: space-between; align-items: center; padding: 12px 0; border-bottom: 1px solid var(--border); gap: 10px; flex-wrap: wrap; }
+    .match-item:last-child { border-bottom: none; }
+    .teams { font-weight: 600; font-size: 0.95rem; }
+    .meta { color: var(--muted); font-size: 0.8rem; margin-top: 4px; }
+    .badge { padding: 3px 8px; border-radius: 99px; font-size: 0.75rem; font-weight: 700; background: #334155; }
+    .badge.live { background: #ef4444; color: #fff; }
+    .status-msg { font-size: 0.82rem; color: var(--muted); margin-bottom: 10px; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>⚽ Top 5 Football Live</h1>
+    <div class="controls">
+      <button id="notifBtn" onclick="enableNotifications()">🔔 নোটিফিকেশন চালু করুন</button>
+      <button onclick="sendTestNotif()">⚡ টেস্ট অ্যালার্ট</button>
+    </div>
+  </header>
+
+  <div class="api-bar">
+    <input type="password" id="apiKeyInput" placeholder="football-data.org API Key দিন (খালি রাখলে ডেমো ডেটা দেখাবে)">
+    <button class="primary" onclick="saveApiKey()">সেভ ও লোড</button>
+  </div>
+
+  <div class="leagues" id="leagueButtons">
+    <button class="active" onclick="selectLeague('PL', this)">🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League</button>
+    <button onclick="selectLeague('PD', this)">🇪🇸 La Liga</button>
+    <button onclick="selectLeague('SA', this)">🇮🇹 Serie A</button>
+    <button onclick="selectLeague('BL1', this)">🇩🇪 Bundesliga</button>
+    <button onclick="selectLeague('FL1', this)">🇫🇷 Ligue 1</button>
+  </div>
+
+  <div class="tabs">
+    <button class="active" onclick="selectTab('standings', this)">📊 লিগ টেবিল</button>
+    <button onclick="selectTab('matches', this)">📅 ম্যাচ ও সময়</button>
+    <button onclick="selectTab('scorers', this)">👟 টপ স্কোরার</button>
+  </div>
+
+  <div class="status-msg" id="statusMsg">মোড: ডেমো ডেটা (লাইভ ডেটার জন্য ফ্রি API Key দিন)</div>
+  <div class="card" id="contentArea">লোড হচ্ছে...</div>
+
+  <script>
+    let currentLeague = 'PL';
+    let currentTab = 'standings';
+    let apiKey = localStorage.getItem('fd_api_key') || '';
+    document.getElementById('apiKeyInput').value = apiKey;
+
+    const demoData = {
+      PL: {
+        standings: [
+          { pos: 1, team: "Liverpool", played: 15, won: 12, draw: 2, lost: 1, pts: 38 },
+          { pos: 2, team: "Arsenal", played: 15, won: 10, draw: 3, lost: 2, pts: 33 },
+          { pos: 3, team: "Chelsea", played: 15, won: 9, draw: 4, lost: 2, pts: 31 },
+          { pos: 4, team: "Man City", played: 15, won: 9, draw: 2, lost: 4, pts: 29 }
+        ],
+        matches: [
+          { home: "Arsenal", away: "Chelsea", time: "আজ রাত ১০:৩০", status: "UPCOMING", score: "vs" },
+          { home: "Liverpool", away: "Man City", time: "লাইভ ৬৮'", status: "LIVE", score: "2 - 1" }
+        ],
+        scorers: [
+          { name: "Erling Haaland", team: "Man City", goals: 14 },
+          { name: "Mohamed Salah", team: "Liverpool", goals: 13 },
+          { name: "Cole Palmer", team: "Chelsea", goals: 11 }
+        ]
+      },
+      PD: {
+        standings: [
+          { pos: 1, team: "Real Madrid", played: 16, won: 12, draw: 3, lost: 1, pts: 39 },
+          { pos: 2, team: "Barcelona", played: 16, won: 12, draw: 1, lost: 3, pts: 37 },
+          { pos: 3, team: "Atletico Madrid", played: 16, won: 10, draw: 5, lost: 1, pts: 35 }
+        ],
+        matches: [
+          { home: "Real Madrid", away: "Barcelona", time: "আগামীকাল রাত ২:০০", status: "UPCOMING", score: "vs" }
+        ],
+        scorers: [
+          { name: "Robert Lewandowski", team: "Barcelona", goals: 15 },
+          { name: "Kylian Mbappé", team: "Real Madrid", goals: 12 }
+        ]
+      },
+      SA: {
+        standings: [
+          { pos: 1, team: "AC Milan", played: 15, won: 11, draw: 2, lost: 2, pts: 35 },
+          { pos: 2, team: "Inter Milan", played: 15, won: 10, draw: 4, lost: 1, pts: 34 },
+          { pos: 3, team: "Napoli", played: 15, won: 10, draw: 2, lost: 3, pts: 32 }
+        ],
+        matches: [
+          { home: "AC Milan", away: "Inter Milan", time: "আজ রাত ১:৪৫", status: "UPCOMING", score: "vs" }
+        ],
+        scorers: [
+          { name: "Lautaro Martínez", team: "Inter Milan", goals: 11 },
+          { name: "Rafael Leão", team: "AC Milan", goals: 9 }
+        ]
+      },
+      BL1: {
+        standings: [
+          { pos: 1, team: "Bayern Munich", played: 14, won: 11, draw: 2, lost: 1, pts: 35 },
+          { pos: 2, team: "Bayer Leverkusen", played: 14, won: 9, draw: 4, lost: 1, pts: 31 }
+        ],
+        matches: [
+          { home: "Bayern Munich", away: "Dortmund", time: "শনিবার রাত ১১:৩০", status: "UPCOMING", score: "vs" }
+        ],
+        scorers: [
+          { name: "Harry Kane", team: "Bayern Munich", goals: 16 }
+        ]
+      },
+      FL1: {
+        standings: [
+          { pos: 1, team: "PSG", played: 14, won: 11, draw: 3, lost: 0, pts: 36 },
+          { pos: 2, team: "Marseille", played: 14, won: 9, draw: 2, lost: 3, pts: 29 }
+        ],
+        matches: [
+          { home: "PSG", away: "Lyon", time: "রবিবার রাত ১:৪৫", status: "UPCOMING", score: "vs" }
+        ],
+        scorers: [
+          { name: "Bradley Barcola", team: "PSG", goals: 10 }
+        ]
+      }
+    };
+
+    function enableNotifications() {
+      if (!("Notification" in window)) {
+        alert("আপনার ব্রাউজার নোটিফিকেশন সাপোর্ট করে না।");
+        return;
+      }
+      Notification.requestPermission().then(perm => {
+        if (perm === "granted") {
+          document.getElementById('notifBtn').innerText = "✅ নোটিফিকেশন চালু আছে";
+          new Notification("⚽ Top 5 Football Live", { body: "ম্যাচ এবং লাইভ স্কোরের নোটিফিকেশন চালু হয়েছে!" });
+        }
+      });
+    }
+
+    function sendTestNotif() {
+      if (Notification.permission === "granted") {
+        new Notification("🔥 গোল অ্যালার্ট!", { body: "Liverpool 2 - 1 Man City (68') — গোল করেছেন Mohamed Salah!" });
+      } else {
+        enableNotifications();
+      }
+    }
+
+    function setMatchReminder(matchTitle) {
+      if (Notification.permission !== "granted") {
+        enableNotifications();
+        return;
+      }
+      alert(`রিমাইন্ডার সেট হয়েছে: ${matchTitle} (৫ সেকেন্ড পর ডেমো নোটিফিকেশন আসবে)`);
+      setTimeout(() => {
+        new Notification("⏰ ম্যাচ শুরু হতে যাচ্ছে!", { body: `${matchTitle} — এখনই লাইভ দেখুন!` });
+      }, 5000);
+    }
+
+    function saveApiKey() {
+      apiKey = document.getElementById('apiKeyInput').value.trim();
+      localStorage.setItem('fd_api_key', apiKey);
+      loadData();
+    }
+
+    function selectLeague(code, btn) {
+      currentLeague = code;
+      document.querySelectorAll('#leagueButtons button').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      loadData();
+    }
+
+    function selectTab(tab, btn) {
+      currentTab = tab;
+      document.querySelectorAll('.tabs button').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      loadData();
+    }
+
+    async function loadData() {
+      const area = document.getElementById('contentArea');
+      const status = document.getElementById('statusMsg');
+
+      if (!apiKey) {
+        status.innerText = "মোড: ডেমো ডেটা (লাইভ ডেটার জন্য উপরে football-data.org এর ফ্রি API Key দিন)";
+        renderDemo();
+        return;
+      }
+
+      status.innerText = "লাইভ ডেটা লোড হচ্ছে...";
+      area.innerHTML = "অপেক্ষা করুন...";
+
+      const endpointMap = {
+        standings: `https://api.football-data.org/v4/competitions/${currentLeague}/standings`,
+        matches: `https://api.football-data.org/v4/competitions/${currentLeague}/matches?status=SCHEDULED,LIVE,IN_PLAY`,
+        scorers: `https://api.football-data.org/v4/competitions/${currentLeague}/scorers`
+      };
+
+      const proxyUrl = "https://corsproxy.io/?" + encodeURIComponent(endpointMap[currentTab]);
+
+      try {
+        const res = await fetch(proxyUrl, { headers: { "X-Auth-Token": apiKey } });
+        if (!res.ok) throw new Error("API Key ভুল বা লিমিট শেষ");
+        const data = await res.json();
+        status.innerText = "✅ লাইভ ডেটা আপডেট হয়েছে (প্রতি ২ মিনিটে অটো রিফ্রেশ হবে)";
+        renderLive(data);
+      } catch (err) {
+        status.innerText = "⚠️ লাইভ ডেটা আনা যায়নি (" + err.message + ") — ডেমো ডেটা দেখানো হচ্ছে।";
+        renderDemo();
+      }
+    }
+
+    function renderDemo() {
+      const d = demoData[currentLeague];
+      const area = document.getElementById('contentArea');
+
+      if (currentTab === 'standings') {
+        area.innerHTML = `<table>
+          <tr><th>#</th><th>টিম</th><th>ম্যাচ</th><th>জয়</th><th>ড্র</th><th>হার</th><th>পয়েন্ট</th></tr>
+          ${d.standings.map(t => `<tr><td>${t.pos}</td><td><b>${t.team}</b></td><td>${t.played}</td><td>${t.won}</td><td>${t.draw}</td><td>${t.lost}</td><td><b>${t.pts}</b></td></tr>`).join('')}
+        </table>`;
+      } else if (currentTab === 'matches') {
+        area.innerHTML = d.matches.map(m => `
+          <div class="match-item">
+            <div>
+              <div class="teams">${m.home} <span class="badge ${m.status === 'LIVE' ? 'live' : ''}">${m.score}</span> ${m.away}</div>
+              <div class="meta">${m.time} • ${m.status}</div>
+            </div>
+            <button onclick="setMatchReminder('${m.home} vs ${m.away}')">🔔 অ্যালার্ট দিন</button>
+          </div>
+        `).join('');
+      } else {
+        area.innerHTML = `<table>
+          <tr><th>প্লেয়ার</th><th>টিম</th><th>গোল</th></tr>
+          ${d.scorers.map(s => `<tr><td><b>${s.name}</b></td><td>${s.team}</td><td><b>${s.goals}</b></td></tr>`).join('')}
+        </table>`;
+      }
+    }
+
+    function renderLive(data) {
+      const area = document.getElementById('contentArea');
+      if (currentTab === 'standings') {
+        const table = data.standings[0].table;
+        area.innerHTML = `<table>
+          <tr><th>#</th><th>টিম</th><th>ম্যাচ</th><th>জয়</th><th>ড্র</th><th>হার</th><th>পয়েন্ট</th></tr>
+          ${table.map(t => `<tr><td>${t.position}</td><td><b>${t.team.shortName || t.team.name}</b></td><td>${t.playedGames}</td><td>${t.won}</td><td>${t.draw}</td><td>${t.lost}</td><td><b>${t.points}</b></td></tr>`).join('')}
+        </table>`;
+      } else if (currentTab === 'matches') {
+        const matches = (data.matches || []).slice(0, 15);
+        area.innerHTML = matches.length ? matches.map(m => {
+          const dt = new Date(m.utcDate).toLocaleString('bn-BD', { dateStyle: 'medium', timeStyle: 'short' });
+          const isLive = m.status === 'IN_PLAY' || m.status === 'PAUSED';
+          const score = isLive ? `${m.score.fullTime.home ?? 0} - ${m.score.fullTime.away ?? 0}` : 'vs';
+          return `<div class="match-item">
+            <div>
+              <div class="teams">${m.homeTeam.shortName || m.homeTeam.name} <span class="badge ${isLive ? 'live' : ''}">${score}</span> ${m.awayTeam.shortName || m.awayTeam.name}</div>
+              <div class="meta">${dt} • ${m.status}</div>
+            </div>
+            <button onclick="setMatchReminder('${m.homeTeam.shortName} vs ${m.awayTeam.shortName}')">🔔 অ্যালার্ট</button>
+          </div>`;
+        }).join('') : "কোনো আপকামিং বা লাইভ ম্যাচ পাওয়া যায়নি।";
+      } else {
+        const scorers = (data.scorers || []).slice(0, 15);
+        area.innerHTML = `<table>
+          <tr><th>প্লেয়ার</th><th>টিম</th><th>গোল</th></tr>
+          ${scorers.map(s => `<tr><td><b>${s.player.name}</b></td><td>${s.team.shortName || s.team.name}</td><td><b>${s.goals}</b></td></tr>`).join('')}
+        </table>`;
+      }
+    }
+
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('./sw.js').catch(() => {});
+      });
+    }
+
+    setInterval(() => { if (apiKey) loadData(); }, 120000);
+    loadData();
+  </script>
+</body>
+</html>

@@ -1,0 +1,138 @@
+name: Update Football Data & Alerts
+
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-data:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Fetch football data and write data.json
+        env:
+          FOOTBALL_API_KEY: ${{ secrets.FOOTBALL_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          node -e '
+          const fs = require("fs");
+          const LEAGUES = ["PL", "PD", "SA", "BL1", "FL1"];
+          const sleep = ms => new Promise(r => setTimeout(r, ms));
+
+          async function fetchJson(url) {
+            const res = await fetch(url, {
+              headers: { "X-Auth-Token": process.env.FOOTBALL_API_KEY }
+            });
+            if (!res.ok) throw new Error(`HTTP ${res.status} on ${url}`);
+            return res.json();
+          }
+
+          async function sendTelegram(text) {
+            if (!process.env.TELEGRAM_BOT_TOKEN || !process.env.TELEGRAM_CHAT_ID) return;
+            await fetch(`https://api.telegram.org/bot${process.env.TELEGRAM_BOT_TOKEN}/sendMessage`, {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({
+                chat_id: process.env.TELEGRAM_CHAT_ID,
+                text,
+                parse_mode: "HTML"
+              })
+            });
+          }
+
+          async function main() {
+            const output = { updatedAt: new Date().toISOString(), leagues: {} };
+            const alerts = [];
+            const now = Date.now();
+            const next24h = now + 24 * 60 * 60 * 1000;
+
+            for (const code of LEAGUES) {
+              try {
+                const stData = await fetchJson(`https://api.football-data.org/v4/competitions/${code}/standings`);
+                await sleep(1500);
+                const mtData = await fetchJson(`https://api.football-data.org/v4/competitions/${code}/matches?status=SCHEDULED,TIMED,IN_PLAY,PAUSED`);
+                await sleep(1500);
+                const scData = await fetchJson(`https://api.football-data.org/v4/competitions/${code}/scorers`);
+                await sleep(1500);
+
+                const table = (stData.standings?.[0]?.table || []).map(t => ({
+                  pos: t.position,
+                  team: t.team.shortName || t.team.name,
+                  played: t.playedGames,
+                  won: t.won,
+                  draw: t.draw,
+                  lost: t.lost,
+                  pts: t.points
+                }));
+
+                const matches = (mtData.matches || []).slice(0, 15).map(m => {
+                  const isLive = m.status === "IN_PLAY" || m.status === "PAUSED";
+                  const score = isLive
+                    ? `${m.score?.fullTime?.home ?? 0} - ${m.score?.fullTime?.away ?? 0}`
+                    : "vs";
+                  const home = m.homeTeam.shortName || m.homeTeam.name;
+                  const away = m.awayTeam.shortName || m.awayTeam.name;
+                  const tMs = new Date(m.utcDate).getTime();
+
+                  if (isLive) {
+                    alerts.push(`🔴 <b>LIVE (${code})</b>: ${home} <b>${score}</b> ${away}`);
+                  } else if (tMs >= now && tMs <= next24h) {
+                    const bdTime = new Date(m.utcDate).toLocaleString("en-GB", {
+                      timeZone: "Asia/Dhaka",
+                      dateStyle: "medium",
+                      timeStyle: "short"
+                    });
+                    alerts.push(`⏰ <b>${code}</b>: ${home} vs ${away} (${bdTime})`);
+                  }
+
+                  return {
+                    home,
+                    away,
+                    utcDate: m.utcDate,
+                    status: m.status,
+                    score
+                  };
+                });
+
+                const scorers = (scData.scorers || []).slice(0, 15).map(s => ({
+                  name: s.player.name,
+                  team: s.team.shortName || s.team.name,
+                  goals: s.goals
+                }));
+
+                output.leagues[code] = { standings: table, matches, scorers };
+              } catch (err) {
+                console.error(`Error in ${code}:`, err.message);
+                output.leagues[code] = output.leagues[code] || { standings: [], matches: [], scorers: [] };
+              }
+            }
+
+            fs.writeFileSync("data.json", JSON.stringify(output, null, 2));
+
+            if (alerts.length > 0) {
+              await sendTelegram("⚽ <b>Top 5 Football Update</b>\n\n" + alerts.slice(0, 15).join("\n"));
+            }
+          }
+
+          main();
+          '
+
+      - name: Commit updated data.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data.json
+          git diff --staged --quiet || git commit -m "Update football data.json"
+          git push

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T21:58:27.029Z",
+  "updatedAt": "2026-12-11T22:58:54.791Z",
   "leagues": {
     "PL": {
       "standings": [
@@ -529,13 +529,6 @@
       ],
       "matches": [
         {
-          "home": "Elche",
-          "away": "Sevilla FC",
-          "utcDate": "2026-12-11T20:00:00Z",
-          "status": "IN_PLAY",
-          "score": "0 - 0"
-        },
-        {
           "home": "Levante",
           "away": "Alavés",
           "utcDate": "2026-12-12T13:00:00Z",
@@ -630,6 +623,13 @@
           "home": "Rayo Vallecano",
           "away": "Málaga",
           "utcDate": "2026-12-20T13:00:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Celta",
+          "away": "Atleti",
+          "utcDate": "2026-12-20T15:15:00Z",
           "status": "TIMED",
           "score": "vs"
         }
@@ -872,13 +872,6 @@
       ],
       "matches": [
         {
-          "home": "Udinese",
-          "away": "Frosinone",
-          "utcDate": "2026-12-11T19:45:00Z",
-          "status": "TIMED",
-          "score": "vs"
-        },
-        {
           "home": "Cagliari",
           "away": "Venezia FC",
           "utcDate": "2026-12-12T14:00:00Z",
@@ -973,6 +966,13 @@
           "home": "Roma",
           "away": "Juventus",
           "utcDate": "2026-12-19T19:45:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Fiorentina",
+          "away": "Bologna",
+          "utcDate": "2026-12-20T11:30:00Z",
           "status": "TIMED",
           "score": "vs"
         }

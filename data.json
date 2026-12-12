@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T16:53:55.290Z",
+  "updatedAt": "2026-12-12T17:53:49.366Z",
   "leagues": {
     "PL": {
       "standings": [
@@ -15,11 +15,11 @@
         {
           "pos": 2,
           "team": "Man City",
-          "played": 14,
+          "played": 15,
           "won": 8,
-          "draw": 3,
+          "draw": 4,
           "lost": 3,
-          "pts": 27
+          "pts": 28
         },
         {
           "pos": 3,
@@ -60,11 +60,11 @@
         {
           "pos": 7,
           "team": "Chelsea",
-          "played": 14,
+          "played": 15,
           "won": 7,
-          "draw": 1,
+          "draw": 2,
           "lost": 6,
-          "pts": 22
+          "pts": 23
         },
         {
           "pos": 8,
@@ -186,32 +186,11 @@
       ],
       "matches": [
         {
-          "home": "Ipswich Town",
-          "away": "Newcastle",
-          "utcDate": "2026-12-12T15:00:00Z",
-          "status": "IN_PLAY",
-          "score": "0 - 3"
-        },
-        {
-          "home": "Liverpool",
-          "away": "Leeds United",
-          "utcDate": "2026-12-12T15:00:00Z",
-          "status": "IN_PLAY",
-          "score": "0 - 0"
-        },
-        {
-          "home": "Fulham",
-          "away": "Brentford",
-          "utcDate": "2026-12-12T15:00:00Z",
-          "status": "IN_PLAY",
-          "score": "0 - 2"
-        },
-        {
           "home": "Man City",
           "away": "Chelsea",
           "utcDate": "2026-12-12T17:30:00Z",
-          "status": "TIMED",
-          "score": "vs"
+          "status": "IN_PLAY",
+          "score": "0 - 0"
         },
         {
           "home": "Sunderland",
@@ -289,6 +268,27 @@
           "utcDate": "2026-12-19T17:30:00Z",
           "status": "TIMED",
           "score": "vs"
+        },
+        {
+          "home": "Brighton Hove",
+          "away": "Ipswich Town",
+          "utcDate": "2026-12-20T14:00:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Nottingham",
+          "away": "Everton",
+          "utcDate": "2026-12-20T14:00:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Sunderland",
+          "away": "Crystal Palace",
+          "utcDate": "2026-12-20T14:00:00Z",
+          "status": "TIMED",
+          "score": "vs"
         }
       ],
       "scorers": [
@@ -349,11 +349,11 @@
         {
           "pos": 1,
           "team": "Barça",
-          "played": 16,
-          "won": 15,
+          "played": 17,
+          "won": 16,
           "draw": 0,
           "lost": 1,
-          "pts": 45
+          "pts": 48
         },
         {
           "pos": 2,
@@ -520,10 +520,10 @@
         {
           "pos": 20,
           "team": "Málaga",
-          "played": 15,
+          "played": 16,
           "won": 0,
           "draw": 5,
-          "lost": 10,
+          "lost": 11,
           "pts": 5
         }
       ],
@@ -536,18 +536,11 @@
           "score": "vs"
         },
         {
-          "home": "Villarreal",
-          "away": "Rayo Vallecano",
-          "utcDate": "2026-12-12T15:15:00Z",
-          "status": "IN_PLAY",
-          "score": "1 - 0"
-        },
-        {
           "home": "Málaga",
           "away": "Barça",
           "utcDate": "2026-12-12T17:30:00Z",
-          "status": "TIMED",
-          "score": "vs"
+          "status": "IN_PLAY",
+          "score": "0 - 1"
         },
         {
           "home": "Real Betis",
@@ -632,6 +625,13 @@
           "utcDate": "2026-12-20T15:15:00Z",
           "status": "TIMED",
           "score": "vs"
+        },
+        {
+          "home": "Getafe",
+          "away": "Levante",
+          "utcDate": "2026-12-20T17:30:00Z",
+          "status": "TIMED",
+          "score": "vs"
         }
       ],
       "scorers": [
@@ -661,13 +661,13 @@
           "goals": 10
         },
         {
-          "name": "Roberto Fernández",
-          "team": "Espanyol",
-          "goals": 8
-        },
-        {
           "name": "Fermín López",
           "team": "Barça",
+          "goals": 9
+        },
+        {
+          "name": "Roberto Fernández",
+          "team": "Espanyol",
           "goals": 8
         },
         {
@@ -818,10 +818,10 @@
         {
           "pos": 15,
           "team": "Lecce",
-          "played": 14,
+          "played": 15,
           "won": 4,
           "draw": 1,
-          "lost": 9,
+          "lost": 10,
           "pts": 13
         },
         {
@@ -835,21 +835,21 @@
         },
         {
           "pos": 17,
+          "team": "Sassuolo",
+          "played": 15,
+          "won": 3,
+          "draw": 3,
+          "lost": 9,
+          "pts": 12
+        },
+        {
+          "pos": 18,
           "team": "Venezia FC",
           "played": 15,
           "won": 3,
           "draw": 2,
           "lost": 10,
           "pts": 11
-        },
-        {
-          "pos": 18,
-          "team": "Sassuolo",
-          "played": 14,
-          "won": 2,
-          "draw": 3,
-          "lost": 9,
-          "pts": 9
         },
         {
           "pos": 19,
@@ -872,9 +872,9 @@
       ],
       "matches": [
         {
-          "home": "Udinese",
-          "away": "Frosinone",
-          "utcDate": "2026-12-11T19:45:00Z",
+          "home": "Cagliari",
+          "away": "Venezia FC",
+          "utcDate": "2026-12-12T14:00:00Z",
           "status": "TIMED",
           "score": "vs"
         },

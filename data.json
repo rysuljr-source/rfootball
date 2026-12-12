@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T21:35:48.530Z",
+  "updatedAt": "2026-12-12T22:51:37.174Z",
   "leagues": {
     "PL": {
       "standings": [
@@ -536,13 +536,6 @@
           "score": "vs"
         },
         {
-          "home": "Real Betis",
-          "away": "Santander",
-          "utcDate": "2026-12-12T20:00:00Z",
-          "status": "IN_PLAY",
-          "score": "1 - 1"
-        },
-        {
           "home": "Atleti",
           "away": "Valencia",
           "utcDate": "2026-12-13T13:00:00Z",
@@ -630,6 +623,13 @@
           "home": "Alavés",
           "away": "Elche",
           "utcDate": "2026-12-20T17:30:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Deportivo",
+          "away": "Real Madrid",
+          "utcDate": "2026-12-20T20:00:00Z",
           "status": "TIMED",
           "score": "vs"
         }
@@ -872,23 +872,9 @@
       ],
       "matches": [
         {
-          "home": "Cagliari",
-          "away": "Venezia FC",
-          "utcDate": "2026-12-12T14:00:00Z",
-          "status": "TIMED",
-          "score": "vs"
-        },
-        {
-          "home": "Lecce",
-          "away": "Sassuolo",
-          "utcDate": "2026-12-12T17:00:00Z",
-          "status": "TIMED",
-          "score": "vs"
-        },
-        {
-          "home": "Como 1907",
-          "away": "Bologna",
-          "utcDate": "2026-12-12T19:45:00Z",
+          "home": "Udinese",
+          "away": "Frosinone",
+          "utcDate": "2026-12-11T19:45:00Z",
           "status": "TIMED",
           "score": "vs"
         },
@@ -973,6 +959,20 @@
           "home": "Fiorentina",
           "away": "Bologna",
           "utcDate": "2026-12-20T11:30:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Torino",
+          "away": "Cagliari",
+          "utcDate": "2026-12-20T14:00:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Venezia FC",
+          "away": "Monza",
+          "utcDate": "2026-12-20T14:00:00Z",
           "status": "TIMED",
           "score": "vs"
         }

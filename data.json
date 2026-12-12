@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T20:11:28.669Z",
+  "updatedAt": "2026-12-12T21:35:48.530Z",
   "leagues": {
     "PL": {
       "standings": [
@@ -540,7 +540,7 @@
           "away": "Santander",
           "utcDate": "2026-12-12T20:00:00Z",
           "status": "IN_PLAY",
-          "score": "0 - 0"
+          "score": "1 - 1"
         },
         {
           "home": "Atleti",
@@ -648,7 +648,7 @@
         {
           "name": "Yassir Zabiri",
           "team": "Santander",
-          "goals": 12
+          "goals": 13
         },
         {
           "name": "Lamine Yamal",
@@ -729,10 +729,10 @@
           "pos": 5,
           "team": "Como 1907",
           "played": 15,
-          "won": 9,
-          "draw": 3,
+          "won": 10,
+          "draw": 2,
           "lost": 3,
-          "pts": 30
+          "pts": 32
         },
         {
           "pos": 6,
@@ -757,9 +757,9 @@
           "team": "Bologna",
           "played": 15,
           "won": 6,
-          "draw": 5,
-          "lost": 4,
-          "pts": 23
+          "draw": 4,
+          "lost": 5,
+          "pts": 22
         },
         {
           "pos": 9,

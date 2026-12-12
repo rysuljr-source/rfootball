@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T12:56:31.660Z",
+  "updatedAt": "2026-12-12T14:19:19.432Z",
   "leagues": {
     "PL": {
       "standings": [
@@ -421,10 +421,10 @@
         {
           "pos": 9,
           "team": "Alavés",
-          "played": 15,
+          "played": 16,
           "won": 5,
           "draw": 5,
-          "lost": 5,
+          "lost": 6,
           "pts": 20
         },
         {
@@ -483,6 +483,15 @@
         },
         {
           "pos": 16,
+          "team": "Levante",
+          "played": 16,
+          "won": 3,
+          "draw": 6,
+          "lost": 7,
+          "pts": 15
+        },
+        {
+          "pos": 17,
           "team": "Celta",
           "played": 15,
           "won": 2,
@@ -491,22 +500,13 @@
           "pts": 13
         },
         {
-          "pos": 17,
+          "pos": 18,
           "team": "Getafe",
           "played": 15,
           "won": 3,
           "draw": 4,
           "lost": 8,
           "pts": 13
-        },
-        {
-          "pos": 18,
-          "team": "Levante",
-          "played": 15,
-          "won": 2,
-          "draw": 6,
-          "lost": 7,
-          "pts": 12
         },
         {
           "pos": 19,
@@ -539,8 +539,8 @@
           "home": "Levante",
           "away": "Alavés",
           "utcDate": "2026-12-12T13:00:00Z",
-          "status": "TIMED",
-          "score": "vs"
+          "status": "IN_PLAY",
+          "score": "3 - 0"
         },
         {
           "home": "Villarreal",
@@ -791,11 +791,11 @@
         {
           "pos": 12,
           "team": "Cagliari",
-          "played": 14,
+          "played": 15,
           "won": 5,
-          "draw": 1,
+          "draw": 2,
           "lost": 8,
-          "pts": 16
+          "pts": 17
         },
         {
           "pos": 13,
@@ -836,11 +836,11 @@
         {
           "pos": 17,
           "team": "Venezia FC",
-          "played": 14,
+          "played": 15,
           "won": 3,
-          "draw": 1,
+          "draw": 2,
           "lost": 10,
-          "pts": 10
+          "pts": 11
         },
         {
           "pos": 18,
@@ -882,8 +882,8 @@
           "home": "Cagliari",
           "away": "Venezia FC",
           "utcDate": "2026-12-12T14:00:00Z",
-          "status": "TIMED",
-          "score": "vs"
+          "status": "IN_PLAY",
+          "score": "0 - 0"
         },
         {
           "home": "Lecce",

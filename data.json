@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T18:51:27.200Z",
+  "updatedAt": "2026-12-12T20:11:28.669Z",
   "leagues": {
     "PL": {
       "standings": [
@@ -186,13 +186,6 @@
       ],
       "matches": [
         {
-          "home": "Man City",
-          "away": "Chelsea",
-          "utcDate": "2026-12-12T17:30:00Z",
-          "status": "IN_PLAY",
-          "score": "1 - 1"
-        },
-        {
           "home": "Sunderland",
           "away": "Nottingham",
           "utcDate": "2026-12-13T14:00:00Z",
@@ -289,6 +282,13 @@
           "utcDate": "2026-12-20T14:00:00Z",
           "status": "TIMED",
           "score": "vs"
+        },
+        {
+          "home": "Arsenal",
+          "away": "Man United",
+          "utcDate": "2026-12-20T16:30:00Z",
+          "status": "TIMED",
+          "score": "vs"
         }
       ],
       "scorers": [
@@ -318,6 +318,11 @@
           "goals": 6
         },
         {
+          "name": "Morgan Rogers",
+          "team": "Chelsea",
+          "goals": 6
+        },
+        {
           "name": "Harvey Barnes",
           "team": "Newcastle",
           "goals": 6
@@ -336,11 +341,6 @@
           "name": "Oliver McBurnie",
           "team": "Hull City",
           "goals": 6
-        },
-        {
-          "name": "Keane Lewis-Potter",
-          "team": "Brentford",
-          "goals": 5
         }
       ]
     },
@@ -376,11 +376,11 @@
         {
           "pos": 4,
           "team": "Real Betis",
-          "played": 15,
+          "played": 16,
           "won": 9,
-          "draw": 3,
+          "draw": 4,
           "lost": 3,
-          "pts": 30
+          "pts": 31
         },
         {
           "pos": 5,
@@ -430,11 +430,11 @@
         {
           "pos": 10,
           "team": "Santander",
-          "played": 15,
+          "played": 16,
           "won": 6,
-          "draw": 2,
+          "draw": 3,
           "lost": 7,
-          "pts": 20
+          "pts": 21
         },
         {
           "pos": 11,
@@ -536,18 +536,11 @@
           "score": "vs"
         },
         {
-          "home": "Málaga",
-          "away": "Barça",
-          "utcDate": "2026-12-12T17:30:00Z",
-          "status": "IN_PLAY",
-          "score": "0 - 3"
-        },
-        {
           "home": "Real Betis",
           "away": "Santander",
           "utcDate": "2026-12-12T20:00:00Z",
-          "status": "TIMED",
-          "score": "vs"
+          "status": "IN_PLAY",
+          "score": "0 - 0"
         },
         {
           "home": "Atleti",
@@ -629,6 +622,13 @@
         {
           "home": "Getafe",
           "away": "Levante",
+          "utcDate": "2026-12-20T17:30:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Alavés",
+          "away": "Elche",
           "utcDate": "2026-12-20T17:30:00Z",
           "status": "TIMED",
           "score": "vs"
@@ -728,11 +728,11 @@
         {
           "pos": 5,
           "team": "Como 1907",
-          "played": 14,
+          "played": 15,
           "won": 9,
-          "draw": 2,
+          "draw": 3,
           "lost": 3,
-          "pts": 29
+          "pts": 30
         },
         {
           "pos": 6,
@@ -755,11 +755,11 @@
         {
           "pos": 8,
           "team": "Bologna",
-          "played": 14,
+          "played": 15,
           "won": 6,
-          "draw": 4,
+          "draw": 5,
           "lost": 4,
-          "pts": 22
+          "pts": 23
         },
         {
           "pos": 9,
@@ -872,9 +872,9 @@
       ],
       "matches": [
         {
-          "home": "Udinese",
-          "away": "Frosinone",
-          "utcDate": "2026-12-11T19:45:00Z",
+          "home": "Cagliari",
+          "away": "Venezia FC",
+          "utcDate": "2026-12-12T14:00:00Z",
           "status": "TIMED",
           "score": "vs"
         },
@@ -882,8 +882,8 @@
           "home": "Lecce",
           "away": "Sassuolo",
           "utcDate": "2026-12-12T17:00:00Z",
-          "status": "IN_PLAY",
-          "score": "0 - 2"
+          "status": "TIMED",
+          "score": "vs"
         },
         {
           "home": "Como 1907",

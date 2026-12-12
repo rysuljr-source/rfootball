@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T17:53:49.366Z",
+  "updatedAt": "2026-12-12T18:51:27.200Z",
   "leagues": {
     "PL": {
       "standings": [
@@ -190,7 +190,7 @@
           "away": "Chelsea",
           "utcDate": "2026-12-12T17:30:00Z",
           "status": "IN_PLAY",
-          "score": "0 - 0"
+          "score": "1 - 1"
         },
         {
           "home": "Sunderland",
@@ -295,7 +295,7 @@
         {
           "name": "Erling Haaland",
           "team": "Man City",
-          "goals": 12
+          "goals": 13
         },
         {
           "name": "Thierno Barry",
@@ -540,7 +540,7 @@
           "away": "Barça",
           "utcDate": "2026-12-12T17:30:00Z",
           "status": "IN_PLAY",
-          "score": "0 - 1"
+          "score": "0 - 3"
         },
         {
           "home": "Real Betis",
@@ -638,7 +638,7 @@
         {
           "name": "Raphinha",
           "team": "Barça",
-          "goals": 21
+          "goals": 22
         },
         {
           "name": "Kylian Mbappé",
@@ -656,14 +656,14 @@
           "goals": 12
         },
         {
-          "name": "Ante Budimir",
-          "team": "Osasuna",
+          "name": "Fermín López",
+          "team": "Barça",
           "goals": 10
         },
         {
-          "name": "Fermín López",
-          "team": "Barça",
-          "goals": 9
+          "name": "Ante Budimir",
+          "team": "Osasuna",
+          "goals": 10
         },
         {
           "name": "Roberto Fernández",
@@ -872,9 +872,9 @@
       ],
       "matches": [
         {
-          "home": "Cagliari",
-          "away": "Venezia FC",
-          "utcDate": "2026-12-12T14:00:00Z",
+          "home": "Udinese",
+          "away": "Frosinone",
+          "utcDate": "2026-12-11T19:45:00Z",
           "status": "TIMED",
           "score": "vs"
         },
@@ -882,8 +882,8 @@
           "home": "Lecce",
           "away": "Sassuolo",
           "utcDate": "2026-12-12T17:00:00Z",
-          "status": "TIMED",
-          "score": "vs"
+          "status": "IN_PLAY",
+          "score": "0 - 2"
         },
         {
           "home": "Como 1907",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T03:00:00.514Z",
+  "updatedAt": "2026-12-12T04:32:06.350Z",
   "leagues": {
     "PL": {
       "standings": [
@@ -529,6 +529,13 @@
       ],
       "matches": [
         {
+          "home": "Elche",
+          "away": "Sevilla FC",
+          "utcDate": "2026-12-11T20:00:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
           "home": "Levante",
           "away": "Alavés",
           "utcDate": "2026-12-12T13:00:00Z",
@@ -623,13 +630,6 @@
           "home": "Rayo Vallecano",
           "away": "Málaga",
           "utcDate": "2026-12-20T13:00:00Z",
-          "status": "TIMED",
-          "score": "vs"
-        },
-        {
-          "home": "Celta",
-          "away": "Atleti",
-          "utcDate": "2026-12-20T15:15:00Z",
           "status": "TIMED",
           "score": "vs"
         }

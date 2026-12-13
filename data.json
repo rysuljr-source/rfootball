@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T12:28:27.345Z",
+  "updatedAt": "2026-12-13T13:56:02.619Z",
   "leagues": {
     "PL": {
       "standings": [
@@ -367,11 +367,11 @@
         {
           "pos": 3,
           "team": "Atleti",
-          "played": 16,
+          "played": 17,
           "won": 11,
-          "draw": 1,
+          "draw": 2,
           "lost": 4,
-          "pts": 34
+          "pts": 35
         },
         {
           "pos": 4,
@@ -475,11 +475,11 @@
         {
           "pos": 15,
           "team": "Valencia",
-          "played": 15,
+          "played": 16,
           "won": 4,
-          "draw": 4,
+          "draw": 5,
           "lost": 7,
-          "pts": 16
+          "pts": 17
         },
         {
           "pos": 16,
@@ -532,8 +532,8 @@
           "home": "Atleti",
           "away": "Valencia",
           "utcDate": "2026-12-13T13:00:00Z",
-          "status": "TIMED",
-          "score": "vs"
+          "status": "IN_PLAY",
+          "score": "2 - 2"
         },
         {
           "home": "Deportivo",
@@ -671,6 +671,11 @@
           "goals": 8
         },
         {
+          "name": "Alejandro Grimaldo",
+          "team": "Atleti",
+          "goals": 8
+        },
+        {
           "name": "Pierre-Emerick Aubameyang",
           "team": "Deportivo",
           "goals": 7
@@ -679,11 +684,6 @@
           "name": "Álex Baena",
           "team": "Atleti",
           "goals": 7
-        },
-        {
-          "name": "Sergio Camello",
-          "team": "Rayo Vallecano",
-          "goals": 7
         }
       ]
     },
@@ -691,21 +691,21 @@
       "standings": [
         {
           "pos": 1,
-          "team": "Roma",
+          "team": "Lazio",
           "played": 15,
-          "won": 11,
+          "won": 12,
           "draw": 3,
-          "lost": 1,
-          "pts": 36
+          "lost": 0,
+          "pts": 39
         },
         {
           "pos": 2,
-          "team": "Lazio",
+          "team": "Roma",
           "played": 15,
-          "won": 11,
+          "won": 10,
           "draw": 3,
-          "lost": 1,
-          "pts": 36
+          "lost": 2,
+          "pts": 33
         },
         {
           "pos": 3,
@@ -875,8 +875,8 @@
           "home": "Lazio",
           "away": "Roma",
           "utcDate": "2026-12-13T11:30:00Z",
-          "status": "IN_PLAY",
-          "score": "1 - 2"
+          "status": "TIMED",
+          "score": "vs"
         },
         {
           "home": "Inter",

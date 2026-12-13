@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T20:12:01.509Z",
+  "updatedAt": "2026-12-13T21:29:00.738Z",
   "leagues": {
     "PL": {
       "standings": [
@@ -186,13 +186,6 @@
       ],
       "matches": [
         {
-          "home": "Crystal Palace",
-          "away": "Man United",
-          "utcDate": "2026-12-13T19:00:00Z",
-          "status": "IN_PLAY",
-          "score": "1 - 0"
-        },
-        {
           "home": "Hull City",
           "away": "Tottenham",
           "utcDate": "2026-12-14T20:00:00Z",
@@ -289,6 +282,13 @@
           "utcDate": "2026-12-26T15:00:00Z",
           "status": "TIMED",
           "score": "vs"
+        },
+        {
+          "home": "Tottenham",
+          "away": "Bournemouth",
+          "utcDate": "2026-12-26T15:00:00Z",
+          "status": "TIMED",
+          "score": "vs"
         }
       ],
       "scorers": [
@@ -359,10 +359,10 @@
           "pos": 2,
           "team": "Real Madrid",
           "played": 17,
-          "won": 12,
-          "draw": 2,
+          "won": 13,
+          "draw": 1,
           "lost": 3,
-          "pts": 38
+          "pts": 40
         },
         {
           "pos": 3,
@@ -438,20 +438,20 @@
         },
         {
           "pos": 11,
-          "team": "Osasuna",
-          "played": 16,
-          "won": 5,
-          "draw": 5,
-          "lost": 6,
-          "pts": 20
-        },
-        {
-          "pos": 12,
           "team": "Deportivo",
           "played": 16,
           "won": 4,
           "draw": 7,
           "lost": 5,
+          "pts": 19
+        },
+        {
+          "pos": 12,
+          "team": "Osasuna",
+          "played": 16,
+          "won": 5,
+          "draw": 4,
+          "lost": 7,
           "pts": 19
         },
         {
@@ -533,7 +533,7 @@
           "away": "Osasuna",
           "utcDate": "2026-12-13T20:00:00Z",
           "status": "IN_PLAY",
-          "score": "0 - 0"
+          "score": "2 - 0"
         },
         {
           "home": "Espanyol",
@@ -643,7 +643,7 @@
         {
           "name": "Kylian Mbappé",
           "team": "Real Madrid",
-          "goals": 14
+          "goals": 15
         },
         {
           "name": "Yassir Zabiri",
@@ -872,32 +872,11 @@
       ],
       "matches": [
         {
-          "home": "Lazio",
-          "away": "Roma",
-          "utcDate": "2026-12-13T11:30:00Z",
-          "status": "TIMED",
-          "score": "vs"
-        },
-        {
-          "home": "Inter",
-          "away": "Torino",
-          "utcDate": "2026-12-13T14:00:00Z",
-          "status": "TIMED",
-          "score": "vs"
-        },
-        {
-          "home": "Parma",
-          "away": "Fiorentina",
-          "utcDate": "2026-12-13T17:00:00Z",
-          "status": "TIMED",
-          "score": "vs"
-        },
-        {
           "home": "Napoli",
           "away": "Milan",
           "utcDate": "2026-12-13T19:45:00Z",
-          "status": "TIMED",
-          "score": "vs"
+          "status": "IN_PLAY",
+          "score": "1 - 1"
         },
         {
           "home": "Atalanta",
@@ -973,6 +952,27 @@
           "home": "Genoa",
           "away": "Udinese",
           "utcDate": "2026-12-20T17:00:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Atalanta",
+          "away": "Napoli",
+          "utcDate": "2026-12-20T19:45:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Cagliari",
+          "away": "Genoa",
+          "utcDate": "2027-01-02T11:30:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Torino",
+          "away": "Venezia FC",
+          "utcDate": "2027-01-02T14:00:00Z",
           "status": "TIMED",
           "score": "vs"
         }

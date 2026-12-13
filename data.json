@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T14:56:32.937Z",
+  "updatedAt": "2026-12-13T15:54:56.171Z",
   "leagues": {
     "PL": {
       "standings": [
@@ -7,10 +7,10 @@
           "pos": 1,
           "team": "Arsenal",
           "played": 15,
-          "won": 9,
-          "draw": 5,
+          "won": 10,
+          "draw": 4,
           "lost": 1,
-          "pts": 32
+          "pts": 34
         },
         {
           "pos": 2,
@@ -68,16 +68,16 @@
         },
         {
           "pos": 8,
-          "team": "Bournemouth",
+          "team": "Newcastle",
           "played": 15,
           "won": 6,
-          "draw": 5,
-          "lost": 4,
-          "pts": 23
+          "draw": 4,
+          "lost": 5,
+          "pts": 22
         },
         {
           "pos": 9,
-          "team": "Newcastle",
+          "team": "Bournemouth",
           "played": 15,
           "won": 6,
           "draw": 4,
@@ -190,21 +190,21 @@
           "away": "Nottingham",
           "utcDate": "2026-12-13T14:00:00Z",
           "status": "IN_PLAY",
-          "score": "1 - 1"
+          "score": "2 - 2"
         },
         {
           "home": "Brighton Hove",
           "away": "Everton",
           "utcDate": "2026-12-13T14:00:00Z",
           "status": "IN_PLAY",
-          "score": "1 - 0"
+          "score": "2 - 1"
         },
         {
           "home": "Arsenal",
           "away": "Bournemouth",
           "utcDate": "2026-12-13T14:00:00Z",
           "status": "IN_PLAY",
-          "score": "1 - 1"
+          "score": "4 - 1"
         },
         {
           "home": "Coventry City",
@@ -403,10 +403,10 @@
         {
           "pos": 7,
           "team": "Athletic",
-          "played": 15,
+          "played": 16,
           "won": 6,
           "draw": 5,
-          "lost": 4,
+          "lost": 5,
           "pts": 23
         },
         {
@@ -429,6 +429,15 @@
         },
         {
           "pos": 10,
+          "team": "Deportivo",
+          "played": 16,
+          "won": 5,
+          "draw": 6,
+          "lost": 5,
+          "pts": 21
+        },
+        {
+          "pos": 11,
           "team": "Santander",
           "played": 16,
           "won": 6,
@@ -437,22 +446,13 @@
           "pts": 21
         },
         {
-          "pos": 11,
+          "pos": 12,
           "team": "Osasuna",
           "played": 15,
           "won": 5,
           "draw": 4,
           "lost": 6,
           "pts": 19
-        },
-        {
-          "pos": 12,
-          "team": "Deportivo",
-          "played": 15,
-          "won": 4,
-          "draw": 6,
-          "lost": 5,
-          "pts": 18
         },
         {
           "pos": 13,
@@ -529,18 +529,11 @@
       ],
       "matches": [
         {
-          "home": "Atleti",
-          "away": "Valencia",
-          "utcDate": "2026-12-13T13:00:00Z",
-          "status": "TIMED",
-          "score": "vs"
-        },
-        {
           "home": "Deportivo",
           "away": "Athletic",
           "utcDate": "2026-12-13T15:15:00Z",
-          "status": "TIMED",
-          "score": "vs"
+          "status": "IN_PLAY",
+          "score": "1 - 0"
         },
         {
           "home": "Real Sociedad",
@@ -632,6 +625,13 @@
           "utcDate": "2026-12-21T20:00:00Z",
           "status": "TIMED",
           "score": "vs"
+        },
+        {
+          "home": "Rayo Vallecano",
+          "away": "Atleti",
+          "utcDate": "2027-01-02T13:00:00Z",
+          "status": "TIMED",
+          "score": "vs"
         }
       ],
       "scorers": [
@@ -700,16 +700,16 @@
         },
         {
           "pos": 2,
-          "team": "Roma",
+          "team": "Inter",
           "played": 15,
           "won": 10,
-          "draw": 3,
-          "lost": 2,
-          "pts": 33
+          "draw": 4,
+          "lost": 1,
+          "pts": 34
         },
         {
           "pos": 3,
-          "team": "Inter",
+          "team": "Roma",
           "played": 15,
           "won": 10,
           "draw": 3,
@@ -781,15 +781,6 @@
         },
         {
           "pos": 11,
-          "team": "Torino",
-          "played": 15,
-          "won": 5,
-          "draw": 3,
-          "lost": 7,
-          "pts": 18
-        },
-        {
-          "pos": 12,
           "team": "Genoa",
           "played": 14,
           "won": 5,
@@ -798,13 +789,22 @@
           "pts": 17
         },
         {
-          "pos": 13,
+          "pos": 12,
           "team": "Cagliari",
           "played": 15,
           "won": 5,
           "draw": 2,
           "lost": 8,
           "pts": 17
+        },
+        {
+          "pos": 13,
+          "team": "Torino",
+          "played": 15,
+          "won": 4,
+          "draw": 4,
+          "lost": 7,
+          "pts": 16
         },
         {
           "pos": 14,
@@ -876,7 +876,7 @@
           "away": "Torino",
           "utcDate": "2026-12-13T14:00:00Z",
           "status": "IN_PLAY",
-          "score": "1 - 2"
+          "score": "3 - 3"
         },
         {
           "home": "Parma",
@@ -1014,17 +1014,17 @@
           "goals": 7
         },
         {
+          "name": "Lautaro Martínez",
+          "team": "Inter",
+          "goals": 7
+        },
+        {
           "name": "Tijjani Noslin",
           "team": "Lazio",
           "goals": 7
         },
         {
           "name": "Alphadjo Cisse",
-          "team": "Milan",
-          "goals": 6
-        },
-        {
-          "name": "Adrien Rabiot",
           "team": "Milan",
           "goals": 6
         }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T16:54:21.844Z",
+  "updatedAt": "2026-12-13T17:55:03.087Z",
   "leagues": {
     "PL": {
       "standings": [
@@ -68,20 +68,20 @@
         },
         {
           "pos": 8,
-          "team": "Newcastle",
-          "played": 15,
-          "won": 6,
-          "draw": 4,
-          "lost": 5,
-          "pts": 22
-        },
-        {
-          "pos": 9,
           "team": "Aston Villa",
           "played": 15,
           "won": 5,
           "draw": 7,
           "lost": 3,
+          "pts": 22
+        },
+        {
+          "pos": 9,
+          "team": "Newcastle",
+          "played": 15,
+          "won": 6,
+          "draw": 4,
+          "lost": 5,
           "pts": 22
         },
         {
@@ -190,7 +190,7 @@
           "away": "Aston Villa",
           "utcDate": "2026-12-13T16:30:00Z",
           "status": "IN_PLAY",
-          "score": "0 - 1"
+          "score": "0 - 3"
         },
         {
           "home": "Crystal Palace",
@@ -298,6 +298,11 @@
           "goals": 13
         },
         {
+          "name": "Nicolas Jackson",
+          "team": "Aston Villa",
+          "goals": 8
+        },
+        {
           "name": "Thierno Barry",
           "team": "Everton",
           "goals": 7
@@ -310,11 +315,6 @@
         {
           "name": "Dominic Calvert-Lewin",
           "team": "Leeds United",
-          "goals": 7
-        },
-        {
-          "name": "Nicolas Jackson",
-          "team": "Aston Villa",
           "goals": 7
         },
         {
@@ -393,6 +393,15 @@
         },
         {
           "pos": 6,
+          "team": "Athletic",
+          "played": 16,
+          "won": 6,
+          "draw": 6,
+          "lost": 4,
+          "pts": 24
+        },
+        {
+          "pos": 7,
           "team": "Villarreal",
           "played": 16,
           "won": 7,
@@ -401,22 +410,13 @@
           "pts": 24
         },
         {
-          "pos": 7,
-          "team": "Athletic",
-          "played": 16,
-          "won": 6,
-          "draw": 5,
-          "lost": 5,
-          "pts": 23
-        },
-        {
           "pos": 8,
           "team": "Real Sociedad",
-          "played": 16,
+          "played": 17,
           "won": 7,
-          "draw": 1,
+          "draw": 2,
           "lost": 8,
-          "pts": 22
+          "pts": 23
         },
         {
           "pos": 9,
@@ -429,21 +429,21 @@
         },
         {
           "pos": 10,
-          "team": "Deportivo",
-          "played": 16,
-          "won": 5,
-          "draw": 6,
-          "lost": 5,
-          "pts": 21
-        },
-        {
-          "pos": 11,
           "team": "Santander",
           "played": 16,
           "won": 6,
           "draw": 3,
           "lost": 7,
           "pts": 21
+        },
+        {
+          "pos": 11,
+          "team": "Deportivo",
+          "played": 16,
+          "won": 4,
+          "draw": 7,
+          "lost": 5,
+          "pts": 19
         },
         {
           "pos": 12,
@@ -483,6 +483,15 @@
         },
         {
           "pos": 16,
+          "team": "Getafe",
+          "played": 16,
+          "won": 3,
+          "draw": 5,
+          "lost": 8,
+          "pts": 14
+        },
+        {
+          "pos": 17,
           "team": "Celta",
           "played": 15,
           "won": 2,
@@ -491,21 +500,12 @@
           "pts": 13
         },
         {
-          "pos": 17,
+          "pos": 18,
           "team": "Levante",
           "played": 16,
           "won": 2,
           "draw": 7,
           "lost": 7,
-          "pts": 13
-        },
-        {
-          "pos": 18,
-          "team": "Getafe",
-          "played": 15,
-          "won": 3,
-          "draw": 4,
-          "lost": 8,
           "pts": 13
         },
         {
@@ -529,18 +529,11 @@
       ],
       "matches": [
         {
-          "home": "Deportivo",
-          "away": "Athletic",
-          "utcDate": "2026-12-13T15:15:00Z",
-          "status": "IN_PLAY",
-          "score": "1 - 0"
-        },
-        {
           "home": "Real Sociedad",
           "away": "Getafe",
           "utcDate": "2026-12-13T17:30:00Z",
-          "status": "TIMED",
-          "score": "vs"
+          "status": "IN_PLAY",
+          "score": "0 - 0"
         },
         {
           "home": "Real Madrid",
@@ -630,6 +623,13 @@
           "home": "Rayo Vallecano",
           "away": "Atleti",
           "utcDate": "2027-01-02T13:00:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Levante",
+          "away": "Valencia",
+          "utcDate": "2027-01-02T15:15:00Z",
           "status": "TIMED",
           "score": "vs"
         }
@@ -827,10 +827,10 @@
         {
           "pos": 16,
           "team": "Fiorentina",
-          "played": 14,
+          "played": 15,
           "won": 3,
           "draw": 3,
-          "lost": 8,
+          "lost": 9,
           "pts": 12
         },
         {
@@ -844,7 +844,7 @@
         },
         {
           "pos": 18,
-          "team": "Venezia FC",
+          "team": "Parma",
           "played": 15,
           "won": 3,
           "draw": 2,
@@ -853,21 +853,21 @@
         },
         {
           "pos": 19,
+          "team": "Venezia FC",
+          "played": 15,
+          "won": 3,
+          "draw": 2,
+          "lost": 10,
+          "pts": 11
+        },
+        {
+          "pos": 20,
           "team": "Udinese",
           "played": 15,
           "won": 2,
           "draw": 3,
           "lost": 10,
           "pts": 9
-        },
-        {
-          "pos": 20,
-          "team": "Parma",
-          "played": 14,
-          "won": 2,
-          "draw": 2,
-          "lost": 10,
-          "pts": 8
         }
       ],
       "matches": [
@@ -875,8 +875,8 @@
           "home": "Parma",
           "away": "Fiorentina",
           "utcDate": "2026-12-13T17:00:00Z",
-          "status": "TIMED",
-          "score": "vs"
+          "status": "IN_PLAY",
+          "score": "1 - 0"
         },
         {
           "home": "Napoli",

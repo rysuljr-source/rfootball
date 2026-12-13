@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T17:55:03.087Z",
+  "updatedAt": "2026-12-13T18:54:04.337Z",
   "leagues": {
     "PL": {
       "standings": [
@@ -186,13 +186,6 @@
       ],
       "matches": [
         {
-          "home": "Coventry City",
-          "away": "Aston Villa",
-          "utcDate": "2026-12-13T16:30:00Z",
-          "status": "IN_PLAY",
-          "score": "0 - 3"
-        },
-        {
           "home": "Crystal Palace",
           "away": "Man United",
           "utcDate": "2026-12-13T19:00:00Z",
@@ -289,6 +282,13 @@
           "utcDate": "2026-12-26T15:00:00Z",
           "status": "TIMED",
           "score": "vs"
+        },
+        {
+          "home": "Fulham",
+          "away": "Brighton Hove",
+          "utcDate": "2026-12-26T15:00:00Z",
+          "status": "TIMED",
+          "score": "vs"
         }
       ],
       "scorers": [
@@ -300,7 +300,7 @@
         {
           "name": "Nicolas Jackson",
           "team": "Aston Villa",
-          "goals": 8
+          "goals": 9
         },
         {
           "name": "Thierno Barry",
@@ -333,13 +333,13 @@
           "goals": 6
         },
         {
-          "name": "Evanilson",
-          "team": "Bournemouth",
+          "name": "Alysson",
+          "team": "Aston Villa",
           "goals": 6
         },
         {
-          "name": "Oliver McBurnie",
-          "team": "Hull City",
+          "name": "Evanilson",
+          "team": "Bournemouth",
           "goals": 6
         }
       ]
@@ -393,6 +393,15 @@
         },
         {
           "pos": 6,
+          "team": "Real Sociedad",
+          "played": 17,
+          "won": 8,
+          "draw": 1,
+          "lost": 8,
+          "pts": 25
+        },
+        {
+          "pos": 7,
           "team": "Athletic",
           "played": 16,
           "won": 6,
@@ -401,22 +410,13 @@
           "pts": 24
         },
         {
-          "pos": 7,
+          "pos": 8,
           "team": "Villarreal",
           "played": 16,
           "won": 7,
           "draw": 3,
           "lost": 6,
           "pts": 24
-        },
-        {
-          "pos": 8,
-          "team": "Real Sociedad",
-          "played": 17,
-          "won": 7,
-          "draw": 2,
-          "lost": 8,
-          "pts": 23
         },
         {
           "pos": 9,
@@ -483,15 +483,6 @@
         },
         {
           "pos": 16,
-          "team": "Getafe",
-          "played": 16,
-          "won": 3,
-          "draw": 5,
-          "lost": 8,
-          "pts": 14
-        },
-        {
-          "pos": 17,
           "team": "Celta",
           "played": 15,
           "won": 2,
@@ -500,12 +491,21 @@
           "pts": 13
         },
         {
-          "pos": 18,
+          "pos": 17,
           "team": "Levante",
           "played": 16,
           "won": 2,
           "draw": 7,
           "lost": 7,
+          "pts": 13
+        },
+        {
+          "pos": 18,
+          "team": "Getafe",
+          "played": 16,
+          "won": 3,
+          "draw": 4,
+          "lost": 9,
           "pts": 13
         },
         {
@@ -533,7 +533,7 @@
           "away": "Getafe",
           "utcDate": "2026-12-13T17:30:00Z",
           "status": "IN_PLAY",
-          "score": "0 - 0"
+          "score": "1 - 0"
         },
         {
           "home": "Real Madrid",

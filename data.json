@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T11:04:45.783Z",
+  "updatedAt": "2026-12-13T12:28:27.345Z",
   "leagues": {
     "PL": {
       "standings": [
@@ -691,21 +691,21 @@
       "standings": [
         {
           "pos": 1,
-          "team": "Lazio",
-          "played": 14,
+          "team": "Roma",
+          "played": 15,
           "won": 11,
           "draw": 3,
-          "lost": 0,
+          "lost": 1,
           "pts": 36
         },
         {
           "pos": 2,
-          "team": "Roma",
-          "played": 14,
-          "won": 10,
+          "team": "Lazio",
+          "played": 15,
+          "won": 11,
           "draw": 3,
           "lost": 1,
-          "pts": 33
+          "pts": 36
         },
         {
           "pos": 3,
@@ -875,8 +875,8 @@
           "home": "Lazio",
           "away": "Roma",
           "utcDate": "2026-12-13T11:30:00Z",
-          "status": "TIMED",
-          "score": "vs"
+          "status": "IN_PLAY",
+          "score": "1 - 2"
         },
         {
           "home": "Inter",
@@ -981,7 +981,7 @@
         {
           "name": "Donyell Malen",
           "team": "Roma",
-          "goals": 13
+          "goals": 14
         },
         {
           "name": "Gustavo Varela",
@@ -1014,6 +1014,11 @@
           "goals": 7
         },
         {
+          "name": "Tijjani Noslin",
+          "team": "Lazio",
+          "goals": 7
+        },
+        {
           "name": "Alphadjo Cisse",
           "team": "Milan",
           "goals": 6
@@ -1021,11 +1026,6 @@
         {
           "name": "Adrien Rabiot",
           "team": "Milan",
-          "goals": 6
-        },
-        {
-          "name": "Milutin Osmajić",
-          "team": "Genoa",
           "goals": 6
         }
       ]

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T21:30:31.167Z",
+  "updatedAt": "2026-12-14T23:02:59.271Z",
   "leagues": {
     "PL": {
       "standings": [
@@ -186,13 +186,6 @@
       ],
       "matches": [
         {
-          "home": "Hull City",
-          "away": "Tottenham",
-          "utcDate": "2026-12-14T20:00:00Z",
-          "status": "TIMED",
-          "score": "vs"
-        },
-        {
           "home": "Brentford",
           "away": "Newcastle",
           "utcDate": "2026-12-19T12:30:00Z",
@@ -286,6 +279,13 @@
         {
           "home": "Tottenham",
           "away": "Bournemouth",
+          "utcDate": "2026-12-26T15:00:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Ipswich Town",
+          "away": "Brentford",
           "utcDate": "2026-12-26T15:00:00Z",
           "status": "TIMED",
           "score": "vs"
@@ -438,15 +438,6 @@
         },
         {
           "pos": 11,
-          "team": "Espanyol",
-          "played": 16,
-          "won": 5,
-          "draw": 5,
-          "lost": 6,
-          "pts": 20
-        },
-        {
-          "pos": 12,
           "team": "Deportivo",
           "played": 16,
           "won": 4,
@@ -455,13 +446,22 @@
           "pts": 19
         },
         {
-          "pos": 13,
+          "pos": 12,
           "team": "Osasuna",
           "played": 16,
           "won": 5,
           "draw": 4,
           "lost": 7,
           "pts": 19
+        },
+        {
+          "pos": 13,
+          "team": "Espanyol",
+          "played": 16,
+          "won": 4,
+          "draw": 6,
+          "lost": 6,
+          "pts": 18
         },
         {
           "pos": 14,
@@ -486,9 +486,9 @@
           "team": "Celta",
           "played": 16,
           "won": 2,
-          "draw": 7,
-          "lost": 7,
-          "pts": 13
+          "draw": 8,
+          "lost": 6,
+          "pts": 14
         },
         {
           "pos": 17,
@@ -528,13 +528,6 @@
         }
       ],
       "matches": [
-        {
-          "home": "Espanyol",
-          "away": "Celta",
-          "utcDate": "2026-12-14T20:00:00Z",
-          "status": "IN_PLAY",
-          "score": "1 - 0"
-        },
         {
           "home": "Sevilla FC",
           "away": "Santander",
@@ -630,6 +623,13 @@
           "home": "Espanyol",
           "away": "Barça",
           "utcDate": "2027-01-02T20:00:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Villarreal",
+          "away": "Sevilla FC",
+          "utcDate": "2027-01-03T13:00:00Z",
           "status": "TIMED",
           "score": "vs"
         }
@@ -748,9 +748,9 @@
           "team": "Juventus",
           "played": 15,
           "won": 7,
-          "draw": 4,
-          "lost": 4,
-          "pts": 25
+          "draw": 3,
+          "lost": 5,
+          "pts": 24
         },
         {
           "pos": 8,
@@ -810,10 +810,10 @@
           "pos": 14,
           "team": "Monza",
           "played": 15,
-          "won": 4,
-          "draw": 2,
+          "won": 5,
+          "draw": 1,
           "lost": 9,
-          "pts": 14
+          "pts": 16
         },
         {
           "pos": 15,
@@ -871,13 +871,6 @@
         }
       ],
       "matches": [
-        {
-          "home": "Juventus",
-          "away": "Monza",
-          "utcDate": "2026-12-14T19:45:00Z",
-          "status": "IN_PLAY",
-          "score": "1 - 1"
-        },
         {
           "home": "Frosinone",
           "away": "Lazio",
@@ -973,6 +966,13 @@
           "home": "Roma",
           "away": "Frosinone",
           "utcDate": "2027-01-02T17:00:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Monza",
+          "away": "Milan",
+          "utcDate": "2027-01-02T19:45:00Z",
           "status": "TIMED",
           "score": "vs"
         }

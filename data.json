@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T02:29:58.920Z",
+  "updatedAt": "2026-12-15T04:04:57.983Z",
   "leagues": {
     "PL": {
       "standings": [
@@ -186,13 +186,6 @@
       ],
       "matches": [
         {
-          "home": "Hull City",
-          "away": "Tottenham",
-          "utcDate": "2026-12-14T20:00:00Z",
-          "status": "TIMED",
-          "score": "vs"
-        },
-        {
           "home": "Brentford",
           "away": "Newcastle",
           "utcDate": "2026-12-19T12:30:00Z",
@@ -286,6 +279,13 @@
         {
           "home": "Tottenham",
           "away": "Bournemouth",
+          "utcDate": "2026-12-26T15:00:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Ipswich Town",
+          "away": "Brentford",
           "utcDate": "2026-12-26T15:00:00Z",
           "status": "TIMED",
           "score": "vs"

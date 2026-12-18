@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:54:34.969Z",
+  "updatedAt": "2026-12-18T18:28:21.948Z",
   "leagues": {
     "PL": {
       "standings": [
@@ -693,10 +693,10 @@
           "pos": 1,
           "team": "Lazio",
           "played": 16,
-          "won": 12,
-          "draw": 4,
+          "won": 13,
+          "draw": 3,
           "lost": 0,
-          "pts": 40
+          "pts": 42
         },
         {
           "pos": 2,
@@ -739,9 +739,9 @@
           "team": "Frosinone",
           "played": 16,
           "won": 8,
-          "draw": 4,
-          "lost": 4,
-          "pts": 28
+          "draw": 3,
+          "lost": 5,
+          "pts": 27
         },
         {
           "pos": 7,
@@ -876,7 +876,7 @@
           "away": "Lazio",
           "utcDate": "2026-12-18T17:30:00Z",
           "status": "IN_PLAY",
-          "score": "0 - 0"
+          "score": "0 - 2"
         },
         {
           "home": "Lecce",

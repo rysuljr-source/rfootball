@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T19:17:50.633Z",
+  "updatedAt": "2026-12-18T20:59:24.048Z",
   "leagues": {
     "PL": {
       "standings": [
@@ -701,11 +701,11 @@
         {
           "pos": 2,
           "team": "Inter",
-          "played": 15,
-          "won": 10,
+          "played": 16,
+          "won": 11,
           "draw": 4,
           "lost": 1,
-          "pts": 34
+          "pts": 37
         },
         {
           "pos": 3,
@@ -818,10 +818,10 @@
         {
           "pos": 15,
           "team": "Lecce",
-          "played": 15,
+          "played": 16,
           "won": 4,
           "draw": 1,
-          "lost": 10,
+          "lost": 11,
           "pts": 13
         },
         {
@@ -872,18 +872,11 @@
       ],
       "matches": [
         {
-          "home": "Frosinone",
-          "away": "Lazio",
-          "utcDate": "2026-12-18T17:30:00Z",
-          "status": "IN_PLAY",
-          "score": "1 - 6"
-        },
-        {
           "home": "Lecce",
           "away": "Inter",
           "utcDate": "2026-12-18T19:45:00Z",
-          "status": "TIMED",
-          "score": "vs"
+          "status": "IN_PLAY",
+          "score": "0 - 3"
         },
         {
           "home": "Sassuolo",
@@ -975,6 +968,13 @@
           "utcDate": "2027-01-02T19:45:00Z",
           "status": "TIMED",
           "score": "vs"
+        },
+        {
+          "home": "Inter",
+          "away": "Sassuolo",
+          "utcDate": "2027-01-03T11:30:00Z",
+          "status": "TIMED",
+          "score": "vs"
         }
       ],
       "scorers": [
@@ -994,6 +994,11 @@
           "goals": 10
         },
         {
+          "name": "Francesco Esposito",
+          "team": "Inter",
+          "goals": 9
+        },
+        {
           "name": "Antonio Raimondo",
           "team": "Frosinone",
           "goals": 9
@@ -1002,11 +1007,6 @@
           "name": "Marcus Thuram-Ulien",
           "team": "Inter",
           "goals": 9
-        },
-        {
-          "name": "Francesco Esposito",
-          "team": "Inter",
-          "goals": 8
         },
         {
           "name": "Anastasios Douvikas",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T20:59:24.048Z",
+  "updatedAt": "2026-12-18T21:29:02.135Z",
   "leagues": {
     "PL": {
       "standings": [
@@ -876,7 +876,7 @@
           "away": "Inter",
           "utcDate": "2026-12-18T19:45:00Z",
           "status": "IN_PLAY",
-          "score": "0 - 3"
+          "score": "1 - 4"
         },
         {
           "home": "Sassuolo",
@@ -994,6 +994,11 @@
           "goals": 10
         },
         {
+          "name": "Marcus Thuram-Ulien",
+          "team": "Inter",
+          "goals": 10
+        },
+        {
           "name": "Francesco Esposito",
           "team": "Inter",
           "goals": 9
@@ -1001,11 +1006,6 @@
         {
           "name": "Antonio Raimondo",
           "team": "Frosinone",
-          "goals": 9
-        },
-        {
-          "name": "Marcus Thuram-Ulien",
-          "team": "Inter",
           "goals": 9
         },
         {

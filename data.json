@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T21:29:02.135Z",
+  "updatedAt": "2026-12-18T22:00:05.194Z",
   "leagues": {
     "PL": {
       "standings": [
@@ -872,13 +872,6 @@
       ],
       "matches": [
         {
-          "home": "Lecce",
-          "away": "Inter",
-          "utcDate": "2026-12-18T19:45:00Z",
-          "status": "IN_PLAY",
-          "score": "1 - 4"
-        },
-        {
           "home": "Sassuolo",
           "away": "Parma",
           "utcDate": "2026-12-19T14:00:00Z",
@@ -973,6 +966,13 @@
           "home": "Inter",
           "away": "Sassuolo",
           "utcDate": "2027-01-03T11:30:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Udinese",
+          "away": "Atalanta",
+          "utcDate": "2027-01-03T14:00:00Z",
           "status": "TIMED",
           "score": "vs"
         }

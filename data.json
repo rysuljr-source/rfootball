@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T12:24:47.712Z",
+  "updatedAt": "2026-12-19T13:14:45.811Z",
   "leagues": {
     "PL": {
       "standings": [
@@ -32,21 +32,21 @@
         },
         {
           "pos": 4,
+          "team": "Brentford",
+          "played": 16,
+          "won": 6,
+          "draw": 8,
+          "lost": 2,
+          "pts": 26
+        },
+        {
+          "pos": 5,
           "team": "Liverpool",
           "played": 15,
           "won": 7,
           "draw": 5,
           "lost": 3,
           "pts": 26
-        },
-        {
-          "pos": 5,
-          "team": "Brentford",
-          "played": 15,
-          "won": 6,
-          "draw": 7,
-          "lost": 2,
-          "pts": 25
         },
         {
           "pos": 6,
@@ -77,20 +77,20 @@
         },
         {
           "pos": 9,
+          "team": "Newcastle",
+          "played": 16,
+          "won": 6,
+          "draw": 5,
+          "lost": 5,
+          "pts": 23
+        },
+        {
+          "pos": 10,
           "team": "Aston Villa",
           "played": 15,
           "won": 5,
           "draw": 7,
           "lost": 3,
-          "pts": 22
-        },
-        {
-          "pos": 10,
-          "team": "Newcastle",
-          "played": 15,
-          "won": 6,
-          "draw": 4,
-          "lost": 5,
           "pts": 22
         },
         {
@@ -189,8 +189,8 @@
           "home": "Brentford",
           "away": "Newcastle",
           "utcDate": "2026-12-19T12:30:00Z",
-          "status": "TIMED",
-          "score": "vs"
+          "status": "IN_PLAY",
+          "score": "1 - 1"
         },
         {
           "home": "Leeds United",
@@ -318,6 +318,11 @@
           "goals": 7
         },
         {
+          "name": "Harvey Barnes",
+          "team": "Newcastle",
+          "goals": 7
+        },
+        {
           "name": "Oliver McBurnie",
           "team": "Hull City",
           "goals": 7
@@ -330,11 +335,6 @@
         {
           "name": "Morgan Rogers",
           "team": "Chelsea",
-          "goals": 6
-        },
-        {
-          "name": "Harvey Barnes",
-          "team": "Newcastle",
           "goals": 6
         },
         {
@@ -385,11 +385,11 @@
         {
           "pos": 5,
           "team": "Sevilla FC",
-          "played": 16,
+          "played": 17,
           "won": 7,
-          "draw": 5,
+          "draw": 6,
           "lost": 4,
-          "pts": 26
+          "pts": 27
         },
         {
           "pos": 6,
@@ -420,20 +420,20 @@
         },
         {
           "pos": 9,
+          "team": "Santander",
+          "played": 17,
+          "won": 6,
+          "draw": 4,
+          "lost": 7,
+          "pts": 22
+        },
+        {
+          "pos": 10,
           "team": "Alavés",
           "played": 16,
           "won": 5,
           "draw": 6,
           "lost": 5,
-          "pts": 21
-        },
-        {
-          "pos": 10,
-          "team": "Santander",
-          "played": 16,
-          "won": 6,
-          "draw": 3,
-          "lost": 7,
           "pts": 21
         },
         {
@@ -532,8 +532,8 @@
           "home": "Sevilla FC",
           "away": "Santander",
           "utcDate": "2026-12-19T13:00:00Z",
-          "status": "TIMED",
-          "score": "vs"
+          "status": "IN_PLAY",
+          "score": "0 - 0"
         },
         {
           "home": "Valencia",

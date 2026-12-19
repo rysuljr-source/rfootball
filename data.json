@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T19:53:30.500Z",
+  "updatedAt": "2026-12-19T20:17:24.201Z",
   "leagues": {
     "PL": {
       "standings": [
@@ -349,11 +349,11 @@
         {
           "pos": 1,
           "team": "Barça",
-          "played": 17,
-          "won": 16,
+          "played": 18,
+          "won": 17,
           "draw": 0,
           "lost": 1,
-          "pts": 48
+          "pts": 51
         },
         {
           "pos": 2,
@@ -403,10 +403,10 @@
         {
           "pos": 7,
           "team": "Real Sociedad",
-          "played": 17,
+          "played": 18,
           "won": 8,
           "draw": 1,
-          "lost": 8,
+          "lost": 9,
           "pts": 25
         },
         {
@@ -532,8 +532,8 @@
           "home": "Barça",
           "away": "Real Sociedad",
           "utcDate": "2026-12-19T20:00:00Z",
-          "status": "TIMED",
-          "score": "vs"
+          "status": "IN_PLAY",
+          "score": "2 - 0"
         },
         {
           "home": "Rayo Vallecano",
@@ -638,7 +638,7 @@
         {
           "name": "Raphinha",
           "team": "Barça",
-          "goals": 22
+          "goals": 24
         },
         {
           "name": "Kylian Mbappé",
@@ -721,9 +721,9 @@
           "team": "Roma",
           "played": 16,
           "won": 10,
-          "draw": 4,
-          "lost": 2,
-          "pts": 34
+          "draw": 3,
+          "lost": 3,
+          "pts": 33
         },
         {
           "pos": 5,
@@ -736,7 +736,7 @@
         },
         {
           "pos": 6,
-          "team": "Frosinone",
+          "team": "Juventus",
           "played": 16,
           "won": 8,
           "draw": 3,
@@ -745,12 +745,12 @@
         },
         {
           "pos": 7,
-          "team": "Juventus",
+          "team": "Frosinone",
           "played": 16,
-          "won": 7,
-          "draw": 4,
+          "won": 8,
+          "draw": 3,
           "lost": 5,
-          "pts": 25
+          "pts": 27
         },
         {
           "pos": 8,
@@ -876,7 +876,7 @@
           "away": "Juventus",
           "utcDate": "2026-12-19T19:45:00Z",
           "status": "IN_PLAY",
-          "score": "0 - 0"
+          "score": "0 - 1"
         },
         {
           "home": "Fiorentina",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T15:21:32.851Z",
+  "updatedAt": "2026-12-19T16:23:34.995Z",
   "leagues": {
     "PL": {
       "standings": [
@@ -16,10 +16,10 @@
           "pos": 2,
           "team": "Man City",
           "played": 16,
-          "won": 8,
-          "draw": 5,
+          "won": 9,
+          "draw": 4,
           "lost": 3,
-          "pts": 29
+          "pts": 31
         },
         {
           "pos": 3,
@@ -50,15 +50,6 @@
         },
         {
           "pos": 6,
-          "team": "Hull City",
-          "played": 16,
-          "won": 6,
-          "draw": 7,
-          "lost": 3,
-          "pts": 25
-        },
-        {
-          "pos": 7,
           "team": "Leeds United",
           "played": 16,
           "won": 6,
@@ -67,7 +58,7 @@
           "pts": 25
         },
         {
-          "pos": 8,
+          "pos": 7,
           "team": "Newcastle",
           "played": 16,
           "won": 7,
@@ -76,21 +67,30 @@
           "pts": 25
         },
         {
+          "pos": 8,
+          "team": "Bournemouth",
+          "played": 16,
+          "won": 7,
+          "draw": 4,
+          "lost": 5,
+          "pts": 25
+        },
+        {
           "pos": 9,
+          "team": "Hull City",
+          "played": 16,
+          "won": 6,
+          "draw": 6,
+          "lost": 4,
+          "pts": 24
+        },
+        {
+          "pos": 10,
           "team": "Chelsea",
           "played": 15,
           "won": 7,
           "draw": 2,
           "lost": 6,
-          "pts": 23
-        },
-        {
-          "pos": 10,
-          "team": "Bournemouth",
-          "played": 16,
-          "won": 6,
-          "draw": 5,
-          "lost": 5,
           "pts": 23
         },
         {
@@ -122,20 +122,20 @@
         },
         {
           "pos": 14,
-          "team": "Coventry City",
-          "played": 16,
-          "won": 5,
-          "draw": 1,
-          "lost": 10,
-          "pts": 16
-        },
-        {
-          "pos": 15,
           "team": "Nottingham",
           "played": 15,
           "won": 3,
           "draw": 6,
           "lost": 6,
+          "pts": 15
+        },
+        {
+          "pos": 15,
+          "team": "Coventry City",
+          "played": 16,
+          "won": 5,
+          "draw": 0,
+          "lost": 11,
           "pts": 15
         },
         {
@@ -186,25 +186,32 @@
       ],
       "matches": [
         {
+          "home": "Brentford",
+          "away": "Newcastle",
+          "utcDate": "2026-12-19T12:30:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
           "home": "Leeds United",
           "away": "Fulham",
           "utcDate": "2026-12-19T15:00:00Z",
-          "status": "IN_PLAY",
-          "score": "0 - 0"
+          "status": "TIMED",
+          "score": "vs"
         },
         {
           "home": "Man City",
           "away": "Hull City",
           "utcDate": "2026-12-19T15:00:00Z",
-          "status": "IN_PLAY",
-          "score": "0 - 0"
+          "status": "TIMED",
+          "score": "vs"
         },
         {
           "home": "Bournemouth",
           "away": "Coventry City",
           "utcDate": "2026-12-19T15:00:00Z",
-          "status": "IN_PLAY",
-          "score": "0 - 0"
+          "status": "TIMED",
+          "score": "vs"
         },
         {
           "home": "Liverpool",
@@ -282,20 +289,13 @@
           "utcDate": "2026-12-26T15:00:00Z",
           "status": "TIMED",
           "score": "vs"
-        },
-        {
-          "home": "Hull City",
-          "away": "Liverpool",
-          "utcDate": "2026-12-26T17:30:00Z",
-          "status": "TIMED",
-          "score": "vs"
         }
       ],
       "scorers": [
         {
           "name": "Erling Haaland",
           "team": "Man City",
-          "goals": 13
+          "goals": 14
         },
         {
           "name": "Nicolas Jackson",
@@ -420,6 +420,15 @@
         },
         {
           "pos": 9,
+          "team": "Espanyol",
+          "played": 17,
+          "won": 5,
+          "draw": 6,
+          "lost": 6,
+          "pts": 21
+        },
+        {
+          "pos": 10,
           "team": "Alavés",
           "played": 16,
           "won": 5,
@@ -428,22 +437,13 @@
           "pts": 21
         },
         {
-          "pos": 10,
+          "pos": 11,
           "team": "Santander",
           "played": 17,
           "won": 6,
           "draw": 3,
           "lost": 8,
           "pts": 21
-        },
-        {
-          "pos": 11,
-          "team": "Espanyol",
-          "played": 17,
-          "won": 4,
-          "draw": 7,
-          "lost": 6,
-          "pts": 19
         },
         {
           "pos": 12,
@@ -465,21 +465,21 @@
         },
         {
           "pos": 14,
-          "team": "Valencia",
-          "played": 17,
-          "won": 4,
-          "draw": 6,
-          "lost": 7,
-          "pts": 18
-        },
-        {
-          "pos": 15,
           "team": "Rayo Vallecano",
           "played": 16,
           "won": 5,
           "draw": 3,
           "lost": 8,
           "pts": 18
+        },
+        {
+          "pos": 15,
+          "team": "Valencia",
+          "played": 17,
+          "won": 4,
+          "draw": 5,
+          "lost": 8,
+          "pts": 17
         },
         {
           "pos": 16,
@@ -533,7 +533,7 @@
           "away": "Espanyol",
           "utcDate": "2026-12-19T15:15:00Z",
           "status": "IN_PLAY",
-          "score": "0 - 0"
+          "score": "0 - 2"
         },
         {
           "home": "Osasuna",
@@ -668,7 +668,7 @@
         {
           "name": "Roberto Fernández",
           "team": "Espanyol",
-          "goals": 8
+          "goals": 9
         },
         {
           "name": "Alejandro Grimaldo",
@@ -817,12 +817,12 @@
         },
         {
           "pos": 15,
-          "team": "Parma",
+          "team": "Sassuolo",
           "played": 16,
           "won": 4,
-          "draw": 2,
-          "lost": 10,
-          "pts": 14
+          "draw": 3,
+          "lost": 9,
+          "pts": 15
         },
         {
           "pos": 16,
@@ -844,20 +844,20 @@
         },
         {
           "pos": 18,
-          "team": "Sassuolo",
-          "played": 16,
-          "won": 3,
-          "draw": 3,
-          "lost": 10,
-          "pts": 12
-        },
-        {
-          "pos": 19,
           "team": "Venezia FC",
           "played": 15,
           "won": 3,
           "draw": 2,
           "lost": 10,
+          "pts": 11
+        },
+        {
+          "pos": 19,
+          "team": "Parma",
+          "played": 16,
+          "won": 3,
+          "draw": 2,
+          "lost": 11,
           "pts": 11
         },
         {
@@ -871,13 +871,6 @@
         }
       ],
       "matches": [
-        {
-          "home": "Sassuolo",
-          "away": "Parma",
-          "utcDate": "2026-12-19T14:00:00Z",
-          "status": "IN_PLAY",
-          "score": "0 - 1"
-        },
         {
           "home": "Milan",
           "away": "Como 1907",
@@ -972,6 +965,13 @@
         {
           "home": "Udinese",
           "away": "Atalanta",
+          "utcDate": "2027-01-03T14:00:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Como 1907",
+          "away": "Lecce",
           "utcDate": "2027-01-03T14:00:00Z",
           "status": "TIMED",
           "score": "vs"

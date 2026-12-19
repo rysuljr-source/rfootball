@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T18:19:46.800Z",
+  "updatedAt": "2026-12-19T19:04:21.015Z",
   "leagues": {
     "PL": {
       "standings": [
@@ -23,15 +23,6 @@
         },
         {
           "pos": 3,
-          "team": "Liverpool",
-          "played": 16,
-          "won": 8,
-          "draw": 5,
-          "lost": 3,
-          "pts": 29
-        },
-        {
-          "pos": 4,
           "team": "Brighton Hove",
           "played": 15,
           "won": 8,
@@ -40,8 +31,17 @@
           "pts": 27
         },
         {
-          "pos": 5,
+          "pos": 4,
           "team": "Leeds United",
+          "played": 16,
+          "won": 7,
+          "draw": 6,
+          "lost": 3,
+          "pts": 27
+        },
+        {
+          "pos": 5,
+          "team": "Liverpool",
           "played": 16,
           "won": 7,
           "draw": 6,
@@ -107,9 +107,9 @@
           "team": "Tottenham",
           "played": 16,
           "won": 5,
-          "draw": 5,
-          "lost": 6,
-          "pts": 20
+          "draw": 6,
+          "lost": 5,
+          "pts": 21
         },
         {
           "pos": 13,
@@ -190,7 +190,7 @@
           "away": "Tottenham",
           "utcDate": "2026-12-19T17:30:00Z",
           "status": "IN_PLAY",
-          "score": "1 - 0"
+          "score": "1 - 1"
         },
         {
           "home": "Brighton Hove",
@@ -529,11 +529,25 @@
       ],
       "matches": [
         {
+          "home": "Sevilla FC",
+          "away": "Santander",
+          "utcDate": "2026-12-19T13:00:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Valencia",
+          "away": "Espanyol",
+          "utcDate": "2026-12-19T15:15:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
           "home": "Osasuna",
           "away": "Villarreal",
           "utcDate": "2026-12-19T17:30:00Z",
-          "status": "IN_PLAY",
-          "score": "1 - 3"
+          "status": "TIMED",
+          "score": "vs"
         },
         {
           "home": "Barça",
@@ -618,20 +632,6 @@
           "utcDate": "2027-01-03T13:00:00Z",
           "status": "TIMED",
           "score": "vs"
-        },
-        {
-          "home": "Real Madrid",
-          "away": "Getafe",
-          "utcDate": "2027-01-03T15:15:00Z",
-          "status": "TIMED",
-          "score": "vs"
-        },
-        {
-          "home": "Santander",
-          "away": "Athletic",
-          "utcDate": "2027-01-03T17:30:00Z",
-          "status": "TIMED",
-          "score": "vs"
         }
       ],
       "scorers": [
@@ -711,10 +711,10 @@
           "pos": 3,
           "team": "Milan",
           "played": 16,
-          "won": 11,
-          "draw": 4,
+          "won": 10,
+          "draw": 5,
           "lost": 1,
-          "pts": 37
+          "pts": 35
         },
         {
           "pos": 4,
@@ -730,9 +730,9 @@
           "team": "Como 1907",
           "played": 16,
           "won": 10,
-          "draw": 2,
-          "lost": 4,
-          "pts": 32
+          "draw": 3,
+          "lost": 3,
+          "pts": 33
         },
         {
           "pos": 6,
@@ -872,13 +872,6 @@
       ],
       "matches": [
         {
-          "home": "Milan",
-          "away": "Como 1907",
-          "utcDate": "2026-12-19T17:00:00Z",
-          "status": "IN_PLAY",
-          "score": "1 - 0"
-        },
-        {
           "home": "Roma",
           "away": "Juventus",
           "utcDate": "2026-12-19T19:45:00Z",
@@ -973,6 +966,13 @@
           "home": "Como 1907",
           "away": "Lecce",
           "utcDate": "2027-01-03T14:00:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Parma",
+          "away": "Napoli",
+          "utcDate": "2027-01-03T17:00:00Z",
           "status": "TIMED",
           "score": "vs"
         }

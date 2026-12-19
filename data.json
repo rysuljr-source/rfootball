@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T21:18:48.503Z",
+  "updatedAt": "2026-12-19T21:53:26.670Z",
   "leagues": {
     "PL": {
       "standings": [
@@ -533,7 +533,7 @@
           "away": "Real Sociedad",
           "utcDate": "2026-12-19T20:00:00Z",
           "status": "IN_PLAY",
-          "score": "2 - 0"
+          "score": "3 - 0"
         },
         {
           "home": "Rayo Vallecano",
@@ -872,11 +872,25 @@
       ],
       "matches": [
         {
+          "home": "Sassuolo",
+          "away": "Parma",
+          "utcDate": "2026-12-19T14:00:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Milan",
+          "away": "Como 1907",
+          "utcDate": "2026-12-19T17:00:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
           "home": "Roma",
           "away": "Juventus",
           "utcDate": "2026-12-19T19:45:00Z",
-          "status": "IN_PLAY",
-          "score": "0 - 2"
+          "status": "TIMED",
+          "score": "vs"
         },
         {
           "home": "Fiorentina",
@@ -959,20 +973,6 @@
           "home": "Udinese",
           "away": "Atalanta",
           "utcDate": "2027-01-03T14:00:00Z",
-          "status": "TIMED",
-          "score": "vs"
-        },
-        {
-          "home": "Como 1907",
-          "away": "Lecce",
-          "utcDate": "2027-01-03T14:00:00Z",
-          "status": "TIMED",
-          "score": "vs"
-        },
-        {
-          "home": "Parma",
-          "away": "Napoli",
-          "utcDate": "2027-01-03T17:00:00Z",
           "status": "TIMED",
           "score": "vs"
         }

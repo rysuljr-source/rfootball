@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T14:22:44.289Z",
+  "updatedAt": "2026-12-19T14:55:42.853Z",
   "leagues": {
     "PL": {
       "standings": [
@@ -186,13 +186,6 @@
       ],
       "matches": [
         {
-          "home": "Brentford",
-          "away": "Newcastle",
-          "utcDate": "2026-12-19T12:30:00Z",
-          "status": "IN_PLAY",
-          "score": "1 - 4"
-        },
-        {
           "home": "Leeds United",
           "away": "Fulham",
           "utcDate": "2026-12-19T15:00:00Z",
@@ -287,6 +280,13 @@
           "home": "Ipswich Town",
           "away": "Brentford",
           "utcDate": "2026-12-26T15:00:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Hull City",
+          "away": "Liverpool",
+          "utcDate": "2026-12-26T17:30:00Z",
           "status": "TIMED",
           "score": "vs"
         }
@@ -533,7 +533,7 @@
           "away": "Santander",
           "utcDate": "2026-12-19T13:00:00Z",
           "status": "IN_PLAY",
-          "score": "2 - 0"
+          "score": "3 - 0"
         },
         {
           "home": "Valencia",
@@ -817,12 +817,12 @@
         },
         {
           "pos": 15,
-          "team": "Sassuolo",
+          "team": "Parma",
           "played": 16,
-          "won": 3,
-          "draw": 4,
-          "lost": 9,
-          "pts": 13
+          "won": 4,
+          "draw": 2,
+          "lost": 10,
+          "pts": 14
         },
         {
           "pos": 16,
@@ -844,7 +844,7 @@
         },
         {
           "pos": 18,
-          "team": "Parma",
+          "team": "Sassuolo",
           "played": 16,
           "won": 3,
           "draw": 3,
@@ -876,7 +876,7 @@
           "away": "Parma",
           "utcDate": "2026-12-19T14:00:00Z",
           "status": "IN_PLAY",
-          "score": "0 - 0"
+          "score": "0 - 1"
         },
         {
           "home": "Milan",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T13:57:17.027Z",
+  "updatedAt": "2026-12-19T14:22:44.289Z",
   "leagues": {
     "PL": {
       "standings": [
@@ -817,6 +817,15 @@
         },
         {
           "pos": 15,
+          "team": "Sassuolo",
+          "played": 16,
+          "won": 3,
+          "draw": 4,
+          "lost": 9,
+          "pts": 13
+        },
+        {
+          "pos": 16,
           "team": "Lecce",
           "played": 16,
           "won": 4,
@@ -825,17 +834,8 @@
           "pts": 13
         },
         {
-          "pos": 16,
-          "team": "Fiorentina",
-          "played": 15,
-          "won": 3,
-          "draw": 3,
-          "lost": 9,
-          "pts": 12
-        },
-        {
           "pos": 17,
-          "team": "Sassuolo",
+          "team": "Fiorentina",
           "played": 15,
           "won": 3,
           "draw": 3,
@@ -845,11 +845,11 @@
         {
           "pos": 18,
           "team": "Parma",
-          "played": 15,
+          "played": 16,
           "won": 3,
-          "draw": 2,
+          "draw": 3,
           "lost": 10,
-          "pts": 11
+          "pts": 12
         },
         {
           "pos": 19,
@@ -875,8 +875,8 @@
           "home": "Sassuolo",
           "away": "Parma",
           "utcDate": "2026-12-19T14:00:00Z",
-          "status": "TIMED",
-          "score": "vs"
+          "status": "IN_PLAY",
+          "score": "0 - 0"
         },
         {
           "home": "Milan",

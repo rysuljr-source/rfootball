@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T22:52:50.976Z",
+  "updatedAt": "2026-12-19T23:15:45.813Z",
   "leagues": {
     "PL": {
       "standings": [
@@ -186,41 +186,6 @@
       ],
       "matches": [
         {
-          "home": "Brentford",
-          "away": "Newcastle",
-          "utcDate": "2026-12-19T12:30:00Z",
-          "status": "TIMED",
-          "score": "vs"
-        },
-        {
-          "home": "Leeds United",
-          "away": "Fulham",
-          "utcDate": "2026-12-19T15:00:00Z",
-          "status": "TIMED",
-          "score": "vs"
-        },
-        {
-          "home": "Man City",
-          "away": "Hull City",
-          "utcDate": "2026-12-19T15:00:00Z",
-          "status": "TIMED",
-          "score": "vs"
-        },
-        {
-          "home": "Bournemouth",
-          "away": "Coventry City",
-          "utcDate": "2026-12-19T15:00:00Z",
-          "status": "TIMED",
-          "score": "vs"
-        },
-        {
-          "home": "Liverpool",
-          "away": "Tottenham",
-          "utcDate": "2026-12-19T17:30:00Z",
-          "status": "TIMED",
-          "score": "vs"
-        },
-        {
           "home": "Brighton Hove",
           "away": "Ipswich Town",
           "utcDate": "2026-12-20T14:00:00Z",
@@ -287,6 +252,41 @@
           "home": "Ipswich Town",
           "away": "Brentford",
           "utcDate": "2026-12-26T15:00:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Hull City",
+          "away": "Liverpool",
+          "utcDate": "2026-12-26T17:30:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Newcastle",
+          "away": "Man City",
+          "utcDate": "2026-12-26T20:00:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Coventry City",
+          "away": "Chelsea",
+          "utcDate": "2026-12-27T14:00:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Man United",
+          "away": "Nottingham",
+          "utcDate": "2026-12-27T16:30:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Crystal Palace",
+          "away": "Arsenal",
+          "utcDate": "2026-12-27T19:00:00Z",
           "status": "TIMED",
           "score": "vs"
         }
@@ -872,6 +872,20 @@
       ],
       "matches": [
         {
+          "home": "Frosinone",
+          "away": "Lazio",
+          "utcDate": "2026-12-18T17:30:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Lecce",
+          "away": "Inter",
+          "utcDate": "2026-12-18T19:45:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
           "home": "Fiorentina",
           "away": "Bologna",
           "utcDate": "2026-12-20T11:30:00Z",
@@ -959,20 +973,6 @@
           "home": "Como 1907",
           "away": "Lecce",
           "utcDate": "2027-01-03T14:00:00Z",
-          "status": "TIMED",
-          "score": "vs"
-        },
-        {
-          "home": "Parma",
-          "away": "Napoli",
-          "utcDate": "2027-01-03T17:00:00Z",
-          "status": "TIMED",
-          "score": "vs"
-        },
-        {
-          "home": "Bologna",
-          "away": "Juventus",
-          "utcDate": "2027-01-03T19:45:00Z",
           "status": "TIMED",
           "score": "vs"
         }

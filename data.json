@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T20:17:24.201Z",
+  "updatedAt": "2026-12-19T20:55:27.678Z",
   "leagues": {
     "PL": {
       "standings": [
@@ -876,7 +876,7 @@
           "away": "Juventus",
           "utcDate": "2026-12-19T19:45:00Z",
           "status": "IN_PLAY",
-          "score": "0 - 1"
+          "score": "0 - 2"
         },
         {
           "home": "Fiorentina",

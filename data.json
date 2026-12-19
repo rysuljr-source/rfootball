@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T19:04:21.015Z",
+  "updatedAt": "2026-12-19T19:53:30.500Z",
   "leagues": {
     "PL": {
       "standings": [
@@ -23,6 +23,15 @@
         },
         {
           "pos": 3,
+          "team": "Liverpool",
+          "played": 16,
+          "won": 8,
+          "draw": 5,
+          "lost": 3,
+          "pts": 29
+        },
+        {
+          "pos": 4,
           "team": "Brighton Hove",
           "played": 15,
           "won": 8,
@@ -31,17 +40,8 @@
           "pts": 27
         },
         {
-          "pos": 4,
-          "team": "Leeds United",
-          "played": 16,
-          "won": 7,
-          "draw": 6,
-          "lost": 3,
-          "pts": 27
-        },
-        {
           "pos": 5,
-          "team": "Liverpool",
+          "team": "Leeds United",
           "played": 16,
           "won": 7,
           "draw": 6,
@@ -107,9 +107,9 @@
           "team": "Tottenham",
           "played": 16,
           "won": 5,
-          "draw": 6,
-          "lost": 5,
-          "pts": 21
+          "draw": 5,
+          "lost": 6,
+          "pts": 20
         },
         {
           "pos": 13,
@@ -185,13 +185,6 @@
         }
       ],
       "matches": [
-        {
-          "home": "Liverpool",
-          "away": "Tottenham",
-          "utcDate": "2026-12-19T17:30:00Z",
-          "status": "IN_PLAY",
-          "score": "1 - 1"
-        },
         {
           "home": "Brighton Hove",
           "away": "Ipswich Town",
@@ -287,6 +280,13 @@
           "home": "Man United",
           "away": "Nottingham",
           "utcDate": "2026-12-27T16:30:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Crystal Palace",
+          "away": "Arsenal",
+          "utcDate": "2026-12-27T19:00:00Z",
           "status": "TIMED",
           "score": "vs"
         }
@@ -529,27 +529,6 @@
       ],
       "matches": [
         {
-          "home": "Sevilla FC",
-          "away": "Santander",
-          "utcDate": "2026-12-19T13:00:00Z",
-          "status": "TIMED",
-          "score": "vs"
-        },
-        {
-          "home": "Valencia",
-          "away": "Espanyol",
-          "utcDate": "2026-12-19T15:15:00Z",
-          "status": "TIMED",
-          "score": "vs"
-        },
-        {
-          "home": "Osasuna",
-          "away": "Villarreal",
-          "utcDate": "2026-12-19T17:30:00Z",
-          "status": "TIMED",
-          "score": "vs"
-        },
-        {
           "home": "Barça",
           "away": "Real Sociedad",
           "utcDate": "2026-12-19T20:00:00Z",
@@ -630,6 +609,27 @@
           "home": "Villarreal",
           "away": "Sevilla FC",
           "utcDate": "2027-01-03T13:00:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Real Madrid",
+          "away": "Getafe",
+          "utcDate": "2027-01-03T15:15:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Santander",
+          "away": "Athletic",
+          "utcDate": "2027-01-03T17:30:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Málaga",
+          "away": "Elche",
+          "utcDate": "2027-01-03T17:30:00Z",
           "status": "TIMED",
           "score": "vs"
         }
@@ -719,11 +719,11 @@
         {
           "pos": 4,
           "team": "Roma",
-          "played": 15,
+          "played": 16,
           "won": 10,
-          "draw": 3,
+          "draw": 4,
           "lost": 2,
-          "pts": 33
+          "pts": 34
         },
         {
           "pos": 5,
@@ -746,11 +746,11 @@
         {
           "pos": 7,
           "team": "Juventus",
-          "played": 15,
+          "played": 16,
           "won": 7,
-          "draw": 3,
+          "draw": 4,
           "lost": 5,
-          "pts": 24
+          "pts": 25
         },
         {
           "pos": 8,
@@ -875,8 +875,8 @@
           "home": "Roma",
           "away": "Juventus",
           "utcDate": "2026-12-19T19:45:00Z",
-          "status": "TIMED",
-          "score": "vs"
+          "status": "IN_PLAY",
+          "score": "0 - 0"
         },
         {
           "home": "Fiorentina",

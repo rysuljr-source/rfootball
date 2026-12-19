@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T14:55:42.853Z",
+  "updatedAt": "2026-12-19T15:21:32.851Z",
   "leagues": {
     "PL": {
       "standings": [
@@ -15,11 +15,11 @@
         {
           "pos": 2,
           "team": "Man City",
-          "played": 15,
+          "played": 16,
           "won": 8,
-          "draw": 4,
+          "draw": 5,
           "lost": 3,
-          "pts": 28
+          "pts": 29
         },
         {
           "pos": 3,
@@ -50,30 +50,30 @@
         },
         {
           "pos": 6,
+          "team": "Hull City",
+          "played": 16,
+          "won": 6,
+          "draw": 7,
+          "lost": 3,
+          "pts": 25
+        },
+        {
+          "pos": 7,
+          "team": "Leeds United",
+          "played": 16,
+          "won": 6,
+          "draw": 7,
+          "lost": 3,
+          "pts": 25
+        },
+        {
+          "pos": 8,
           "team": "Newcastle",
           "played": 16,
           "won": 7,
           "draw": 4,
           "lost": 5,
           "pts": 25
-        },
-        {
-          "pos": 7,
-          "team": "Hull City",
-          "played": 15,
-          "won": 6,
-          "draw": 6,
-          "lost": 3,
-          "pts": 24
-        },
-        {
-          "pos": 8,
-          "team": "Leeds United",
-          "played": 15,
-          "won": 6,
-          "draw": 6,
-          "lost": 3,
-          "pts": 24
         },
         {
           "pos": 9,
@@ -86,20 +86,20 @@
         },
         {
           "pos": 10,
+          "team": "Bournemouth",
+          "played": 16,
+          "won": 6,
+          "draw": 5,
+          "lost": 5,
+          "pts": 23
+        },
+        {
+          "pos": 11,
           "team": "Aston Villa",
           "played": 15,
           "won": 5,
           "draw": 7,
           "lost": 3,
-          "pts": 22
-        },
-        {
-          "pos": 11,
-          "team": "Bournemouth",
-          "played": 15,
-          "won": 6,
-          "draw": 4,
-          "lost": 5,
           "pts": 22
         },
         {
@@ -122,6 +122,15 @@
         },
         {
           "pos": 14,
+          "team": "Coventry City",
+          "played": 16,
+          "won": 5,
+          "draw": 1,
+          "lost": 10,
+          "pts": 16
+        },
+        {
+          "pos": 15,
           "team": "Nottingham",
           "played": 15,
           "won": 3,
@@ -130,22 +139,13 @@
           "pts": 15
         },
         {
-          "pos": 15,
-          "team": "Coventry City",
-          "played": 15,
-          "won": 5,
-          "draw": 0,
-          "lost": 10,
-          "pts": 15
-        },
-        {
           "pos": 16,
           "team": "Fulham",
-          "played": 15,
+          "played": 16,
           "won": 2,
-          "draw": 7,
+          "draw": 8,
           "lost": 6,
-          "pts": 13
+          "pts": 14
         },
         {
           "pos": 17,
@@ -189,22 +189,22 @@
           "home": "Leeds United",
           "away": "Fulham",
           "utcDate": "2026-12-19T15:00:00Z",
-          "status": "TIMED",
-          "score": "vs"
+          "status": "IN_PLAY",
+          "score": "0 - 0"
         },
         {
           "home": "Man City",
           "away": "Hull City",
           "utcDate": "2026-12-19T15:00:00Z",
-          "status": "TIMED",
-          "score": "vs"
+          "status": "IN_PLAY",
+          "score": "0 - 0"
         },
         {
           "home": "Bournemouth",
           "away": "Coventry City",
           "utcDate": "2026-12-19T15:00:00Z",
-          "status": "TIMED",
-          "score": "vs"
+          "status": "IN_PLAY",
+          "score": "0 - 0"
         },
         {
           "home": "Liverpool",
@@ -438,6 +438,15 @@
         },
         {
           "pos": 11,
+          "team": "Espanyol",
+          "played": 17,
+          "won": 4,
+          "draw": 7,
+          "lost": 6,
+          "pts": 19
+        },
+        {
+          "pos": 12,
           "team": "Deportivo",
           "played": 16,
           "won": 4,
@@ -446,7 +455,7 @@
           "pts": 19
         },
         {
-          "pos": 12,
+          "pos": 13,
           "team": "Osasuna",
           "played": 16,
           "won": 5,
@@ -455,31 +464,22 @@
           "pts": 19
         },
         {
-          "pos": 13,
-          "team": "Espanyol",
-          "played": 16,
+          "pos": 14,
+          "team": "Valencia",
+          "played": 17,
           "won": 4,
           "draw": 6,
-          "lost": 6,
+          "lost": 7,
           "pts": 18
         },
         {
-          "pos": 14,
+          "pos": 15,
           "team": "Rayo Vallecano",
           "played": 16,
           "won": 5,
           "draw": 3,
           "lost": 8,
           "pts": 18
-        },
-        {
-          "pos": 15,
-          "team": "Valencia",
-          "played": 16,
-          "won": 4,
-          "draw": 5,
-          "lost": 7,
-          "pts": 17
         },
         {
           "pos": 16,
@@ -529,18 +529,11 @@
       ],
       "matches": [
         {
-          "home": "Sevilla FC",
-          "away": "Santander",
-          "utcDate": "2026-12-19T13:00:00Z",
-          "status": "IN_PLAY",
-          "score": "3 - 0"
-        },
-        {
           "home": "Valencia",
           "away": "Espanyol",
           "utcDate": "2026-12-19T15:15:00Z",
-          "status": "TIMED",
-          "score": "vs"
+          "status": "IN_PLAY",
+          "score": "0 - 0"
         },
         {
           "home": "Osasuna",
@@ -630,6 +623,13 @@
           "home": "Villarreal",
           "away": "Sevilla FC",
           "utcDate": "2027-01-03T13:00:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Real Madrid",
+          "away": "Getafe",
+          "utcDate": "2027-01-03T15:15:00Z",
           "status": "TIMED",
           "score": "vs"
         }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T16:23:34.995Z",
+  "updatedAt": "2026-12-19T16:58:40.855Z",
   "leagues": {
     "PL": {
       "standings": [
@@ -32,6 +32,15 @@
         },
         {
           "pos": 4,
+          "team": "Leeds United",
+          "played": 16,
+          "won": 7,
+          "draw": 6,
+          "lost": 3,
+          "pts": 27
+        },
+        {
+          "pos": 5,
           "team": "Liverpool",
           "played": 15,
           "won": 7,
@@ -40,17 +49,8 @@
           "pts": 26
         },
         {
-          "pos": 5,
-          "team": "Brentford",
-          "played": 16,
-          "won": 6,
-          "draw": 7,
-          "lost": 3,
-          "pts": 25
-        },
-        {
           "pos": 6,
-          "team": "Leeds United",
+          "team": "Brentford",
           "played": 16,
           "won": 6,
           "draw": 7,
@@ -68,15 +68,6 @@
         },
         {
           "pos": 8,
-          "team": "Bournemouth",
-          "played": 16,
-          "won": 7,
-          "draw": 4,
-          "lost": 5,
-          "pts": 25
-        },
-        {
-          "pos": 9,
           "team": "Hull City",
           "played": 16,
           "won": 6,
@@ -85,12 +76,21 @@
           "pts": 24
         },
         {
-          "pos": 10,
+          "pos": 9,
           "team": "Chelsea",
           "played": 15,
           "won": 7,
           "draw": 2,
           "lost": 6,
+          "pts": 23
+        },
+        {
+          "pos": 10,
+          "team": "Bournemouth",
+          "played": 16,
+          "won": 6,
+          "draw": 5,
+          "lost": 5,
           "pts": 23
         },
         {
@@ -122,6 +122,15 @@
         },
         {
           "pos": 14,
+          "team": "Coventry City",
+          "played": 16,
+          "won": 5,
+          "draw": 1,
+          "lost": 10,
+          "pts": 16
+        },
+        {
+          "pos": 15,
           "team": "Nottingham",
           "played": 15,
           "won": 3,
@@ -130,22 +139,13 @@
           "pts": 15
         },
         {
-          "pos": 15,
-          "team": "Coventry City",
-          "played": 16,
-          "won": 5,
-          "draw": 0,
-          "lost": 11,
-          "pts": 15
-        },
-        {
           "pos": 16,
           "team": "Fulham",
           "played": 16,
           "won": 2,
-          "draw": 8,
-          "lost": 6,
-          "pts": 14
+          "draw": 7,
+          "lost": 7,
+          "pts": 13
         },
         {
           "pos": 17,
@@ -186,32 +186,25 @@
       ],
       "matches": [
         {
-          "home": "Brentford",
-          "away": "Newcastle",
-          "utcDate": "2026-12-19T12:30:00Z",
-          "status": "TIMED",
-          "score": "vs"
-        },
-        {
           "home": "Leeds United",
           "away": "Fulham",
           "utcDate": "2026-12-19T15:00:00Z",
-          "status": "TIMED",
-          "score": "vs"
+          "status": "IN_PLAY",
+          "score": "2 - 0"
         },
         {
           "home": "Man City",
           "away": "Hull City",
           "utcDate": "2026-12-19T15:00:00Z",
-          "status": "TIMED",
-          "score": "vs"
+          "status": "IN_PLAY",
+          "score": "2 - 1"
         },
         {
           "home": "Bournemouth",
           "away": "Coventry City",
           "utcDate": "2026-12-19T15:00:00Z",
-          "status": "TIMED",
-          "score": "vs"
+          "status": "IN_PLAY",
+          "score": "1 - 1"
         },
         {
           "home": "Liverpool",
@@ -289,13 +282,25 @@
           "utcDate": "2026-12-26T15:00:00Z",
           "status": "TIMED",
           "score": "vs"
+        },
+        {
+          "home": "Hull City",
+          "away": "Liverpool",
+          "utcDate": "2026-12-26T17:30:00Z",
+          "status": "TIMED",
+          "score": "vs"
         }
       ],
       "scorers": [
         {
           "name": "Erling Haaland",
           "team": "Man City",
-          "goals": 14
+          "goals": 15
+        },
+        {
+          "name": "Dominic Calvert-Lewin",
+          "team": "Leeds United",
+          "goals": 9
         },
         {
           "name": "Nicolas Jackson",
@@ -315,11 +320,6 @@
         {
           "name": "Alexander Isak",
           "team": "Liverpool",
-          "goals": 7
-        },
-        {
-          "name": "Dominic Calvert-Lewin",
-          "team": "Leeds United",
           "goals": 7
         },
         {

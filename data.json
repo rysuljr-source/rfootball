@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T04:08:29.433Z",
+  "updatedAt": "2026-12-20T05:01:38.581Z",
   "leagues": {
     "PL": {
       "standings": [
@@ -529,6 +529,34 @@
       ],
       "matches": [
         {
+          "home": "Sevilla FC",
+          "away": "Santander",
+          "utcDate": "2026-12-19T13:00:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Valencia",
+          "away": "Espanyol",
+          "utcDate": "2026-12-19T15:15:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Osasuna",
+          "away": "Villarreal",
+          "utcDate": "2026-12-19T17:30:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Barça",
+          "away": "Real Sociedad",
+          "utcDate": "2026-12-19T20:00:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
           "home": "Rayo Vallecano",
           "away": "Málaga",
           "utcDate": "2026-12-20T13:00:00Z",
@@ -602,34 +630,6 @@
           "home": "Villarreal",
           "away": "Sevilla FC",
           "utcDate": "2027-01-03T13:00:00Z",
-          "status": "TIMED",
-          "score": "vs"
-        },
-        {
-          "home": "Real Madrid",
-          "away": "Getafe",
-          "utcDate": "2027-01-03T15:15:00Z",
-          "status": "TIMED",
-          "score": "vs"
-        },
-        {
-          "home": "Santander",
-          "away": "Athletic",
-          "utcDate": "2027-01-03T17:30:00Z",
-          "status": "TIMED",
-          "score": "vs"
-        },
-        {
-          "home": "Málaga",
-          "away": "Elche",
-          "utcDate": "2027-01-03T17:30:00Z",
-          "status": "TIMED",
-          "score": "vs"
-        },
-        {
-          "home": "Celta",
-          "away": "Deportivo",
-          "utcDate": "2027-01-03T20:00:00Z",
           "status": "TIMED",
           "score": "vs"
         }

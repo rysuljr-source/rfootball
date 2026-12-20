@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T13:19:27.235Z",
+  "updatedAt": "2026-12-20T14:20:23.538Z",
   "leagues": {
     "PL": {
       "standings": [
@@ -33,11 +33,11 @@
         {
           "pos": 4,
           "team": "Brighton Hove",
-          "played": 15,
+          "played": 16,
           "won": 8,
-          "draw": 3,
+          "draw": 4,
           "lost": 4,
-          "pts": 27
+          "pts": 28
         },
         {
           "pos": 5,
@@ -114,14 +114,23 @@
         {
           "pos": 13,
           "team": "Everton",
-          "played": 15,
+          "played": 16,
           "won": 4,
-          "draw": 6,
+          "draw": 7,
           "lost": 5,
-          "pts": 18
+          "pts": 19
         },
         {
           "pos": 14,
+          "team": "Nottingham",
+          "played": 16,
+          "won": 3,
+          "draw": 7,
+          "lost": 6,
+          "pts": 16
+        },
+        {
+          "pos": 15,
           "team": "Coventry City",
           "played": 16,
           "won": 5,
@@ -130,16 +139,16 @@
           "pts": 16
         },
         {
-          "pos": 15,
-          "team": "Nottingham",
-          "played": 15,
+          "pos": 16,
+          "team": "Sunderland",
+          "played": 16,
           "won": 3,
-          "draw": 6,
-          "lost": 6,
-          "pts": 15
+          "draw": 5,
+          "lost": 8,
+          "pts": 14
         },
         {
-          "pos": 16,
+          "pos": 17,
           "team": "Fulham",
           "played": 16,
           "won": 2,
@@ -148,39 +157,30 @@
           "pts": 13
         },
         {
-          "pos": 17,
-          "team": "Sunderland",
-          "played": 15,
+          "pos": 18,
+          "team": "Ipswich Town",
+          "played": 16,
           "won": 3,
           "draw": 4,
-          "lost": 8,
+          "lost": 9,
           "pts": 13
         },
         {
-          "pos": 18,
-          "team": "Ipswich Town",
-          "played": 15,
+          "pos": 19,
+          "team": "Crystal Palace",
+          "played": 16,
           "won": 3,
           "draw": 3,
-          "lost": 9,
+          "lost": 10,
           "pts": 12
         },
         {
-          "pos": 19,
+          "pos": 20,
           "team": "Man United",
           "played": 15,
           "won": 2,
           "draw": 5,
           "lost": 8,
-          "pts": 11
-        },
-        {
-          "pos": 20,
-          "team": "Crystal Palace",
-          "played": 15,
-          "won": 3,
-          "draw": 2,
-          "lost": 10,
           "pts": 11
         }
       ],
@@ -189,22 +189,22 @@
           "home": "Brighton Hove",
           "away": "Ipswich Town",
           "utcDate": "2026-12-20T14:00:00Z",
-          "status": "TIMED",
-          "score": "vs"
+          "status": "IN_PLAY",
+          "score": "0 - 0"
         },
         {
           "home": "Nottingham",
           "away": "Everton",
           "utcDate": "2026-12-20T14:00:00Z",
-          "status": "TIMED",
-          "score": "vs"
+          "status": "IN_PLAY",
+          "score": "0 - 0"
         },
         {
           "home": "Sunderland",
           "away": "Crystal Palace",
           "utcDate": "2026-12-20T14:00:00Z",
-          "status": "TIMED",
-          "score": "vs"
+          "status": "IN_PLAY",
+          "score": "0 - 0"
         },
         {
           "home": "Arsenal",
@@ -438,7 +438,7 @@
         },
         {
           "pos": 11,
-          "team": "Santander",
+          "team": "Rayo Vallecano",
           "played": 17,
           "won": 6,
           "draw": 3,
@@ -447,6 +447,15 @@
         },
         {
           "pos": 12,
+          "team": "Santander",
+          "played": 17,
+          "won": 6,
+          "draw": 3,
+          "lost": 8,
+          "pts": 21
+        },
+        {
+          "pos": 13,
           "team": "Deportivo",
           "played": 16,
           "won": 4,
@@ -455,22 +464,13 @@
           "pts": 19
         },
         {
-          "pos": 13,
+          "pos": 14,
           "team": "Osasuna",
           "played": 17,
           "won": 5,
           "draw": 4,
           "lost": 8,
           "pts": 19
-        },
-        {
-          "pos": 14,
-          "team": "Rayo Vallecano",
-          "played": 17,
-          "won": 5,
-          "draw": 3,
-          "lost": 9,
-          "pts": 18
         },
         {
           "pos": 15,
@@ -521,10 +521,10 @@
           "pos": 20,
           "team": "Málaga",
           "played": 17,
-          "won": 1,
+          "won": 0,
           "draw": 5,
-          "lost": 11,
-          "pts": 8
+          "lost": 12,
+          "pts": 5
         }
       ],
       "matches": [
@@ -533,7 +533,7 @@
           "away": "Málaga",
           "utcDate": "2026-12-20T13:00:00Z",
           "status": "IN_PLAY",
-          "score": "0 - 1"
+          "score": "3 - 1"
         },
         {
           "home": "Celta",
@@ -781,39 +781,39 @@
         },
         {
           "pos": 11,
+          "team": "Cagliari",
+          "played": 16,
+          "won": 5,
+          "draw": 3,
+          "lost": 8,
+          "pts": 18
+        },
+        {
+          "pos": 12,
+          "team": "Torino",
+          "played": 16,
+          "won": 4,
+          "draw": 5,
+          "lost": 7,
+          "pts": 17
+        },
+        {
+          "pos": 13,
+          "team": "Monza",
+          "played": 16,
+          "won": 5,
+          "draw": 2,
+          "lost": 9,
+          "pts": 17
+        },
+        {
+          "pos": 14,
           "team": "Genoa",
           "played": 15,
           "won": 5,
           "draw": 2,
           "lost": 8,
           "pts": 17
-        },
-        {
-          "pos": 12,
-          "team": "Cagliari",
-          "played": 15,
-          "won": 5,
-          "draw": 2,
-          "lost": 8,
-          "pts": 17
-        },
-        {
-          "pos": 13,
-          "team": "Torino",
-          "played": 15,
-          "won": 4,
-          "draw": 4,
-          "lost": 7,
-          "pts": 16
-        },
-        {
-          "pos": 14,
-          "team": "Monza",
-          "played": 15,
-          "won": 5,
-          "draw": 1,
-          "lost": 9,
-          "pts": 16
         },
         {
           "pos": 15,
@@ -845,11 +845,11 @@
         {
           "pos": 18,
           "team": "Venezia FC",
-          "played": 15,
+          "played": 16,
           "won": 3,
-          "draw": 2,
+          "draw": 3,
           "lost": 10,
-          "pts": 11
+          "pts": 12
         },
         {
           "pos": 19,
@@ -872,46 +872,18 @@
       ],
       "matches": [
         {
-          "home": "Sassuolo",
-          "away": "Parma",
-          "utcDate": "2026-12-19T14:00:00Z",
-          "status": "TIMED",
-          "score": "vs"
-        },
-        {
-          "home": "Milan",
-          "away": "Como 1907",
-          "utcDate": "2026-12-19T17:00:00Z",
-          "status": "TIMED",
-          "score": "vs"
-        },
-        {
-          "home": "Roma",
-          "away": "Juventus",
-          "utcDate": "2026-12-19T19:45:00Z",
-          "status": "TIMED",
-          "score": "vs"
-        },
-        {
-          "home": "Fiorentina",
-          "away": "Bologna",
-          "utcDate": "2026-12-20T11:30:00Z",
-          "status": "TIMED",
-          "score": "vs"
-        },
-        {
           "home": "Torino",
           "away": "Cagliari",
           "utcDate": "2026-12-20T14:00:00Z",
-          "status": "TIMED",
-          "score": "vs"
+          "status": "IN_PLAY",
+          "score": "0 - 0"
         },
         {
           "home": "Venezia FC",
           "away": "Monza",
           "utcDate": "2026-12-20T14:00:00Z",
-          "status": "TIMED",
-          "score": "vs"
+          "status": "IN_PLAY",
+          "score": "0 - 0"
         },
         {
           "home": "Genoa",
@@ -973,6 +945,34 @@
           "home": "Udinese",
           "away": "Atalanta",
           "utcDate": "2027-01-03T14:00:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Como 1907",
+          "away": "Lecce",
+          "utcDate": "2027-01-03T14:00:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Parma",
+          "away": "Napoli",
+          "utcDate": "2027-01-03T17:00:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Bologna",
+          "away": "Juventus",
+          "utcDate": "2027-01-03T19:45:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Genoa",
+          "away": "Monza",
+          "utcDate": "2027-01-05T17:30:00Z",
           "status": "TIMED",
           "score": "vs"
         }

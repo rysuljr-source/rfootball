@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T15:06:54.539Z",
+  "updatedAt": "2026-12-20T15:58:50.209Z",
   "leagues": {
     "PL": {
       "standings": [
@@ -190,21 +190,21 @@
           "away": "Ipswich Town",
           "utcDate": "2026-12-20T14:00:00Z",
           "status": "IN_PLAY",
-          "score": "1 - 0"
+          "score": "4 - 0"
         },
         {
           "home": "Nottingham",
           "away": "Everton",
           "utcDate": "2026-12-20T14:00:00Z",
           "status": "IN_PLAY",
-          "score": "1 - 0"
+          "score": "2 - 1"
         },
         {
           "home": "Sunderland",
           "away": "Crystal Palace",
           "utcDate": "2026-12-20T14:00:00Z",
           "status": "IN_PLAY",
-          "score": "0 - 2"
+          "score": "1 - 2"
         },
         {
           "home": "Arsenal",
@@ -338,8 +338,8 @@
           "goals": 6
         },
         {
-          "name": "Alysson",
-          "team": "Aston Villa",
+          "name": "Pascal Groß",
+          "team": "Brighton Hove",
           "goals": 6
         }
       ]
@@ -367,11 +367,11 @@
         {
           "pos": 3,
           "team": "Atleti",
-          "played": 17,
+          "played": 18,
           "won": 11,
-          "draw": 2,
+          "draw": 3,
           "lost": 4,
-          "pts": 35
+          "pts": 36
         },
         {
           "pos": 4,
@@ -484,11 +484,11 @@
         {
           "pos": 16,
           "team": "Celta",
-          "played": 16,
+          "played": 17,
           "won": 2,
-          "draw": 8,
+          "draw": 9,
           "lost": 6,
-          "pts": 14
+          "pts": 15
         },
         {
           "pos": 17,
@@ -532,8 +532,8 @@
           "home": "Celta",
           "away": "Atleti",
           "utcDate": "2026-12-20T15:15:00Z",
-          "status": "TIMED",
-          "score": "vs"
+          "status": "IN_PLAY",
+          "score": "0 - 0"
         },
         {
           "home": "Getafe",
@@ -792,10 +792,10 @@
           "pos": 12,
           "team": "Monza",
           "played": 16,
-          "won": 5,
-          "draw": 2,
+          "won": 6,
+          "draw": 1,
           "lost": 9,
-          "pts": 17
+          "pts": 19
         },
         {
           "pos": 13,
@@ -847,9 +847,9 @@
           "team": "Venezia FC",
           "played": 16,
           "won": 3,
-          "draw": 3,
-          "lost": 10,
-          "pts": 12
+          "draw": 2,
+          "lost": 11,
+          "pts": 11
         },
         {
           "pos": 19,
@@ -875,15 +875,15 @@
           "home": "Torino",
           "away": "Cagliari",
           "utcDate": "2026-12-20T14:00:00Z",
-          "status": "PAUSED",
-          "score": "1 - 0"
+          "status": "IN_PLAY",
+          "score": "2 - 0"
         },
         {
           "home": "Venezia FC",
           "away": "Monza",
           "utcDate": "2026-12-20T14:00:00Z",
-          "status": "PAUSED",
-          "score": "1 - 1"
+          "status": "IN_PLAY",
+          "score": "1 - 2"
         },
         {
           "home": "Genoa",
@@ -986,7 +986,7 @@
         {
           "name": "Gustavo Varela",
           "team": "Monza",
-          "goals": 12
+          "goals": 13
         },
         {
           "name": "Nikola Krstović",

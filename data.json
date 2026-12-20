@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T16:47:09.026Z",
+  "updatedAt": "2026-12-20T17:40:16.408Z",
   "leagues": {
     "PL": {
       "standings": [
@@ -328,6 +328,11 @@
           "goals": 7
         },
         {
+          "name": "Kai Havertz",
+          "team": "Arsenal",
+          "goals": 6
+        },
+        {
           "name": "Marcus Tavernier",
           "team": "Bournemouth",
           "goals": 6
@@ -335,11 +340,6 @@
         {
           "name": "Morgan Rogers",
           "team": "Chelsea",
-          "goals": 6
-        },
-        {
-          "name": "Pascal Groß",
-          "team": "Brighton Hove",
           "goals": 6
         }
       ]
@@ -420,20 +420,20 @@
         },
         {
           "pos": 9,
+          "team": "Alavés",
+          "played": 17,
+          "won": 5,
+          "draw": 7,
+          "lost": 5,
+          "pts": 22
+        },
+        {
+          "pos": 10,
           "team": "Espanyol",
           "played": 17,
           "won": 5,
           "draw": 6,
           "lost": 6,
-          "pts": 21
-        },
-        {
-          "pos": 10,
-          "team": "Alavés",
-          "played": 16,
-          "won": 5,
-          "draw": 6,
-          "lost": 5,
           "pts": 21
         },
         {
@@ -493,29 +493,29 @@
         {
           "pos": 17,
           "team": "Levante",
-          "played": 16,
+          "played": 17,
           "won": 2,
-          "draw": 7,
+          "draw": 8,
           "lost": 7,
-          "pts": 13
+          "pts": 14
         },
         {
           "pos": 18,
           "team": "Getafe",
-          "played": 16,
+          "played": 17,
           "won": 3,
-          "draw": 4,
+          "draw": 5,
           "lost": 9,
-          "pts": 13
+          "pts": 14
         },
         {
           "pos": 19,
           "team": "Elche",
-          "played": 16,
+          "played": 17,
           "won": 2,
-          "draw": 6,
+          "draw": 7,
           "lost": 8,
-          "pts": 12
+          "pts": 13
         },
         {
           "pos": 20,
@@ -529,25 +529,18 @@
       ],
       "matches": [
         {
-          "home": "Celta",
-          "away": "Atleti",
-          "utcDate": "2026-12-20T15:15:00Z",
-          "status": "IN_PLAY",
-          "score": "0 - 1"
-        },
-        {
           "home": "Getafe",
           "away": "Levante",
           "utcDate": "2026-12-20T17:30:00Z",
-          "status": "TIMED",
-          "score": "vs"
+          "status": "IN_PLAY",
+          "score": "0 - 0"
         },
         {
           "home": "Alavés",
           "away": "Elche",
           "utcDate": "2026-12-20T17:30:00Z",
-          "status": "TIMED",
-          "score": "vs"
+          "status": "IN_PLAY",
+          "score": "0 - 0"
         },
         {
           "home": "Deportivo",
@@ -630,6 +623,13 @@
           "home": "Real Betis",
           "away": "Alavés",
           "utcDate": "2027-01-04T20:00:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Elche",
+          "away": "Getafe",
+          "utcDate": "2027-01-08T20:00:00Z",
           "status": "TIMED",
           "score": "vs"
         }
@@ -800,11 +800,11 @@
         {
           "pos": 13,
           "team": "Genoa",
-          "played": 15,
+          "played": 16,
           "won": 5,
-          "draw": 2,
+          "draw": 3,
           "lost": 8,
-          "pts": 17
+          "pts": 18
         },
         {
           "pos": 14,
@@ -863,11 +863,11 @@
         {
           "pos": 20,
           "team": "Udinese",
-          "played": 15,
+          "played": 16,
           "won": 2,
-          "draw": 3,
+          "draw": 4,
           "lost": 10,
-          "pts": 9
+          "pts": 10
         }
       ],
       "matches": [

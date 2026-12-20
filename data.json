@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T12:25:07.879Z",
+  "updatedAt": "2026-12-20T13:19:27.235Z",
   "leagues": {
     "PL": {
       "standings": [
@@ -466,10 +466,10 @@
         {
           "pos": 14,
           "team": "Rayo Vallecano",
-          "played": 16,
+          "played": 17,
           "won": 5,
           "draw": 3,
-          "lost": 8,
+          "lost": 9,
           "pts": 18
         },
         {
@@ -520,11 +520,11 @@
         {
           "pos": 20,
           "team": "Málaga",
-          "played": 16,
-          "won": 0,
+          "played": 17,
+          "won": 1,
           "draw": 5,
           "lost": 11,
-          "pts": 5
+          "pts": 8
         }
       ],
       "matches": [
@@ -532,8 +532,8 @@
           "home": "Rayo Vallecano",
           "away": "Málaga",
           "utcDate": "2026-12-20T13:00:00Z",
-          "status": "TIMED",
-          "score": "vs"
+          "status": "IN_PLAY",
+          "score": "0 - 1"
         },
         {
           "home": "Celta",
@@ -676,14 +676,14 @@
           "goals": 8
         },
         {
-          "name": "Alejandro Grimaldo",
-          "team": "Atleti",
+          "name": "Adrián",
+          "team": "Málaga",
           "goals": 8
         },
         {
-          "name": "Pierre-Emerick Aubameyang",
-          "team": "Deportivo",
-          "goals": 7
+          "name": "Alejandro Grimaldo",
+          "team": "Atleti",
+          "goals": 8
         }
       ]
     },
@@ -754,20 +754,20 @@
         },
         {
           "pos": 8,
+          "team": "Bologna",
+          "played": 16,
+          "won": 7,
+          "draw": 4,
+          "lost": 5,
+          "pts": 25
+        },
+        {
+          "pos": 9,
           "team": "Atalanta",
           "played": 15,
           "won": 6,
           "draw": 4,
           "lost": 5,
-          "pts": 22
-        },
-        {
-          "pos": 9,
-          "team": "Bologna",
-          "played": 16,
-          "won": 6,
-          "draw": 4,
-          "lost": 6,
           "pts": 22
         },
         {
@@ -817,15 +817,6 @@
         },
         {
           "pos": 15,
-          "team": "Fiorentina",
-          "played": 16,
-          "won": 4,
-          "draw": 3,
-          "lost": 9,
-          "pts": 15
-        },
-        {
-          "pos": 16,
           "team": "Sassuolo",
           "played": 16,
           "won": 4,
@@ -834,13 +825,22 @@
           "pts": 15
         },
         {
-          "pos": 17,
+          "pos": 16,
           "team": "Lecce",
           "played": 16,
           "won": 4,
           "draw": 1,
           "lost": 11,
           "pts": 13
+        },
+        {
+          "pos": 17,
+          "team": "Fiorentina",
+          "played": 16,
+          "won": 3,
+          "draw": 3,
+          "lost": 10,
+          "pts": 12
         },
         {
           "pos": 18,
@@ -872,11 +872,32 @@
       ],
       "matches": [
         {
+          "home": "Sassuolo",
+          "away": "Parma",
+          "utcDate": "2026-12-19T14:00:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Milan",
+          "away": "Como 1907",
+          "utcDate": "2026-12-19T17:00:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Roma",
+          "away": "Juventus",
+          "utcDate": "2026-12-19T19:45:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
           "home": "Fiorentina",
           "away": "Bologna",
           "utcDate": "2026-12-20T11:30:00Z",
-          "status": "PAUSED",
-          "score": "1 - 0"
+          "status": "TIMED",
+          "score": "vs"
         },
         {
           "home": "Torino",
@@ -952,27 +973,6 @@
           "home": "Udinese",
           "away": "Atalanta",
           "utcDate": "2027-01-03T14:00:00Z",
-          "status": "TIMED",
-          "score": "vs"
-        },
-        {
-          "home": "Como 1907",
-          "away": "Lecce",
-          "utcDate": "2027-01-03T14:00:00Z",
-          "status": "TIMED",
-          "score": "vs"
-        },
-        {
-          "home": "Parma",
-          "away": "Napoli",
-          "utcDate": "2027-01-03T17:00:00Z",
-          "status": "TIMED",
-          "score": "vs"
-        },
-        {
-          "home": "Bologna",
-          "away": "Juventus",
-          "utcDate": "2027-01-03T19:45:00Z",
           "status": "TIMED",
           "score": "vs"
         }

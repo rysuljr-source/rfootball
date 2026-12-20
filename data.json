@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T18:35:20.768Z",
+  "updatedAt": "2026-12-20T19:30:35.979Z",
   "leagues": {
     "PL": {
       "standings": [
@@ -186,6 +186,34 @@
       ],
       "matches": [
         {
+          "home": "Brighton Hove",
+          "away": "Ipswich Town",
+          "utcDate": "2026-12-20T14:00:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Nottingham",
+          "away": "Everton",
+          "utcDate": "2026-12-20T14:00:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Sunderland",
+          "away": "Crystal Palace",
+          "utcDate": "2026-12-20T14:00:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Arsenal",
+          "away": "Man United",
+          "utcDate": "2026-12-20T16:30:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
           "home": "Chelsea",
           "away": "Aston Villa",
           "utcDate": "2026-12-21T20:00:00Z",
@@ -259,34 +287,6 @@
           "home": "Crystal Palace",
           "away": "Arsenal",
           "utcDate": "2026-12-27T19:00:00Z",
-          "status": "TIMED",
-          "score": "vs"
-        },
-        {
-          "home": "Hull City",
-          "away": "Leeds United",
-          "utcDate": "2026-12-29T19:30:00Z",
-          "status": "TIMED",
-          "score": "vs"
-        },
-        {
-          "home": "Tottenham",
-          "away": "Brighton Hove",
-          "utcDate": "2026-12-29T19:30:00Z",
-          "status": "TIMED",
-          "score": "vs"
-        },
-        {
-          "home": "Everton",
-          "away": "Man City",
-          "utcDate": "2026-12-29T20:15:00Z",
-          "status": "TIMED",
-          "score": "vs"
-        },
-        {
-          "home": "Fulham",
-          "away": "Arsenal",
-          "utcDate": "2026-12-30T19:30:00Z",
           "status": "TIMED",
           "score": "vs"
         }
@@ -422,10 +422,10 @@
           "pos": 9,
           "team": "Alavés",
           "played": 17,
-          "won": 5,
-          "draw": 7,
+          "won": 6,
+          "draw": 6,
           "lost": 5,
-          "pts": 22
+          "pts": 24
         },
         {
           "pos": 10,
@@ -483,6 +483,15 @@
         },
         {
           "pos": 16,
+          "team": "Getafe",
+          "played": 17,
+          "won": 4,
+          "draw": 4,
+          "lost": 9,
+          "pts": 16
+        },
+        {
+          "pos": 17,
           "team": "Celta",
           "played": 17,
           "won": 2,
@@ -491,31 +500,22 @@
           "pts": 14
         },
         {
-          "pos": 17,
+          "pos": 18,
           "team": "Levante",
           "played": 17,
           "won": 2,
-          "draw": 8,
-          "lost": 7,
-          "pts": 14
-        },
-        {
-          "pos": 18,
-          "team": "Getafe",
-          "played": 17,
-          "won": 3,
-          "draw": 5,
-          "lost": 9,
-          "pts": 14
+          "draw": 7,
+          "lost": 8,
+          "pts": 13
         },
         {
           "pos": 19,
           "team": "Elche",
           "played": 17,
           "won": 2,
-          "draw": 7,
-          "lost": 8,
-          "pts": 13
+          "draw": 6,
+          "lost": 9,
+          "pts": 12
         },
         {
           "pos": 20,
@@ -533,14 +533,7 @@
           "away": "Levante",
           "utcDate": "2026-12-20T17:30:00Z",
           "status": "IN_PLAY",
-          "score": "0 - 0"
-        },
-        {
-          "home": "Alavés",
-          "away": "Elche",
-          "utcDate": "2026-12-20T17:30:00Z",
-          "status": "IN_PLAY",
-          "score": "0 - 0"
+          "score": "1 - 0"
         },
         {
           "home": "Deportivo",
@@ -632,6 +625,13 @@
           "utcDate": "2027-01-08T20:00:00Z",
           "status": "TIMED",
           "score": "vs"
+        },
+        {
+          "home": "Atleti",
+          "away": "Santander",
+          "utcDate": "2027-01-09T13:00:00Z",
+          "status": "TIMED",
+          "score": "vs"
         }
       ],
       "scorers": [
@@ -681,8 +681,8 @@
           "goals": 8
         },
         {
-          "name": "Alejandro Grimaldo",
-          "team": "Atleti",
+          "name": "Lucas Boyé",
+          "team": "Alavés",
           "goals": 8
         }
       ]
@@ -799,7 +799,7 @@
         },
         {
           "pos": 13,
-          "team": "Genoa",
+          "team": "Cagliari",
           "played": 16,
           "won": 5,
           "draw": 2,
@@ -808,7 +808,7 @@
         },
         {
           "pos": 14,
-          "team": "Cagliari",
+          "team": "Genoa",
           "played": 16,
           "won": 5,
           "draw": 2,
@@ -871,13 +871,6 @@
         }
       ],
       "matches": [
-        {
-          "home": "Genoa",
-          "away": "Udinese",
-          "utcDate": "2026-12-20T17:00:00Z",
-          "status": "IN_PLAY",
-          "score": "0 - 1"
-        },
         {
           "home": "Atalanta",
           "away": "Napoli",
@@ -973,6 +966,13 @@
           "home": "Milan",
           "away": "Fiorentina",
           "utcDate": "2027-01-05T19:45:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Juventus",
+          "away": "Torino",
+          "utcDate": "2027-01-06T11:30:00Z",
           "status": "TIMED",
           "score": "vs"
         }

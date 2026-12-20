@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T11:20:21.728Z",
+  "updatedAt": "2026-12-20T11:54:04.175Z",
   "leagues": {
     "PL": {
       "standings": [
@@ -186,6 +186,41 @@
       ],
       "matches": [
         {
+          "home": "Brentford",
+          "away": "Newcastle",
+          "utcDate": "2026-12-19T12:30:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Leeds United",
+          "away": "Fulham",
+          "utcDate": "2026-12-19T15:00:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Man City",
+          "away": "Hull City",
+          "utcDate": "2026-12-19T15:00:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Bournemouth",
+          "away": "Coventry City",
+          "utcDate": "2026-12-19T15:00:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Liverpool",
+          "away": "Tottenham",
+          "utcDate": "2026-12-19T17:30:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
           "home": "Brighton Hove",
           "away": "Ipswich Town",
           "utcDate": "2026-12-20T14:00:00Z",
@@ -252,41 +287,6 @@
           "home": "Ipswich Town",
           "away": "Brentford",
           "utcDate": "2026-12-26T15:00:00Z",
-          "status": "TIMED",
-          "score": "vs"
-        },
-        {
-          "home": "Hull City",
-          "away": "Liverpool",
-          "utcDate": "2026-12-26T17:30:00Z",
-          "status": "TIMED",
-          "score": "vs"
-        },
-        {
-          "home": "Newcastle",
-          "away": "Man City",
-          "utcDate": "2026-12-26T20:00:00Z",
-          "status": "TIMED",
-          "score": "vs"
-        },
-        {
-          "home": "Coventry City",
-          "away": "Chelsea",
-          "utcDate": "2026-12-27T14:00:00Z",
-          "status": "TIMED",
-          "score": "vs"
-        },
-        {
-          "home": "Man United",
-          "away": "Nottingham",
-          "utcDate": "2026-12-27T16:30:00Z",
-          "status": "TIMED",
-          "score": "vs"
-        },
-        {
-          "home": "Crystal Palace",
-          "away": "Arsenal",
-          "utcDate": "2026-12-27T19:00:00Z",
           "status": "TIMED",
           "score": "vs"
         }
@@ -754,7 +754,7 @@
         },
         {
           "pos": 8,
-          "team": "Bologna",
+          "team": "Atalanta",
           "played": 15,
           "won": 6,
           "draw": 4,
@@ -763,11 +763,11 @@
         },
         {
           "pos": 9,
-          "team": "Atalanta",
-          "played": 15,
+          "team": "Bologna",
+          "played": 16,
           "won": 6,
           "draw": 4,
-          "lost": 5,
+          "lost": 6,
           "pts": 22
         },
         {
@@ -817,7 +817,7 @@
         },
         {
           "pos": 15,
-          "team": "Sassuolo",
+          "team": "Fiorentina",
           "played": 16,
           "won": 4,
           "draw": 3,
@@ -826,21 +826,21 @@
         },
         {
           "pos": 16,
+          "team": "Sassuolo",
+          "played": 16,
+          "won": 4,
+          "draw": 3,
+          "lost": 9,
+          "pts": 15
+        },
+        {
+          "pos": 17,
           "team": "Lecce",
           "played": 16,
           "won": 4,
           "draw": 1,
           "lost": 11,
           "pts": 13
-        },
-        {
-          "pos": 17,
-          "team": "Fiorentina",
-          "played": 15,
-          "won": 3,
-          "draw": 3,
-          "lost": 9,
-          "pts": 12
         },
         {
           "pos": 18,
@@ -875,8 +875,8 @@
           "home": "Fiorentina",
           "away": "Bologna",
           "utcDate": "2026-12-20T11:30:00Z",
-          "status": "TIMED",
-          "score": "vs"
+          "status": "IN_PLAY",
+          "score": "1 - 0"
         },
         {
           "home": "Torino",
@@ -1014,6 +1014,11 @@
           "goals": 7
         },
         {
+          "name": "Mateo Pellegrino",
+          "team": "Fiorentina",
+          "goals": 7
+        },
+        {
           "name": "Lautaro Martínez",
           "team": "Inter",
           "goals": 7
@@ -1021,11 +1026,6 @@
         {
           "name": "Tijjani Noslin",
           "team": "Lazio",
-          "goals": 7
-        },
-        {
-          "name": "Christian Pulisic",
-          "team": "Milan",
           "goals": 7
         }
       ]

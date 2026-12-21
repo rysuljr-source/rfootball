@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T20:01:53.845Z",
+  "updatedAt": "2026-12-21T21:05:12.792Z",
   "leagues": {
     "PL": {
       "standings": [
@@ -59,6 +59,15 @@
         },
         {
           "pos": 7,
+          "team": "Aston Villa",
+          "played": 16,
+          "won": 6,
+          "draw": 7,
+          "lost": 3,
+          "pts": 25
+        },
+        {
+          "pos": 8,
           "team": "Newcastle",
           "played": 16,
           "won": 7,
@@ -67,7 +76,7 @@
           "pts": 25
         },
         {
-          "pos": 8,
+          "pos": 9,
           "team": "Hull City",
           "played": 16,
           "won": 6,
@@ -76,21 +85,12 @@
           "pts": 24
         },
         {
-          "pos": 9,
+          "pos": 10,
           "team": "Chelsea",
           "played": 16,
           "won": 7,
-          "draw": 3,
-          "lost": 6,
-          "pts": 24
-        },
-        {
-          "pos": 10,
-          "team": "Aston Villa",
-          "played": 16,
-          "won": 5,
-          "draw": 8,
-          "lost": 3,
+          "draw": 2,
+          "lost": 7,
           "pts": 23
         },
         {
@@ -189,8 +189,8 @@
           "home": "Chelsea",
           "away": "Aston Villa",
           "utcDate": "2026-12-21T20:00:00Z",
-          "status": "TIMED",
-          "score": "vs"
+          "status": "IN_PLAY",
+          "score": "0 - 2"
         },
         {
           "home": "Aston Villa",
@@ -313,6 +313,11 @@
           "goals": 8
         },
         {
+          "name": "Alysson",
+          "team": "Aston Villa",
+          "goals": 8
+        },
+        {
           "name": "Thierno Barry",
           "team": "Everton",
           "goals": 7
@@ -335,11 +340,6 @@
         {
           "name": "Kai Havertz",
           "team": "Arsenal",
-          "goals": 6
-        },
-        {
-          "name": "Marcus Tavernier",
-          "team": "Bournemouth",
           "goals": 6
         }
       ]
@@ -377,10 +377,10 @@
           "pos": 4,
           "team": "Real Betis",
           "played": 17,
-          "won": 9,
-          "draw": 5,
+          "won": 10,
+          "draw": 4,
           "lost": 3,
-          "pts": 32
+          "pts": 34
         },
         {
           "pos": 5,
@@ -402,21 +402,21 @@
         },
         {
           "pos": 7,
-          "team": "Athletic",
-          "played": 17,
-          "won": 6,
-          "draw": 7,
-          "lost": 4,
-          "pts": 25
-        },
-        {
-          "pos": 8,
           "team": "Real Sociedad",
           "played": 18,
           "won": 8,
           "draw": 1,
           "lost": 9,
           "pts": 25
+        },
+        {
+          "pos": 8,
+          "team": "Athletic",
+          "played": 17,
+          "won": 6,
+          "draw": 6,
+          "lost": 5,
+          "pts": 24
         },
         {
           "pos": 9,
@@ -532,8 +532,8 @@
           "home": "Athletic",
           "away": "Real Betis",
           "utcDate": "2026-12-21T20:00:00Z",
-          "status": "TIMED",
-          "score": "vs"
+          "status": "IN_PLAY",
+          "score": "0 - 1"
         },
         {
           "home": "Rayo Vallecano",

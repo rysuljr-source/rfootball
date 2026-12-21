@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T22:00:30.450Z",
+  "updatedAt": "2026-12-21T22:59:27.069Z",
   "leagues": {
     "PL": {
       "standings": [
@@ -186,13 +186,6 @@
       ],
       "matches": [
         {
-          "home": "Chelsea",
-          "away": "Aston Villa",
-          "utcDate": "2026-12-21T20:00:00Z",
-          "status": "IN_PLAY",
-          "score": "0 - 2"
-        },
-        {
           "home": "Aston Villa",
           "away": "Leeds United",
           "utcDate": "2026-12-26T12:30:00Z",
@@ -286,6 +279,13 @@
         {
           "home": "Fulham",
           "away": "Arsenal",
+          "utcDate": "2026-12-30T19:30:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Coventry City",
+          "away": "Brentford",
           "utcDate": "2026-12-30T19:30:00Z",
           "status": "TIMED",
           "score": "vs"
@@ -529,13 +529,6 @@
       ],
       "matches": [
         {
-          "home": "Athletic",
-          "away": "Real Betis",
-          "utcDate": "2026-12-21T20:00:00Z",
-          "status": "IN_PLAY",
-          "score": "2 - 1"
-        },
-        {
           "home": "Rayo Vallecano",
           "away": "Atleti",
           "utcDate": "2027-01-02T13:00:00Z",
@@ -630,6 +623,13 @@
           "home": "Valencia",
           "away": "Málaga",
           "utcDate": "2027-01-09T17:30:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Real Madrid",
+          "away": "Levante",
+          "utcDate": "2027-01-09T20:00:00Z",
           "status": "TIMED",
           "score": "vs"
         }

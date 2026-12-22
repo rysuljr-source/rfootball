@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T23:28:59.267Z",
+  "updatedAt": "2026-12-21T23:59:58.897Z",
   "leagues": {
     "PL": {
       "standings": [
@@ -186,6 +186,13 @@
       ],
       "matches": [
         {
+          "home": "Chelsea",
+          "away": "Aston Villa",
+          "utcDate": "2026-12-21T20:00:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
           "home": "Aston Villa",
           "away": "Leeds United",
           "utcDate": "2026-12-26T12:30:00Z",
@@ -279,13 +286,6 @@
         {
           "home": "Fulham",
           "away": "Arsenal",
-          "utcDate": "2026-12-30T19:30:00Z",
-          "status": "TIMED",
-          "score": "vs"
-        },
-        {
-          "home": "Coventry City",
-          "away": "Brentford",
           "utcDate": "2026-12-30T19:30:00Z",
           "status": "TIMED",
           "score": "vs"

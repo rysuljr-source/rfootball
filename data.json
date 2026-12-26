@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T14:56:47.668Z",
+  "updatedAt": "2026-12-26T15:23:08.346Z",
   "leagues": {
     "PL": {
       "standings": [
@@ -14,21 +14,21 @@
         },
         {
           "pos": 2,
+          "team": "Brighton Hove",
+          "played": 17,
+          "won": 10,
+          "draw": 3,
+          "lost": 4,
+          "pts": 33
+        },
+        {
+          "pos": 3,
           "team": "Man City",
           "played": 16,
           "won": 9,
           "draw": 4,
           "lost": 3,
           "pts": 31
-        },
-        {
-          "pos": 3,
-          "team": "Brighton Hove",
-          "played": 16,
-          "won": 9,
-          "draw": 3,
-          "lost": 4,
-          "pts": 30
         },
         {
           "pos": 4,
@@ -60,11 +60,11 @@
         {
           "pos": 7,
           "team": "Brentford",
-          "played": 16,
+          "played": 17,
           "won": 6,
-          "draw": 7,
+          "draw": 8,
           "lost": 3,
-          "pts": 25
+          "pts": 26
         },
         {
           "pos": 8,
@@ -95,34 +95,34 @@
         },
         {
           "pos": 11,
-          "team": "Bournemouth",
-          "played": 16,
+          "team": "Tottenham",
+          "played": 17,
           "won": 6,
           "draw": 5,
-          "lost": 5,
+          "lost": 6,
           "pts": 23
         },
         {
           "pos": 12,
-          "team": "Tottenham",
-          "played": 16,
-          "won": 5,
+          "team": "Bournemouth",
+          "played": 17,
+          "won": 6,
           "draw": 5,
           "lost": 6,
-          "pts": 20
+          "pts": 23
         },
         {
           "pos": 13,
-          "team": "Nottingham",
-          "played": 16,
+          "team": "Everton",
+          "played": 17,
           "won": 4,
-          "draw": 6,
+          "draw": 7,
           "lost": 6,
-          "pts": 18
+          "pts": 19
         },
         {
           "pos": 14,
-          "team": "Everton",
+          "team": "Nottingham",
           "played": 16,
           "won": 4,
           "draw": 6,
@@ -141,33 +141,33 @@
         {
           "pos": 16,
           "team": "Sunderland",
-          "played": 16,
+          "played": 17,
           "won": 3,
-          "draw": 5,
+          "draw": 6,
           "lost": 8,
-          "pts": 14
+          "pts": 15
         },
         {
           "pos": 17,
           "team": "Fulham",
-          "played": 16,
+          "played": 17,
           "won": 2,
           "draw": 7,
-          "lost": 7,
+          "lost": 8,
           "pts": 13
         },
         {
           "pos": 18,
-          "team": "Crystal Palace",
-          "played": 16,
+          "team": "Ipswich Town",
+          "played": 17,
           "won": 3,
-          "draw": 3,
+          "draw": 4,
           "lost": 10,
-          "pts": 12
+          "pts": 13
         },
         {
           "pos": 19,
-          "team": "Ipswich Town",
+          "team": "Crystal Palace",
           "played": 16,
           "won": 3,
           "draw": 3,
@@ -189,29 +189,29 @@
           "home": "Everton",
           "away": "Sunderland",
           "utcDate": "2026-12-26T15:00:00Z",
-          "status": "TIMED",
-          "score": "vs"
+          "status": "IN_PLAY",
+          "score": "0 - 0"
         },
         {
           "home": "Fulham",
           "away": "Brighton Hove",
           "utcDate": "2026-12-26T15:00:00Z",
-          "status": "TIMED",
-          "score": "vs"
+          "status": "IN_PLAY",
+          "score": "0 - 1"
         },
         {
           "home": "Tottenham",
           "away": "Bournemouth",
           "utcDate": "2026-12-26T15:00:00Z",
-          "status": "TIMED",
-          "score": "vs"
+          "status": "IN_PLAY",
+          "score": "1 - 0"
         },
         {
           "home": "Ipswich Town",
           "away": "Brentford",
           "utcDate": "2026-12-26T15:00:00Z",
-          "status": "TIMED",
-          "score": "vs"
+          "status": "IN_PLAY",
+          "score": "0 - 0"
         },
         {
           "home": "Hull City",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T11:56:53.447Z",
+  "updatedAt": "2026-12-26T12:31:26.125Z",
   "leagues": {
     "PL": {
       "standings": [
@@ -42,24 +42,24 @@
         {
           "pos": 5,
           "team": "Leeds United",
-          "played": 16,
+          "played": 17,
           "won": 7,
-          "draw": 6,
+          "draw": 7,
           "lost": 3,
-          "pts": 27
+          "pts": 28
         },
         {
           "pos": 6,
-          "team": "Brentford",
-          "played": 16,
+          "team": "Aston Villa",
+          "played": 17,
           "won": 6,
-          "draw": 7,
+          "draw": 8,
           "lost": 3,
-          "pts": 25
+          "pts": 26
         },
         {
           "pos": 7,
-          "team": "Aston Villa",
+          "team": "Brentford",
           "played": 16,
           "won": 6,
           "draw": 7,

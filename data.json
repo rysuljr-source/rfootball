@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T16:58:27.241Z",
+  "updatedAt": "2026-12-26T17:24:43.103Z",
   "leagues": {
     "PL": {
       "standings": [
@@ -186,34 +186,6 @@
       ],
       "matches": [
         {
-          "home": "Everton",
-          "away": "Sunderland",
-          "utcDate": "2026-12-26T15:00:00Z",
-          "status": "IN_PLAY",
-          "score": "0 - 2"
-        },
-        {
-          "home": "Fulham",
-          "away": "Brighton Hove",
-          "utcDate": "2026-12-26T15:00:00Z",
-          "status": "IN_PLAY",
-          "score": "0 - 4"
-        },
-        {
-          "home": "Tottenham",
-          "away": "Bournemouth",
-          "utcDate": "2026-12-26T15:00:00Z",
-          "status": "IN_PLAY",
-          "score": "1 - 0"
-        },
-        {
-          "home": "Ipswich Town",
-          "away": "Brentford",
-          "utcDate": "2026-12-26T15:00:00Z",
-          "status": "IN_PLAY",
-          "score": "0 - 0"
-        },
-        {
           "home": "Hull City",
           "away": "Liverpool",
           "utcDate": "2026-12-26T17:30:00Z",
@@ -287,6 +259,34 @@
           "home": "Newcastle",
           "away": "Nottingham",
           "utcDate": "2026-12-30T19:30:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Man United",
+          "away": "Sunderland",
+          "utcDate": "2026-12-30T19:30:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Crystal Palace",
+          "away": "Bournemouth",
+          "utcDate": "2026-12-30T19:30:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Aston Villa",
+          "away": "Liverpool",
+          "utcDate": "2026-12-30T20:15:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Ipswich Town",
+          "away": "Chelsea",
+          "utcDate": "2026-12-30T20:15:00Z",
           "status": "TIMED",
           "score": "vs"
         }

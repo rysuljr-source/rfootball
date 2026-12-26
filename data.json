@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T16:24:38.493Z",
+  "updatedAt": "2026-12-26T16:58:27.241Z",
   "leagues": {
     "PL": {
       "standings": [
@@ -190,14 +190,14 @@
           "away": "Sunderland",
           "utcDate": "2026-12-26T15:00:00Z",
           "status": "IN_PLAY",
-          "score": "0 - 1"
+          "score": "0 - 2"
         },
         {
           "home": "Fulham",
           "away": "Brighton Hove",
           "utcDate": "2026-12-26T15:00:00Z",
           "status": "IN_PLAY",
-          "score": "0 - 3"
+          "score": "0 - 4"
         },
         {
           "home": "Tottenham",

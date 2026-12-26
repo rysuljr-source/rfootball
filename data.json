@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T15:23:08.346Z",
+  "updatedAt": "2026-12-26T15:56:15.915Z",
   "leagues": {
     "PL": {
       "standings": [
@@ -113,15 +113,6 @@
         },
         {
           "pos": 13,
-          "team": "Everton",
-          "played": 17,
-          "won": 4,
-          "draw": 7,
-          "lost": 6,
-          "pts": 19
-        },
-        {
-          "pos": 14,
           "team": "Nottingham",
           "played": 16,
           "won": 4,
@@ -130,22 +121,31 @@
           "pts": 18
         },
         {
+          "pos": 14,
+          "team": "Everton",
+          "played": 17,
+          "won": 4,
+          "draw": 6,
+          "lost": 7,
+          "pts": 18
+        },
+        {
           "pos": 15,
+          "team": "Sunderland",
+          "played": 17,
+          "won": 4,
+          "draw": 5,
+          "lost": 8,
+          "pts": 17
+        },
+        {
+          "pos": 16,
           "team": "Coventry City",
           "played": 16,
           "won": 5,
           "draw": 1,
           "lost": 10,
           "pts": 16
-        },
-        {
-          "pos": 16,
-          "team": "Sunderland",
-          "played": 17,
-          "won": 3,
-          "draw": 6,
-          "lost": 8,
-          "pts": 15
         },
         {
           "pos": 17,
@@ -186,32 +186,39 @@
       ],
       "matches": [
         {
+          "home": "Aston Villa",
+          "away": "Leeds United",
+          "utcDate": "2026-12-26T12:30:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
           "home": "Everton",
           "away": "Sunderland",
           "utcDate": "2026-12-26T15:00:00Z",
-          "status": "IN_PLAY",
-          "score": "0 - 0"
+          "status": "TIMED",
+          "score": "vs"
         },
         {
           "home": "Fulham",
           "away": "Brighton Hove",
           "utcDate": "2026-12-26T15:00:00Z",
-          "status": "IN_PLAY",
-          "score": "0 - 1"
+          "status": "TIMED",
+          "score": "vs"
         },
         {
           "home": "Tottenham",
           "away": "Bournemouth",
           "utcDate": "2026-12-26T15:00:00Z",
-          "status": "IN_PLAY",
-          "score": "1 - 0"
+          "status": "TIMED",
+          "score": "vs"
         },
         {
           "home": "Ipswich Town",
           "away": "Brentford",
           "utcDate": "2026-12-26T15:00:00Z",
-          "status": "IN_PLAY",
-          "score": "0 - 0"
+          "status": "TIMED",
+          "score": "vs"
         },
         {
           "home": "Hull City",
@@ -279,13 +286,6 @@
         {
           "home": "Coventry City",
           "away": "Brentford",
-          "utcDate": "2026-12-30T19:30:00Z",
-          "status": "TIMED",
-          "score": "vs"
-        },
-        {
-          "home": "Newcastle",
-          "away": "Nottingham",
           "utcDate": "2026-12-30T19:30:00Z",
           "status": "TIMED",
           "score": "vs"

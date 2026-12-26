@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T19:55:35.837Z",
+  "updatedAt": "2026-12-26T20:20:08.290Z",
   "leagues": {
     "PL": {
       "standings": [
@@ -24,11 +24,11 @@
         {
           "pos": 3,
           "team": "Man City",
-          "played": 16,
+          "played": 17,
           "won": 9,
-          "draw": 4,
+          "draw": 5,
           "lost": 3,
-          "pts": 31
+          "pts": 32
         },
         {
           "pos": 4,
@@ -68,20 +68,20 @@
         },
         {
           "pos": 8,
+          "team": "Newcastle",
+          "played": 17,
+          "won": 7,
+          "draw": 5,
+          "lost": 5,
+          "pts": 26
+        },
+        {
+          "pos": 9,
           "team": "Hull City",
           "played": 17,
           "won": 6,
           "draw": 7,
           "lost": 4,
-          "pts": 25
-        },
-        {
-          "pos": 9,
-          "team": "Newcastle",
-          "played": 16,
-          "won": 7,
-          "draw": 4,
-          "lost": 5,
           "pts": 25
         },
         {
@@ -189,8 +189,8 @@
           "home": "Newcastle",
           "away": "Man City",
           "utcDate": "2026-12-26T20:00:00Z",
-          "status": "TIMED",
-          "score": "vs"
+          "status": "IN_PLAY",
+          "score": "0 - 0"
         },
         {
           "home": "Coventry City",
@@ -295,7 +295,7 @@
         {
           "name": "Erling Haaland",
           "team": "Man City",
-          "goals": 15
+          "goals": 16
         },
         {
           "name": "Nicolas Jackson",

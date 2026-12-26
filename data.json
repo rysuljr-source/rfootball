@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T17:24:43.103Z",
+  "updatedAt": "2026-12-26T17:54:10.159Z",
   "leagues": {
     "PL": {
       "standings": [
@@ -33,11 +33,11 @@
         {
           "pos": 4,
           "team": "Liverpool",
-          "played": 16,
+          "played": 17,
           "won": 8,
-          "draw": 5,
+          "draw": 6,
           "lost": 3,
-          "pts": 29
+          "pts": 30
         },
         {
           "pos": 5,
@@ -68,21 +68,21 @@
         },
         {
           "pos": 8,
+          "team": "Hull City",
+          "played": 17,
+          "won": 6,
+          "draw": 7,
+          "lost": 4,
+          "pts": 25
+        },
+        {
+          "pos": 9,
           "team": "Newcastle",
           "played": 16,
           "won": 7,
           "draw": 4,
           "lost": 5,
           "pts": 25
-        },
-        {
-          "pos": 9,
-          "team": "Hull City",
-          "played": 16,
-          "won": 6,
-          "draw": 6,
-          "lost": 4,
-          "pts": 24
         },
         {
           "pos": 10,
@@ -189,8 +189,8 @@
           "home": "Hull City",
           "away": "Liverpool",
           "utcDate": "2026-12-26T17:30:00Z",
-          "status": "TIMED",
-          "score": "vs"
+          "status": "IN_PLAY",
+          "score": "0 - 0"
         },
         {
           "home": "Newcastle",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T20:20:08.290Z",
+  "updatedAt": "2026-12-26T20:57:34.489Z",
   "leagues": {
     "PL": {
       "standings": [
@@ -14,21 +14,21 @@
         },
         {
           "pos": 2,
+          "team": "Man City",
+          "played": 17,
+          "won": 10,
+          "draw": 4,
+          "lost": 3,
+          "pts": 34
+        },
+        {
+          "pos": 3,
           "team": "Brighton Hove",
           "played": 17,
           "won": 10,
           "draw": 3,
           "lost": 4,
           "pts": 33
-        },
-        {
-          "pos": 3,
-          "team": "Man City",
-          "played": 17,
-          "won": 9,
-          "draw": 5,
-          "lost": 3,
-          "pts": 32
         },
         {
           "pos": 4,
@@ -68,20 +68,20 @@
         },
         {
           "pos": 8,
-          "team": "Newcastle",
-          "played": 17,
-          "won": 7,
-          "draw": 5,
-          "lost": 5,
-          "pts": 26
-        },
-        {
-          "pos": 9,
           "team": "Hull City",
           "played": 17,
           "won": 6,
           "draw": 7,
           "lost": 4,
+          "pts": 25
+        },
+        {
+          "pos": 9,
+          "team": "Newcastle",
+          "played": 17,
+          "won": 7,
+          "draw": 4,
+          "lost": 6,
           "pts": 25
         },
         {
@@ -190,7 +190,7 @@
           "away": "Man City",
           "utcDate": "2026-12-26T20:00:00Z",
           "status": "IN_PLAY",
-          "score": "0 - 0"
+          "score": "1 - 2"
         },
         {
           "home": "Coventry City",

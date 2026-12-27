@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T14:03:06.904Z",
+  "updatedAt": "2026-12-27T14:57:17.407Z",
   "leagues": {
     "PL": {
       "standings": [
@@ -68,6 +68,15 @@
         },
         {
           "pos": 8,
+          "team": "Chelsea",
+          "played": 17,
+          "won": 8,
+          "draw": 2,
+          "lost": 7,
+          "pts": 26
+        },
+        {
+          "pos": 9,
           "team": "Hull City",
           "played": 17,
           "won": 6,
@@ -76,22 +85,13 @@
           "pts": 25
         },
         {
-          "pos": 9,
+          "pos": 10,
           "team": "Newcastle",
           "played": 17,
           "won": 7,
           "draw": 4,
           "lost": 6,
           "pts": 25
-        },
-        {
-          "pos": 10,
-          "team": "Chelsea",
-          "played": 17,
-          "won": 7,
-          "draw": 3,
-          "lost": 7,
-          "pts": 24
         },
         {
           "pos": 11,
@@ -143,9 +143,9 @@
           "team": "Coventry City",
           "played": 17,
           "won": 5,
-          "draw": 2,
-          "lost": 10,
-          "pts": 17
+          "draw": 1,
+          "lost": 11,
+          "pts": 16
         },
         {
           "pos": 17,
@@ -189,8 +189,8 @@
           "home": "Coventry City",
           "away": "Chelsea",
           "utcDate": "2026-12-27T14:00:00Z",
-          "status": "TIMED",
-          "score": "vs"
+          "status": "IN_PLAY",
+          "score": "0 - 1"
         },
         {
           "home": "Man United",

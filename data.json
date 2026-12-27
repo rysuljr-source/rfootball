@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T14:57:17.407Z",
+  "updatedAt": "2026-12-27T15:24:49.884Z",
   "leagues": {
     "PL": {
       "standings": [
@@ -190,7 +190,7 @@
           "away": "Chelsea",
           "utcDate": "2026-12-27T14:00:00Z",
           "status": "IN_PLAY",
-          "score": "0 - 1"
+          "score": "0 - 3"
         },
         {
           "home": "Man United",
@@ -308,6 +308,11 @@
           "goals": 9
         },
         {
+          "name": "João Pedro",
+          "team": "Chelsea",
+          "goals": 8
+        },
+        {
           "name": "Harvey Barnes",
           "team": "Newcastle",
           "goals": 8
@@ -336,11 +341,6 @@
           "name": "Oliver McBurnie",
           "team": "Hull City",
           "goals": 7
-        },
-        {
-          "name": "Kai Havertz",
-          "team": "Arsenal",
-          "goals": 6
         }
       ]
     },

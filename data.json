@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T13:19:56.753Z",
+  "updatedAt": "2026-12-27T14:03:06.904Z",
   "leagues": {
     "PL": {
       "standings": [
@@ -87,11 +87,11 @@
         {
           "pos": 10,
           "team": "Chelsea",
-          "played": 16,
+          "played": 17,
           "won": 7,
-          "draw": 2,
+          "draw": 3,
           "lost": 7,
-          "pts": 23
+          "pts": 24
         },
         {
           "pos": 11,
@@ -141,11 +141,11 @@
         {
           "pos": 16,
           "team": "Coventry City",
-          "played": 16,
+          "played": 17,
           "won": 5,
-          "draw": 1,
+          "draw": 2,
           "lost": 10,
-          "pts": 16
+          "pts": 17
         },
         {
           "pos": 17,

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T17:56:29.345Z",
+  "updatedAt": "2026-12-27T18:27:04.170Z",
   "leagues": {
     "PL": {
       "standings": [
@@ -186,18 +186,11 @@
       ],
       "matches": [
         {
-          "home": "Coventry City",
-          "away": "Chelsea",
-          "utcDate": "2026-12-27T14:00:00Z",
-          "status": "TIMED",
-          "score": "vs"
-        },
-        {
           "home": "Man United",
           "away": "Nottingham",
           "utcDate": "2026-12-27T16:30:00Z",
-          "status": "TIMED",
-          "score": "vs"
+          "status": "IN_PLAY",
+          "score": "2 - 0"
         },
         {
           "home": "Crystal Palace",
@@ -287,6 +280,13 @@
           "home": "Brighton Hove",
           "away": "Man United",
           "utcDate": "2027-01-02T12:30:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Brentford",
+          "away": "Crystal Palace",
+          "utcDate": "2027-01-02T15:00:00Z",
           "status": "TIMED",
           "score": "vs"
         }

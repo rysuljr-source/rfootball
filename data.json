@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T11:36:30.901Z",
+  "updatedAt": "2026-12-28T12:39:16.188Z",
   "leagues": {
     "PL": {
       "standings": [
@@ -345,352 +345,352 @@
       ]
     },
     "PD": {
+      "standings": [],
+      "matches": [],
+      "scorers": []
+    },
+    "SA": {
       "standings": [
         {
           "pos": 1,
-          "team": "Barça",
-          "played": 18,
-          "won": 17,
-          "draw": 0,
-          "lost": 1,
-          "pts": 51
+          "team": "Lazio",
+          "played": 16,
+          "won": 13,
+          "draw": 3,
+          "lost": 0,
+          "pts": 42
         },
         {
           "pos": 2,
-          "team": "Real Madrid",
-          "played": 18,
-          "won": 14,
-          "draw": 1,
-          "lost": 3,
-          "pts": 43
+          "team": "Inter",
+          "played": 16,
+          "won": 11,
+          "draw": 4,
+          "lost": 1,
+          "pts": 37
         },
         {
           "pos": 3,
-          "team": "Atleti",
-          "played": 18,
-          "won": 12,
-          "draw": 2,
-          "lost": 4,
-          "pts": 38
+          "team": "Milan",
+          "played": 16,
+          "won": 10,
+          "draw": 5,
+          "lost": 1,
+          "pts": 35
         },
         {
           "pos": 4,
-          "team": "Real Betis",
-          "played": 17,
-          "won": 9,
-          "draw": 4,
-          "lost": 4,
-          "pts": 31
+          "team": "Roma",
+          "played": 16,
+          "won": 10,
+          "draw": 3,
+          "lost": 3,
+          "pts": 33
         },
         {
           "pos": 5,
-          "team": "Sevilla FC",
-          "played": 17,
-          "won": 8,
-          "draw": 5,
-          "lost": 4,
-          "pts": 29
+          "team": "Como 1907",
+          "played": 16,
+          "won": 10,
+          "draw": 3,
+          "lost": 3,
+          "pts": 33
         },
         {
           "pos": 6,
-          "team": "Athletic",
-          "played": 17,
-          "won": 7,
-          "draw": 6,
-          "lost": 4,
+          "team": "Juventus",
+          "played": 16,
+          "won": 8,
+          "draw": 3,
+          "lost": 5,
           "pts": 27
         },
         {
           "pos": 7,
-          "team": "Villarreal",
-          "played": 17,
+          "team": "Frosinone",
+          "played": 16,
           "won": 8,
           "draw": 3,
-          "lost": 6,
+          "lost": 5,
           "pts": 27
         },
         {
           "pos": 8,
-          "team": "Real Sociedad",
-          "played": 18,
-          "won": 8,
-          "draw": 1,
-          "lost": 9,
+          "team": "Bologna",
+          "played": 16,
+          "won": 7,
+          "draw": 4,
+          "lost": 5,
           "pts": 25
         },
         {
           "pos": 9,
-          "team": "Alavés",
-          "played": 17,
+          "team": "Atalanta",
+          "played": 16,
           "won": 6,
-          "draw": 6,
+          "draw": 5,
           "lost": 5,
-          "pts": 24
+          "pts": 23
         },
         {
           "pos": 10,
-          "team": "Espanyol",
-          "played": 17,
+          "team": "Napoli",
+          "played": 16,
           "won": 5,
           "draw": 6,
-          "lost": 6,
+          "lost": 5,
           "pts": 21
         },
         {
           "pos": 11,
-          "team": "Rayo Vallecano",
-          "played": 17,
-          "won": 6,
-          "draw": 3,
-          "lost": 8,
-          "pts": 21
+          "team": "Torino",
+          "played": 16,
+          "won": 5,
+          "draw": 4,
+          "lost": 7,
+          "pts": 19
         },
         {
           "pos": 12,
-          "team": "Santander",
-          "played": 17,
+          "team": "Monza",
+          "played": 16,
           "won": 6,
-          "draw": 3,
-          "lost": 8,
-          "pts": 21
+          "draw": 1,
+          "lost": 9,
+          "pts": 19
         },
         {
           "pos": 13,
-          "team": "Deportivo",
-          "played": 17,
-          "won": 4,
-          "draw": 7,
-          "lost": 6,
-          "pts": 19
-        },
-        {
-          "pos": 14,
-          "team": "Osasuna",
-          "played": 17,
+          "team": "Cagliari",
+          "played": 16,
           "won": 5,
-          "draw": 4,
-          "lost": 8,
-          "pts": 19
-        },
-        {
-          "pos": 15,
-          "team": "Valencia",
-          "played": 17,
-          "won": 4,
-          "draw": 5,
-          "lost": 8,
+          "draw": 2,
+          "lost": 9,
           "pts": 17
         },
         {
-          "pos": 16,
-          "team": "Getafe",
-          "played": 17,
-          "won": 4,
-          "draw": 4,
+          "pos": 14,
+          "team": "Genoa",
+          "played": 16,
+          "won": 5,
+          "draw": 2,
           "lost": 9,
-          "pts": 16
+          "pts": 17
         },
         {
-          "pos": 17,
-          "team": "Celta",
-          "played": 17,
-          "won": 2,
-          "draw": 8,
-          "lost": 7,
-          "pts": 14
+          "pos": 15,
+          "team": "Sassuolo",
+          "played": 16,
+          "won": 4,
+          "draw": 3,
+          "lost": 9,
+          "pts": 15
         },
         {
-          "pos": 18,
-          "team": "Levante",
-          "played": 17,
-          "won": 2,
-          "draw": 7,
-          "lost": 8,
+          "pos": 16,
+          "team": "Lecce",
+          "played": 16,
+          "won": 4,
+          "draw": 1,
+          "lost": 11,
           "pts": 13
         },
         {
-          "pos": 19,
-          "team": "Elche",
-          "played": 17,
-          "won": 2,
-          "draw": 6,
-          "lost": 9,
+          "pos": 17,
+          "team": "Fiorentina",
+          "played": 16,
+          "won": 3,
+          "draw": 3,
+          "lost": 10,
           "pts": 12
         },
         {
+          "pos": 18,
+          "team": "Udinese",
+          "played": 16,
+          "won": 3,
+          "draw": 3,
+          "lost": 10,
+          "pts": 12
+        },
+        {
+          "pos": 19,
+          "team": "Venezia FC",
+          "played": 16,
+          "won": 3,
+          "draw": 2,
+          "lost": 11,
+          "pts": 11
+        },
+        {
           "pos": 20,
-          "team": "Málaga",
-          "played": 17,
-          "won": 0,
-          "draw": 5,
-          "lost": 12,
-          "pts": 5
+          "team": "Parma",
+          "played": 16,
+          "won": 3,
+          "draw": 2,
+          "lost": 11,
+          "pts": 11
         }
       ],
       "matches": [
         {
-          "home": "Rayo Vallecano",
-          "away": "Atleti",
-          "utcDate": "2027-01-02T13:00:00Z",
+          "home": "Cagliari",
+          "away": "Genoa",
+          "utcDate": "2027-01-02T11:30:00Z",
           "status": "TIMED",
           "score": "vs"
         },
         {
-          "home": "Levante",
-          "away": "Valencia",
-          "utcDate": "2027-01-02T15:15:00Z",
+          "home": "Torino",
+          "away": "Venezia FC",
+          "utcDate": "2027-01-02T14:00:00Z",
           "status": "TIMED",
           "score": "vs"
         },
         {
-          "home": "Real Sociedad",
-          "away": "Osasuna",
-          "utcDate": "2027-01-02T17:30:00Z",
+          "home": "Fiorentina",
+          "away": "Lazio",
+          "utcDate": "2027-01-02T14:00:00Z",
           "status": "TIMED",
           "score": "vs"
         },
         {
-          "home": "Espanyol",
-          "away": "Barça",
-          "utcDate": "2027-01-02T20:00:00Z",
+          "home": "Roma",
+          "away": "Frosinone",
+          "utcDate": "2027-01-02T17:00:00Z",
           "status": "TIMED",
           "score": "vs"
         },
         {
-          "home": "Villarreal",
-          "away": "Sevilla FC",
-          "utcDate": "2027-01-03T13:00:00Z",
+          "home": "Monza",
+          "away": "Milan",
+          "utcDate": "2027-01-02T19:45:00Z",
           "status": "TIMED",
           "score": "vs"
         },
         {
-          "home": "Real Madrid",
-          "away": "Getafe",
-          "utcDate": "2027-01-03T15:15:00Z",
+          "home": "Inter",
+          "away": "Sassuolo",
+          "utcDate": "2027-01-03T11:30:00Z",
           "status": "TIMED",
           "score": "vs"
         },
         {
-          "home": "Santander",
-          "away": "Athletic",
-          "utcDate": "2027-01-03T17:30:00Z",
+          "home": "Udinese",
+          "away": "Atalanta",
+          "utcDate": "2027-01-03T14:00:00Z",
           "status": "TIMED",
           "score": "vs"
         },
         {
-          "home": "Málaga",
-          "away": "Elche",
-          "utcDate": "2027-01-03T17:30:00Z",
+          "home": "Como 1907",
+          "away": "Lecce",
+          "utcDate": "2027-01-03T14:00:00Z",
           "status": "TIMED",
           "score": "vs"
         },
         {
-          "home": "Celta",
-          "away": "Deportivo",
-          "utcDate": "2027-01-03T20:00:00Z",
+          "home": "Parma",
+          "away": "Napoli",
+          "utcDate": "2027-01-03T17:00:00Z",
           "status": "TIMED",
           "score": "vs"
         },
         {
-          "home": "Real Betis",
-          "away": "Alavés",
-          "utcDate": "2027-01-04T20:00:00Z",
+          "home": "Bologna",
+          "away": "Juventus",
+          "utcDate": "2027-01-03T19:45:00Z",
           "status": "TIMED",
           "score": "vs"
         },
         {
-          "home": "Elche",
-          "away": "Getafe",
-          "utcDate": "2027-01-08T20:00:00Z",
+          "home": "Genoa",
+          "away": "Monza",
+          "utcDate": "2027-01-05T17:30:00Z",
           "status": "TIMED",
           "score": "vs"
         },
         {
-          "home": "Atleti",
-          "away": "Santander",
-          "utcDate": "2027-01-09T13:00:00Z",
+          "home": "Venezia FC",
+          "away": "Roma",
+          "utcDate": "2027-01-05T17:30:00Z",
           "status": "TIMED",
           "score": "vs"
         },
         {
-          "home": "Deportivo",
-          "away": "Rayo Vallecano",
-          "utcDate": "2027-01-09T15:15:00Z",
+          "home": "Milan",
+          "away": "Fiorentina",
+          "utcDate": "2027-01-05T19:45:00Z",
           "status": "TIMED",
           "score": "vs"
         },
         {
-          "home": "Real Madrid",
-          "away": "Levante",
-          "utcDate": "2027-01-09T20:00:00Z",
+          "home": "Juventus",
+          "away": "Torino",
+          "utcDate": "2027-01-06T11:30:00Z",
           "status": "TIMED",
           "score": "vs"
         },
         {
-          "home": "Alavés",
-          "away": "Real Sociedad",
-          "utcDate": "2027-01-10T13:00:00Z",
+          "home": "Frosinone",
+          "away": "Bologna",
+          "utcDate": "2027-01-06T14:00:00Z",
           "status": "TIMED",
           "score": "vs"
         }
       ],
       "scorers": [
         {
-          "name": "Raphinha",
-          "team": "Barça",
-          "goals": 24
+          "name": "Donyell Malen",
+          "team": "Roma",
+          "goals": 14
         },
         {
-          "name": "Kylian Mbappé",
-          "team": "Real Madrid",
-          "goals": 17
-        },
-        {
-          "name": "Yassir Zabiri",
-          "team": "Santander",
+          "name": "Gustavo Varela",
+          "team": "Monza",
           "goals": 13
         },
         {
-          "name": "Lamine Yamal",
-          "team": "Barça",
-          "goals": 12
+          "name": "Nikola Krstović",
+          "team": "Atalanta",
+          "goals": 11
         },
         {
-          "name": "Fermín López",
-          "team": "Barça",
+          "name": "Marcus Thuram-Ulien",
+          "team": "Inter",
           "goals": 10
         },
         {
-          "name": "Ante Budimir",
-          "team": "Osasuna",
-          "goals": 10
-        },
-        {
-          "name": "Roberto Fernández",
-          "team": "Espanyol",
+          "name": "Francesco Esposito",
+          "team": "Inter",
           "goals": 9
         },
         {
-          "name": "Adrián",
-          "team": "Málaga",
+          "name": "Antonio Raimondo",
+          "team": "Frosinone",
           "goals": 9
         },
         {
-          "name": "Georges Mikautadze",
-          "team": "Villarreal",
-          "goals": 8
+          "name": "Anastasios Douvikas",
+          "team": "Como 1907",
+          "goals": 7
         },
         {
-          "name": "Lucas Boyé",
-          "team": "Alavés",
-          "goals": 8
+          "name": "Mateo Pellegrino",
+          "team": "Fiorentina",
+          "goals": 7
+        },
+        {
+          "name": "Lautaro Martínez",
+          "team": "Inter",
+          "goals": 7
+        },
+        {
+          "name": "Tijjani Noslin",
+          "team": "Lazio",
+          "goals": 7
         }
       ]
-    },
-    "SA": {
-      "standings": [],
-      "matches": [],
-      "scorers": []
     },
     "BL1": {
       "standings": [],

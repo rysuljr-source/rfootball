@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T01:55:13.710Z",
+  "updatedAt": "2026-12-28T02:40:21.265Z",
   "leagues": {
     "PL": {
       "standings": [
@@ -186,6 +186,27 @@
       ],
       "matches": [
         {
+          "home": "Coventry City",
+          "away": "Chelsea",
+          "utcDate": "2026-12-27T14:00:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Man United",
+          "away": "Nottingham",
+          "utcDate": "2026-12-27T16:30:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Crystal Palace",
+          "away": "Arsenal",
+          "utcDate": "2026-12-27T19:00:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
           "home": "Hull City",
           "away": "Leeds United",
           "utcDate": "2026-12-29T19:30:00Z",
@@ -266,27 +287,6 @@
           "home": "Brighton Hove",
           "away": "Man United",
           "utcDate": "2027-01-02T12:30:00Z",
-          "status": "TIMED",
-          "score": "vs"
-        },
-        {
-          "home": "Brentford",
-          "away": "Crystal Palace",
-          "utcDate": "2027-01-02T15:00:00Z",
-          "status": "TIMED",
-          "score": "vs"
-        },
-        {
-          "home": "Arsenal",
-          "away": "Ipswich Town",
-          "utcDate": "2027-01-02T15:00:00Z",
-          "status": "TIMED",
-          "score": "vs"
-        },
-        {
-          "home": "Sunderland",
-          "away": "Hull City",
-          "utcDate": "2027-01-02T15:00:00Z",
           "status": "TIMED",
           "score": "vs"
         }

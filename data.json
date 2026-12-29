@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T18:34:09.018Z",
+  "updatedAt": "2026-12-29T19:39:32.937Z",
   "leagues": {
     "PL": {
       "standings": [
@@ -14,21 +14,21 @@
         },
         {
           "pos": 2,
+          "team": "Brighton Hove",
+          "played": 18,
+          "won": 10,
+          "draw": 4,
+          "lost": 4,
+          "pts": 34
+        },
+        {
+          "pos": 3,
           "team": "Man City",
           "played": 17,
           "won": 10,
           "draw": 4,
           "lost": 3,
           "pts": 34
-        },
-        {
-          "pos": 3,
-          "team": "Brighton Hove",
-          "played": 17,
-          "won": 10,
-          "draw": 3,
-          "lost": 4,
-          "pts": 33
         },
         {
           "pos": 4,
@@ -51,11 +51,11 @@
         {
           "pos": 6,
           "team": "Leeds United",
-          "played": 17,
+          "played": 18,
           "won": 7,
-          "draw": 6,
+          "draw": 7,
           "lost": 4,
-          "pts": 27
+          "pts": 28
         },
         {
           "pos": 7,
@@ -68,21 +68,21 @@
         },
         {
           "pos": 8,
+          "team": "Hull City",
+          "played": 18,
+          "won": 6,
+          "draw": 8,
+          "lost": 4,
+          "pts": 26
+        },
+        {
+          "pos": 9,
           "team": "Chelsea",
           "played": 17,
           "won": 8,
           "draw": 2,
           "lost": 7,
           "pts": 26
-        },
-        {
-          "pos": 9,
-          "team": "Hull City",
-          "played": 17,
-          "won": 6,
-          "draw": 7,
-          "lost": 4,
-          "pts": 25
         },
         {
           "pos": 10,
@@ -96,11 +96,11 @@
         {
           "pos": 11,
           "team": "Tottenham",
-          "played": 17,
+          "played": 18,
           "won": 6,
-          "draw": 5,
+          "draw": 6,
           "lost": 6,
-          "pts": 23
+          "pts": 24
         },
         {
           "pos": 12,
@@ -189,15 +189,15 @@
           "home": "Hull City",
           "away": "Leeds United",
           "utcDate": "2026-12-29T19:30:00Z",
-          "status": "TIMED",
-          "score": "vs"
+          "status": "IN_PLAY",
+          "score": "0 - 0"
         },
         {
           "home": "Tottenham",
           "away": "Brighton Hove",
           "utcDate": "2026-12-29T19:30:00Z",
-          "status": "TIMED",
-          "score": "vs"
+          "status": "IN_PLAY",
+          "score": "0 - 0"
         },
         {
           "home": "Everton",
@@ -298,14 +298,14 @@
           "goals": 16
         },
         {
-          "name": "Nicolas Jackson",
-          "team": "Aston Villa",
+          "name": "Dominic Calvert-Lewin",
+          "team": "Leeds United",
           "goals": 10
         },
         {
-          "name": "Dominic Calvert-Lewin",
-          "team": "Leeds United",
-          "goals": 9
+          "name": "Nicolas Jackson",
+          "team": "Aston Villa",
+          "goals": 10
         },
         {
           "name": "João Pedro",

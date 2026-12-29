@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T05:21:27.140Z",
+  "updatedAt": "2026-12-29T06:46:19.208Z",
   "leagues": {
     "PL": {
       "standings": [
@@ -345,9 +345,347 @@
       ]
     },
     "PD": {
-      "standings": [],
-      "matches": [],
-      "scorers": []
+      "standings": [
+        {
+          "pos": 1,
+          "team": "Barça",
+          "played": 18,
+          "won": 17,
+          "draw": 0,
+          "lost": 1,
+          "pts": 51
+        },
+        {
+          "pos": 2,
+          "team": "Real Madrid",
+          "played": 18,
+          "won": 14,
+          "draw": 1,
+          "lost": 3,
+          "pts": 43
+        },
+        {
+          "pos": 3,
+          "team": "Atleti",
+          "played": 18,
+          "won": 12,
+          "draw": 2,
+          "lost": 4,
+          "pts": 38
+        },
+        {
+          "pos": 4,
+          "team": "Real Betis",
+          "played": 17,
+          "won": 9,
+          "draw": 4,
+          "lost": 4,
+          "pts": 31
+        },
+        {
+          "pos": 5,
+          "team": "Sevilla FC",
+          "played": 17,
+          "won": 8,
+          "draw": 5,
+          "lost": 4,
+          "pts": 29
+        },
+        {
+          "pos": 6,
+          "team": "Athletic",
+          "played": 17,
+          "won": 7,
+          "draw": 6,
+          "lost": 4,
+          "pts": 27
+        },
+        {
+          "pos": 7,
+          "team": "Villarreal",
+          "played": 17,
+          "won": 8,
+          "draw": 3,
+          "lost": 6,
+          "pts": 27
+        },
+        {
+          "pos": 8,
+          "team": "Real Sociedad",
+          "played": 18,
+          "won": 8,
+          "draw": 1,
+          "lost": 9,
+          "pts": 25
+        },
+        {
+          "pos": 9,
+          "team": "Alavés",
+          "played": 17,
+          "won": 6,
+          "draw": 6,
+          "lost": 5,
+          "pts": 24
+        },
+        {
+          "pos": 10,
+          "team": "Espanyol",
+          "played": 17,
+          "won": 5,
+          "draw": 6,
+          "lost": 6,
+          "pts": 21
+        },
+        {
+          "pos": 11,
+          "team": "Rayo Vallecano",
+          "played": 17,
+          "won": 6,
+          "draw": 3,
+          "lost": 8,
+          "pts": 21
+        },
+        {
+          "pos": 12,
+          "team": "Santander",
+          "played": 17,
+          "won": 6,
+          "draw": 3,
+          "lost": 8,
+          "pts": 21
+        },
+        {
+          "pos": 13,
+          "team": "Deportivo",
+          "played": 17,
+          "won": 4,
+          "draw": 7,
+          "lost": 6,
+          "pts": 19
+        },
+        {
+          "pos": 14,
+          "team": "Osasuna",
+          "played": 17,
+          "won": 5,
+          "draw": 4,
+          "lost": 8,
+          "pts": 19
+        },
+        {
+          "pos": 15,
+          "team": "Valencia",
+          "played": 17,
+          "won": 4,
+          "draw": 5,
+          "lost": 8,
+          "pts": 17
+        },
+        {
+          "pos": 16,
+          "team": "Getafe",
+          "played": 17,
+          "won": 4,
+          "draw": 4,
+          "lost": 9,
+          "pts": 16
+        },
+        {
+          "pos": 17,
+          "team": "Celta",
+          "played": 17,
+          "won": 2,
+          "draw": 8,
+          "lost": 7,
+          "pts": 14
+        },
+        {
+          "pos": 18,
+          "team": "Levante",
+          "played": 17,
+          "won": 2,
+          "draw": 7,
+          "lost": 8,
+          "pts": 13
+        },
+        {
+          "pos": 19,
+          "team": "Elche",
+          "played": 17,
+          "won": 2,
+          "draw": 6,
+          "lost": 9,
+          "pts": 12
+        },
+        {
+          "pos": 20,
+          "team": "Málaga",
+          "played": 17,
+          "won": 0,
+          "draw": 5,
+          "lost": 12,
+          "pts": 5
+        }
+      ],
+      "matches": [
+        {
+          "home": "Rayo Vallecano",
+          "away": "Atleti",
+          "utcDate": "2027-01-02T13:00:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Levante",
+          "away": "Valencia",
+          "utcDate": "2027-01-02T15:15:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Real Sociedad",
+          "away": "Osasuna",
+          "utcDate": "2027-01-02T17:30:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Espanyol",
+          "away": "Barça",
+          "utcDate": "2027-01-02T20:00:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Villarreal",
+          "away": "Sevilla FC",
+          "utcDate": "2027-01-03T13:00:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Real Madrid",
+          "away": "Getafe",
+          "utcDate": "2027-01-03T15:15:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Santander",
+          "away": "Athletic",
+          "utcDate": "2027-01-03T17:30:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Málaga",
+          "away": "Elche",
+          "utcDate": "2027-01-03T17:30:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Celta",
+          "away": "Deportivo",
+          "utcDate": "2027-01-03T20:00:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Real Betis",
+          "away": "Alavés",
+          "utcDate": "2027-01-04T20:00:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Elche",
+          "away": "Getafe",
+          "utcDate": "2027-01-08T20:00:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Atleti",
+          "away": "Santander",
+          "utcDate": "2027-01-09T13:00:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Deportivo",
+          "away": "Rayo Vallecano",
+          "utcDate": "2027-01-09T15:15:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Real Madrid",
+          "away": "Levante",
+          "utcDate": "2027-01-09T20:00:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Alavés",
+          "away": "Real Sociedad",
+          "utcDate": "2027-01-10T13:00:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        }
+      ],
+      "scorers": [
+        {
+          "name": "Raphinha",
+          "team": "Barça",
+          "goals": 24
+        },
+        {
+          "name": "Kylian Mbappé",
+          "team": "Real Madrid",
+          "goals": 17
+        },
+        {
+          "name": "Yassir Zabiri",
+          "team": "Santander",
+          "goals": 13
+        },
+        {
+          "name": "Lamine Yamal",
+          "team": "Barça",
+          "goals": 12
+        },
+        {
+          "name": "Fermín López",
+          "team": "Barça",
+          "goals": 10
+        },
+        {
+          "name": "Ante Budimir",
+          "team": "Osasuna",
+          "goals": 10
+        },
+        {
+          "name": "Roberto Fernández",
+          "team": "Espanyol",
+          "goals": 9
+        },
+        {
+          "name": "Adrián",
+          "team": "Málaga",
+          "goals": 9
+        },
+        {
+          "name": "Georges Mikautadze",
+          "team": "Villarreal",
+          "goals": 8
+        },
+        {
+          "name": "Lucas Boyé",
+          "team": "Alavés",
+          "goals": 8
+        }
+      ]
     },
     "SA": {
       "standings": [

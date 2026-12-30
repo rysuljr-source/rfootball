@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T19:39:32.937Z",
+  "updatedAt": "2026-12-30T01:00:37.483Z",
   "leagues": {
     "PL": {
       "standings": [
@@ -14,6 +14,15 @@
         },
         {
           "pos": 2,
+          "team": "Man City",
+          "played": 18,
+          "won": 10,
+          "draw": 5,
+          "lost": 3,
+          "pts": 35
+        },
+        {
+          "pos": 3,
           "team": "Brighton Hove",
           "played": 18,
           "won": 10,
@@ -22,16 +31,16 @@
           "pts": 34
         },
         {
-          "pos": 3,
-          "team": "Man City",
-          "played": 17,
-          "won": 10,
-          "draw": 4,
-          "lost": 3,
-          "pts": 34
+          "pos": 4,
+          "team": "Leeds United",
+          "played": 18,
+          "won": 8,
+          "draw": 6,
+          "lost": 4,
+          "pts": 30
         },
         {
-          "pos": 4,
+          "pos": 5,
           "team": "Liverpool",
           "played": 17,
           "won": 8,
@@ -40,21 +49,12 @@
           "pts": 30
         },
         {
-          "pos": 5,
+          "pos": 6,
           "team": "Aston Villa",
           "played": 17,
           "won": 7,
           "draw": 7,
           "lost": 3,
-          "pts": 28
-        },
-        {
-          "pos": 6,
-          "team": "Leeds United",
-          "played": 18,
-          "won": 7,
-          "draw": 7,
-          "lost": 4,
           "pts": 28
         },
         {
@@ -68,15 +68,6 @@
         },
         {
           "pos": 8,
-          "team": "Hull City",
-          "played": 18,
-          "won": 6,
-          "draw": 8,
-          "lost": 4,
-          "pts": 26
-        },
-        {
-          "pos": 9,
           "team": "Chelsea",
           "played": 17,
           "won": 8,
@@ -85,12 +76,21 @@
           "pts": 26
         },
         {
-          "pos": 10,
+          "pos": 9,
           "team": "Newcastle",
           "played": 17,
           "won": 7,
           "draw": 4,
           "lost": 6,
+          "pts": 25
+        },
+        {
+          "pos": 10,
+          "team": "Hull City",
+          "played": 18,
+          "won": 6,
+          "draw": 7,
+          "lost": 5,
           "pts": 25
         },
         {
@@ -113,16 +113,16 @@
         },
         {
           "pos": 13,
-          "team": "Nottingham",
-          "played": 17,
+          "team": "Everton",
+          "played": 18,
           "won": 4,
-          "draw": 6,
+          "draw": 7,
           "lost": 7,
-          "pts": 18
+          "pts": 19
         },
         {
           "pos": 14,
-          "team": "Everton",
+          "team": "Nottingham",
           "played": 17,
           "won": 4,
           "draw": 6,
@@ -185,27 +185,6 @@
         }
       ],
       "matches": [
-        {
-          "home": "Hull City",
-          "away": "Leeds United",
-          "utcDate": "2026-12-29T19:30:00Z",
-          "status": "IN_PLAY",
-          "score": "0 - 0"
-        },
-        {
-          "home": "Tottenham",
-          "away": "Brighton Hove",
-          "utcDate": "2026-12-29T19:30:00Z",
-          "status": "IN_PLAY",
-          "score": "0 - 0"
-        },
-        {
-          "home": "Everton",
-          "away": "Man City",
-          "utcDate": "2026-12-29T20:15:00Z",
-          "status": "TIMED",
-          "score": "vs"
-        },
         {
           "home": "Fulham",
           "away": "Arsenal",
@@ -287,6 +266,27 @@
           "home": "Sunderland",
           "away": "Hull City",
           "utcDate": "2027-01-02T15:00:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Liverpool",
+          "away": "Coventry City",
+          "utcDate": "2027-01-02T15:00:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Nottingham",
+          "away": "Fulham",
+          "utcDate": "2027-01-02T15:00:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Bournemouth",
+          "away": "Aston Villa",
+          "utcDate": "2027-01-02T17:30:00Z",
           "status": "TIMED",
           "score": "vs"
         }

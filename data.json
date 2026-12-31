@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T22:16:02.249Z",
+  "updatedAt": "2026-12-31T02:52:24.295Z",
   "leagues": {
     "PL": {
       "standings": [
@@ -186,13 +186,6 @@
       ],
       "matches": [
         {
-          "home": "Aston Villa",
-          "away": "Liverpool",
-          "utcDate": "2026-12-30T20:15:00Z",
-          "status": "IN_PLAY",
-          "score": "2 - 5"
-        },
-        {
           "home": "Leeds United",
           "away": "Everton",
           "utcDate": "2027-01-01T20:00:00Z",
@@ -287,6 +280,13 @@
           "home": "Everton",
           "away": "Aston Villa",
           "utcDate": "2027-01-05T19:30:00Z",
+          "status": "TIMED",
+          "score": "vs"
+        },
+        {
+          "home": "Sunderland",
+          "away": "Liverpool",
+          "utcDate": "2027-01-05T20:15:00Z",
           "status": "TIMED",
           "score": "vs"
         }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T07:36:45.867Z",
+  "updatedAt": "2027-01-02T14:57:52.610Z",
   "leagues": {
     "PL": {
       "standings": [
@@ -14,21 +14,21 @@
         },
         {
           "pos": 2,
+          "team": "Brighton Hove",
+          "played": 19,
+          "won": 11,
+          "draw": 4,
+          "lost": 4,
+          "pts": 37
+        },
+        {
+          "pos": 3,
           "team": "Man City",
           "played": 18,
           "won": 10,
           "draw": 5,
           "lost": 3,
           "pts": 35
-        },
-        {
-          "pos": 3,
-          "team": "Brighton Hove",
-          "played": 18,
-          "won": 10,
-          "draw": 4,
-          "lost": 4,
-          "pts": 34
         },
         {
           "pos": 4,
@@ -131,7 +131,7 @@
         },
         {
           "pos": 15,
-          "team": "Man United",
+          "team": "Sunderland",
           "played": 18,
           "won": 4,
           "draw": 5,
@@ -140,11 +140,11 @@
         },
         {
           "pos": 16,
-          "team": "Sunderland",
-          "played": 18,
+          "team": "Man United",
+          "played": 19,
           "won": 4,
           "draw": 5,
-          "lost": 9,
+          "lost": 10,
           "pts": 17
         },
         {
@@ -185,13 +185,6 @@
         }
       ],
       "matches": [
-        {
-          "home": "Brighton Hove",
-          "away": "Man United",
-          "utcDate": "2027-01-02T12:30:00Z",
-          "status": "TIMED",
-          "score": "vs"
-        },
         {
           "home": "Brentford",
           "away": "Crystal Palace",
@@ -289,6 +282,13 @@
           "utcDate": "2027-01-06T19:30:00Z",
           "status": "TIMED",
           "score": "vs"
+        },
+        {
+          "home": "Crystal Palace",
+          "away": "Chelsea",
+          "utcDate": "2027-01-06T19:30:00Z",
+          "status": "TIMED",
+          "score": "vs"
         }
       ],
       "scorers": [
@@ -300,7 +300,7 @@
         {
           "name": "Dominic Calvert-Lewin",
           "team": "Leeds United",
-          "goals": 10
+          "goals": 11
         },
         {
           "name": "Harvey Barnes",
@@ -367,11 +367,11 @@
         {
           "pos": 3,
           "team": "Atleti",
-          "played": 18,
-          "won": 12,
+          "played": 19,
+          "won": 13,
           "draw": 2,
           "lost": 4,
-          "pts": 38
+          "pts": 41
         },
         {
           "pos": 4,
@@ -439,10 +439,10 @@
         {
           "pos": 11,
           "team": "Rayo Vallecano",
-          "played": 17,
+          "played": 18,
           "won": 6,
           "draw": 3,
-          "lost": 8,
+          "lost": 9,
           "pts": 21
         },
         {
@@ -532,8 +532,8 @@
           "home": "Rayo Vallecano",
           "away": "Atleti",
           "utcDate": "2027-01-02T13:00:00Z",
-          "status": "TIMED",
-          "score": "vs"
+          "status": "IN_PLAY",
+          "score": "1 - 2"
         },
         {
           "home": "Levante",
@@ -692,10 +692,10 @@
         {
           "pos": 1,
           "team": "Lazio",
-          "played": 16,
+          "played": 17,
           "won": 13,
           "draw": 3,
-          "lost": 0,
+          "lost": 1,
           "pts": 42
         },
         {
@@ -782,14 +782,23 @@
         {
           "pos": 11,
           "team": "Torino",
-          "played": 16,
+          "played": 17,
           "won": 5,
-          "draw": 4,
+          "draw": 5,
           "lost": 7,
-          "pts": 19
+          "pts": 20
         },
         {
           "pos": 12,
+          "team": "Cagliari",
+          "played": 17,
+          "won": 6,
+          "draw": 2,
+          "lost": 9,
+          "pts": 20
+        },
+        {
+          "pos": 13,
           "team": "Monza",
           "played": 16,
           "won": 6,
@@ -798,25 +807,25 @@
           "pts": 19
         },
         {
-          "pos": 13,
-          "team": "Cagliari",
-          "played": 16,
-          "won": 5,
-          "draw": 2,
-          "lost": 9,
-          "pts": 17
-        },
-        {
           "pos": 14,
           "team": "Genoa",
-          "played": 16,
+          "played": 17,
           "won": 5,
           "draw": 2,
-          "lost": 9,
+          "lost": 10,
           "pts": 17
         },
         {
           "pos": 15,
+          "team": "Fiorentina",
+          "played": 17,
+          "won": 4,
+          "draw": 3,
+          "lost": 10,
+          "pts": 15
+        },
+        {
+          "pos": 16,
           "team": "Sassuolo",
           "played": 16,
           "won": 4,
@@ -825,22 +834,13 @@
           "pts": 15
         },
         {
-          "pos": 16,
+          "pos": 17,
           "team": "Lecce",
           "played": 16,
           "won": 4,
           "draw": 1,
           "lost": 11,
           "pts": 13
-        },
-        {
-          "pos": 17,
-          "team": "Fiorentina",
-          "played": 16,
-          "won": 3,
-          "draw": 3,
-          "lost": 10,
-          "pts": 12
         },
         {
           "pos": 18,
@@ -854,11 +854,11 @@
         {
           "pos": 19,
           "team": "Venezia FC",
-          "played": 16,
+          "played": 17,
           "won": 3,
-          "draw": 2,
+          "draw": 3,
           "lost": 11,
-          "pts": 11
+          "pts": 12
         },
         {
           "pos": 20,
@@ -872,25 +872,18 @@
       ],
       "matches": [
         {
-          "home": "Cagliari",
-          "away": "Genoa",
-          "utcDate": "2027-01-02T11:30:00Z",
-          "status": "TIMED",
-          "score": "vs"
-        },
-        {
           "home": "Torino",
           "away": "Venezia FC",
           "utcDate": "2027-01-02T14:00:00Z",
-          "status": "TIMED",
-          "score": "vs"
+          "status": "IN_PLAY",
+          "score": "1 - 1"
         },
         {
           "home": "Fiorentina",
           "away": "Lazio",
           "utcDate": "2027-01-02T14:00:00Z",
-          "status": "TIMED",
-          "score": "vs"
+          "status": "IN_PLAY",
+          "score": "2 - 1"
         },
         {
           "home": "Roma",
@@ -975,6 +968,13 @@
           "utcDate": "2027-01-06T14:00:00Z",
           "status": "TIMED",
           "score": "vs"
+        },
+        {
+          "home": "Lecce",
+          "away": "Parma",
+          "utcDate": "2027-01-06T14:00:00Z",
+          "status": "TIMED",
+          "score": "vs"
         }
       ],
       "scorers": [
@@ -1009,23 +1009,23 @@
           "goals": 9
         },
         {
+          "name": "Mateo Pellegrino",
+          "team": "Fiorentina",
+          "goals": 8
+        },
+        {
           "name": "Anastasios Douvikas",
           "team": "Como 1907",
           "goals": 7
         },
         {
-          "name": "Mateo Pellegrino",
-          "team": "Fiorentina",
+          "name": "Davide Frattesi",
+          "team": "Lazio",
           "goals": 7
         },
         {
           "name": "Lautaro Martínez",
           "team": "Inter",
-          "goals": 7
-        },
-        {
-          "name": "Tijjani Noslin",
-          "team": "Lazio",
           "goals": 7
         }
       ]
